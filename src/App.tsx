@@ -20,7 +20,7 @@ const tripStart = new Date('2026-12-21T07:05:00+08:00').getTime();
 const navigation = [
   { to: '/', label: '旅行首頁', icon: House, end: true },
   { to: '/itinerary', label: '每日行程', icon: CalendarDays },
-  { to: '/places', label: '店家收藏', icon: Utensils },
+  { to: '/places', label: '店家', icon: Utensils },
   { to: '/transport', label: '交通指南', icon: MapPinned },
   { to: '/flights', label: '航班行程', icon: Plane },
   { to: '/packing', label: '行李清單', icon: CheckSquare },
@@ -84,7 +84,7 @@ function MobileHeader() {
 }
 
 function MobileNav() {
-  const mobileItems = navigation.filter(item => item.to !== "/flights").map(item => ({...item,label: ({"/":"首頁","/itinerary":"行程","/places":"收藏","/transport":"交通","/packing":"準備","/photos":"照片"} as Record<string,string>)[item.to] || item.label}));
+  const mobileItems = navigation.filter(item => item.to !== "/flights").map(item => ({...item,label: ({"/":"首頁","/itinerary":"行程","/places":"店家","/transport":"交通","/packing":"準備","/photos":"照片"} as Record<string,string>)[item.to] || item.label}));
   return (
     <nav className="mobile-nav" aria-label="手機導覽">
       {mobileItems.map(({ to, label, icon: Icon, end }) => (
