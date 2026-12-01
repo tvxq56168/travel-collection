@@ -84,7 +84,7 @@ function MobileHeader() {
 }
 
 function MobileNav() {
-  const mobileItems = navigation.slice(0, 5);
+  const mobileItems = navigation.filter(item => item.to !== "/flights").map(item => ({...item,label: ({"/":"首頁","/itinerary":"行程","/places":"收藏","/transport":"交通","/packing":"準備","/photos":"照片"} as Record<string,string>)[item.to] || item.label}));
   return (
     <nav className="mobile-nav" aria-label="手機導覽">
       {mobileItems.map(({ to, label, icon: Icon, end }) => (
@@ -159,19 +159,6 @@ function HomePage() {
         <div className="countdown-foot"><span className="countdown-foot-dot" /> 2026.12.21 MON · 07:05 TPE</div>
       </section>
 
-      <div className="section-title-row">
-        <div><div className="eyebrow">YOUR SEOUL GUIDE</div><h2>旅行收藏</h2></div>
-        <span className="section-side-note">EXPLORE THE CITY <span>↗</span></span>
-      </div>
-      <div className="overview-grid">
-        <QuickCard to="/itinerary" icon={<CalendarDays size={19} />} title="每日行程" detail="DAY BY DAY" number="01" />
-        <QuickCard to="/places" icon={<Utensils size={19} />} title="美食與購物" detail="FOOD & STORES" number="02" />
-        <QuickCard to="/transport" icon={<MapPinned size={19} />} title="交通指南" detail="GETTING AROUND" number="03" />
-        <QuickCard to="/flights" icon={<Plane size={19} />} title="航班行程" detail="FLIGHT DETAILS" number="04" />
-        <QuickCard to="/packing" icon={<CheckSquare size={19} />} title="出發行李檢查" detail="TRAVEL CHECKLIST" number="05" />
-        <QuickCard to="/photos" icon={<Camera size={19} />} title="照片收藏" detail="PHOTO NOTES" number="06" />
-      </div>
-
       <section className="flight-preview">
         <div className="flight-preview-heading">
           <div>
@@ -185,7 +172,7 @@ function HomePage() {
             <div className="flight-leg-date">去程｜12 月 21 日</div>
             <div className="flight-leg-route">
               <div className="flight-airport"><strong>07:05</strong><span>台北 TPE</span></div>
-              <div className="flight-middle"><span>BR 170</span><i /><small>2 小時 25 分</small></div>
+              <div className="flight-middle"><small>2 小時 25 分</small><div className="flight-track"><Plane size={19} strokeWidth={1.6} aria-hidden="true" /></div><span>BR 170</span></div>
               <div className="flight-airport right"><strong>10:30</strong><span>首爾 ICN</span></div>
             </div>
           </div>
@@ -194,7 +181,7 @@ function HomePage() {
             <div className="flight-leg-date">回程｜12 月 25 日</div>
             <div className="flight-leg-route">
               <div className="flight-airport"><strong>19:45</strong><span>首爾 ICN</span></div>
-              <div className="flight-middle"><span>BR 159</span><i /><small>2 小時 55 分</small></div>
+              <div className="flight-middle"><small>2 小時 55 分</small><div className="flight-track"><Plane size={19} strokeWidth={1.6} aria-hidden="true" /></div><span>BR 159</span></div>
               <div className="flight-airport right"><strong>21:40</strong><span>台北 TPE</span></div>
             </div>
           </div>
