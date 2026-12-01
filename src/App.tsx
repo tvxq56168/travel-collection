@@ -40,6 +40,7 @@ function useCountdown() {
     days: Math.floor(remaining / 86_400_000),
     hours: Math.floor((remaining % 86_400_000) / 3_600_000),
     minutes: Math.floor((remaining % 3_600_000) / 60_000),
+    seconds: Math.floor((remaining % 60_000) / 1000),
     started: now >= tripStart,
   };
 }
@@ -48,24 +49,25 @@ function Sidebar() {
   return (
     <aside className="sidebar">
       <div className="brand">
-        <div className="brand-mark"><Compass size={21} /></div>
+        <div className="brand-mark"><Compass size={19} strokeWidth={1.55} /></div>
         <div>
           <div className="brand-name">TRAVEL COLLECTION</div>
-          <div className="brand-subtitle">旅行收藏與行程管理</div>
+          <div className="brand-subtitle">A JOURNEY, WELL KEPT</div>
         </div>
       </div>
-      <div className="sidebar-label">本次旅行</div>
+      <div className="sidebar-label">YOUR JOURNEY</div>
       <nav className="side-nav" aria-label="主要導覽">
         {navigation.map(({ to, label, icon: Icon, end }) => (
           <NavLink key={to} to={to} end={end} className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}>
-            <Icon size={18} strokeWidth={1.8} />
+            <Icon size={17} strokeWidth={1.55} />
             <span>{label}</span>
           </NavLink>
         ))}
       </nav>
       <div className="sidebar-bottom">
-        <div className="read-only-note"><ShieldCheck size={16} /> 同行者唯讀瀏覽</div>
-        <NavLink to="/admin" className="admin-link">管理者入口 <ChevronRight size={15} /></NavLink>
+        <div className="read-only-note"><ShieldCheck size={15} /> 同行者唯讀瀏覽</div>
+        <NavLink to="/admin" className="admin-link">管理者入口 <ChevronRight size={14} /></NavLink>
+        <div className="sidebar-edition">SEOUL EDITION · 2026</div>
       </div>
     </aside>
   );
@@ -74,9 +76,9 @@ function Sidebar() {
 function MobileHeader() {
   return (
     <header className="mobile-header">
-      <div className="brand-mark"><Compass size={19} /></div>
+      <div className="brand-mark"><Compass size={17} strokeWidth={1.55} /></div>
       <span className="mobile-brand">TRAVEL COLLECTION</span>
-      <NavLink to="/admin" aria-label="管理者入口" className="mobile-admin"><ShieldCheck size={19} /></NavLink>
+      <NavLink to="/admin" aria-label="管理者入口" className="mobile-admin"><ShieldCheck size={18} /></NavLink>
     </header>
   );
 }
@@ -87,7 +89,7 @@ function MobileNav() {
     <nav className="mobile-nav" aria-label="手機導覽">
       {mobileItems.map(({ to, label, icon: Icon, end }) => (
         <NavLink key={to} to={to} end={end} className={({ isActive }) => isActive ? 'mobile-nav-link active' : 'mobile-nav-link'}>
-          <Icon size={19} strokeWidth={1.9} />
+          <Icon size={18} strokeWidth={1.65} />
           <span>{label}</span>
         </NavLink>
       ))}
@@ -111,52 +113,65 @@ function HomePage() {
   return (
     <>
       <section className="hero">
-        <div className="hero-topline"><span>YOUR NEXT JOURNEY</span><span className="hero-dot" /> <span>2026.12.21 — 12.25</span></div>
-        <div className="hero-copy">
-          <div className="hero-kicker">SOUTH KOREA · 首爾</div>
-          <h1>首爾，<br />準備出發。</h1>
-          <p>五天四夜的旅行收藏、行程與實用資訊。</p>
+        <div className="hero-topline">
+          <span>THE TRAVEL JOURNAL</span>
+          <span className="hero-topline-rule" />
+          <span>NO. 001 / SOUTH KOREA</span>
         </div>
-        <div className="hero-stamp">SEOUL<br /><span>2026</span></div>
+        <div className="hero-copy">
+          <div className="hero-kicker">DECEMBER 21 — 25, 2026 <span>·</span> 5 DAYS / 4 NIGHTS</div>
+          <h1>Seoul, in<br /><em>soft focus.</em></h1>
+          <p>把想去的地方、想吃的味道，收藏成一趟自己的旅行。</p>
+          <div className="hero-location"><span className="hero-location-mark" /> SOUTH KOREA <span className="hero-location-divider">/</span> 首爾</div>
+        </div>
+        <div className="hero-orbit hero-orbit-one" />
+        <div className="hero-orbit hero-orbit-two" />
+        <div className="hero-seal"><span>SEOUL</span><strong>首爾</strong><small>2026 · WINTER</small></div>
+        <div className="hero-index">01 — 05</div>
       </section>
 
       <section className="countdown-card">
         <div className="countdown-heading">
           <div>
-            <div className="eyebrow">COUNTDOWN</div>
-            <h2>{countdown.started ? '旅程開始了' : '距離出發'}</h2>
+            <div className="eyebrow">COUNTING DOWN TO TAKEOFF</div>
+            <h2>{countdown.started ? '旅程已經開始' : '下一站，首爾。'}</h2>
           </div>
-          <div className="countdown-icon"><Clock3 size={21} /></div>
+          <div className="countdown-icon"><Clock3 size={19} strokeWidth={1.5} /></div>
         </div>
         {countdown.started ? (
           <p className="countdown-started">祝旅途順利，享受首爾的每一天。</p>
         ) : (
           <div className="countdown-units">
             <CountdownUnit value={countdown.days} label="天" />
-            <span className="countdown-colon">:</span>
+            <span className="countdown-divider" />
             <CountdownUnit value={countdown.hours} label="小時" />
-            <span className="countdown-colon">:</span>
+            <span className="countdown-divider" />
             <CountdownUnit value={countdown.minutes} label="分鐘" />
+            <span className="countdown-divider" />
+            <CountdownUnit value={countdown.seconds} label="秒" />
           </div>
         )}
-        <div className="countdown-foot">2026 年 12 月 21 日（星期一）07:05 出發</div>
+        <div className="countdown-foot"><span className="countdown-foot-dot" /> 2026.12.21 MON · 07:05 TPE</div>
       </section>
 
       <div className="section-title-row">
-        <div><div className="eyebrow">TRIP OVERVIEW</div><h2>旅行資訊</h2></div>
-        <span className="muted-small">5 天 4 夜</span>
+        <div><div className="eyebrow">YOUR SEOUL GUIDE</div><h2>旅行收藏</h2></div>
+        <span className="section-side-note">EXPLORE THE CITY <span>↗</span></span>
       </div>
       <div className="overview-grid">
-        <QuickCard to="/flights" icon={<Plane size={20} />} title="航班行程" detail="去程與回程資訊" />
-        <QuickCard to="/itinerary" icon={<CalendarDays size={20} />} title="每日行程" detail="每天的行程安排" />
-        <QuickCard to="/places" icon={<Utensils size={20} />} title="店家收藏" detail="想吃的店自由選擇" />
-        <QuickCard to="/packing" icon={<CheckSquare size={20} />} title="出發行李檢查" detail="逐項確認隨身物品" />
+        <QuickCard to="/itinerary" icon={<CalendarDays size={19} />} title="每日行程" detail="DAY BY DAY" number="01" />
+        <QuickCard to="/places" icon={<Utensils size={19} />} title="美食與購物" detail="FOOD & STORES" number="02" />
+        <QuickCard to="/transport" icon={<MapPinned size={19} />} title="交通指南" detail="GETTING AROUND" number="03" />
+        <QuickCard to="/flights" icon={<Plane size={19} />} title="航班行程" detail="FLIGHT DETAILS" number="04" />
+        <QuickCard to="/packing" icon={<CheckSquare size={19} />} title="出發行李檢查" detail="TRAVEL CHECKLIST" number="05" />
+        <QuickCard to="/photos" icon={<Camera size={19} />} title="照片收藏" detail="PHOTO NOTES" number="06" />
       </div>
 
       <section className="notice-card">
-        <div className="notice-icon"><ShieldCheck size={19} /></div>
-        <div><strong>同行者免登入即可查看</strong><p>此網站以手機瀏覽為優先，同行者可透過分享網址查看旅行資訊；只有管理者可以修改內容。</p></div>
+        <div className="notice-icon"><ShieldCheck size={18} strokeWidth={1.6} /></div>
+        <div><strong>同行者免登入即可查看</strong><p>把網址分享給同行者即可瀏覽；旅行內容由管理者統一維護，同行者僅能查看。</p></div>
       </section>
+      <div className="home-signoff">A LITTLE JOURNEY, A LOT TO REMEMBER.</div>
     </>
   );
 }
@@ -165,8 +180,15 @@ function CountdownUnit({ value, label }: { value: number; label: string }) {
   return <div className="countdown-unit"><strong>{String(value).padStart(2, '0')}</strong><span>{label}</span></div>;
 }
 
-function QuickCard({ to, icon, title, detail }: { to: string; icon: React.ReactNode; title: string; detail: string }) {
-  return <NavLink to={to} className="quick-card"><div className="quick-icon">{icon}</div><div className="quick-text"><strong>{title}</strong><span>{detail}</span></div><ChevronRight size={17} className="quick-arrow" /></NavLink>;
+function QuickCard({ to, icon, title, detail, number }: { to: string; icon: React.ReactNode; title: string; detail: string; number: string }) {
+  return (
+    <NavLink to={to} className="quick-card">
+      <span className="quick-number">{number}</span>
+      <div className="quick-icon">{icon}</div>
+      <div className="quick-text"><strong>{title}</strong><span>{detail}</span></div>
+      <ChevronRight size={16} className="quick-arrow" />
+    </NavLink>
+  );
 }
 
 function EmptyPage({ eyebrow, title, description, icon: Icon, note }: {
@@ -180,10 +202,10 @@ function EmptyPage({ eyebrow, title, description, icon: Icon, note }: {
     <>
       <PageHeading eyebrow={eyebrow} title={title} description={description} />
       <section className="empty-panel">
-        <div className="empty-icon"><Icon size={25} strokeWidth={1.6} /></div>
-        <h2>資料準備中</h2>
+        <div className="empty-icon"><Icon size={24} strokeWidth={1.5} /></div>
+        <h2>內容準備中</h2>
         <p>{note}</p>
-        <span className="empty-footnote">完成管理後台與資料庫設定後，這裡會顯示正式內容。</span>
+        <span className="empty-footnote">正式內容將由管理後台維護，資料確認後才會公開顯示。</span>
       </section>
     </>
   );
@@ -194,7 +216,7 @@ function ItineraryPage() {
 }
 
 function PlacesPage() {
-  return <EmptyPage eyebrow="PLACES & FOOD" title="店家收藏" description="把想去的店集中收藏，當天依照位置與心情決定要吃哪一家。" icon={Utensils} note="每家店會整理中文店名、韓文店名、韓文地址、必點推薦、實際菜單價格、營業資訊與 NAVER 地圖導航。未查證的價格不會當成實際價格顯示。" />;
+  return <EmptyPage eyebrow="PLACES & FOOD" title="美食與購物" description="把想去的店集中收藏，當天依照位置與心情決定要去哪一家。" icon={Utensils} note="每家店會整理中文店名、韓文店名、韓文地址、必點推薦、實際菜單價格、營業資訊與 NAVER 地圖導航。未查證的價格不會當成實際價格顯示。" />;
 }
 
 function TransportPage() {
@@ -206,11 +228,11 @@ function FlightsPage() {
 }
 
 function PackingPage() {
-  return <EmptyPage eyebrow="TRAVEL CHECKLIST" title="出發行李檢查" description="出發前逐項勾選，也可以自行新增想到的物品。" icon={CheckSquare} note="護照、現金、信用卡、充電器、行動電源、轉換插頭、保養品、化妝品、冬季衣物與自訂項目都會在這裡管理。" />;
+  return <EmptyPage eyebrow="TRAVEL CHECKLIST" title="出發行李檢查" description="出發前逐項勾選，也可以自行新增想到的物品。" icon={CheckSquare} note="護照、韓幣、台幣、信用卡、充電器、行動電源、轉換插頭、保養品、化妝品、冬季衣物與自訂項目都會在這裡管理。" />;
 }
 
 function PhotosPage() {
-  return <EmptyPage eyebrow="TRAVEL PHOTOS" title="照片收藏" description="集中保存這趟旅行想看的照片與紀錄。" icon={Camera} note="照片會依旅行專案分類，支援手機與電腦瀏覽。" />;
+  return <EmptyPage eyebrow="PHOTO NOTES" title="照片收藏" description="集中保存這趟旅行想看的照片與紀錄。" icon={Camera} note="照片會依旅行專案分類，支援手機與電腦瀏覽。" />;
 }
 
 function AdminPage() {
@@ -218,14 +240,14 @@ function AdminPage() {
     <>
       <PageHeading eyebrow="OWNER WORKSPACE" title="管理後台" description="只有管理者登入後，才能新增、修改與整理旅行資料。" />
       <section className="admin-status-card">
-        <div className="admin-status-icon"><ShieldCheck size={22} /></div>
+        <div className="admin-status-icon"><ShieldCheck size={21} strokeWidth={1.5} /></div>
         <div>
           <h2>{isSupabaseConfigured ? '資料庫連線設定已提供' : '等待 Supabase 設定'}</h2>
           <p>{isSupabaseConfigured ? 'Supabase 環境變數已讀取；下一步會完成登入與資料權限驗證。' : '目前尚未連接 Supabase，因此管理者登入與資料編輯功能尚未啟用。'}</p>
         </div>
         <span className={isSupabaseConfigured ? 'status-pill ready' : 'status-pill'}>{isSupabaseConfigured ? '已設定環境變數' : '尚未設定'}</span>
       </section>
-      <div className="security-note"><ShieldCheck size={18} /><p>安全原則：同行者不需要帳號，只能讀取已發布的旅行內容；管理者必須登入，且資料庫會以 Row Level Security（RLS）限制修改權限。</p></div>
+      <div className="security-note"><ShieldCheck size={17} /><p>安全原則：同行者不需要帳號，只能讀取已發布的旅行內容；管理者必須登入，且資料庫會以 Row Level Security（RLS）限制修改權限。</p></div>
     </>
   );
 }
@@ -248,7 +270,7 @@ export default function App() {
             <Route path="/admin" element={<AdminPage />} />
             <Route path="*" element={<HomePage />} />
           </Routes>
-          <footer className="site-footer">TRAVEL COLLECTION <span>·</span> A personal travel workspace</footer>
+          <footer className="site-footer"><span>TRAVEL COLLECTION</span><i>·</i> A personal travel journal</footer>
         </div>
       </main>
       <MobileNav />
