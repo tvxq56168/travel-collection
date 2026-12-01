@@ -114,20 +114,25 @@ function HomePage() {
     <>
       <section className="hero">
         <div className="hero-topline">
-          <span>THE TRAVEL JOURNAL</span>
+          <span>VOL. 01 / WINTER 2026</span>
           <span className="hero-topline-rule" />
-          <span>NO. 001 / SOUTH KOREA</span>
+          <span>SOUTH KOREA</span>
         </div>
-        <div className="hero-copy">
-          <div className="hero-kicker">DECEMBER 21 — 25, 2026 <span>·</span> 5 DAYS / 4 NIGHTS</div>
-          <h1>Seoul, in<br /><em>soft focus.</em></h1>
-          <p>把想去的地方、想吃的味道，收藏成一趟自己的旅行。</p>
-          <div className="hero-location"><span className="hero-location-mark" /> SOUTH KOREA <span className="hero-location-divider">/</span> 首爾</div>
+        <div className="hero-main">
+          <div className="hero-copy">
+            <div className="hero-kicker">12.21 — 12.25 <span>·</span> 5 DAYS / 4 NIGHTS</div>
+            <h1>SEOUL<span>.</span></h1>
+            <p>首爾・冬日旅行</p>
+            <div className="hero-location"><span className="hero-location-mark" /> SOUTH KOREA <span className="hero-location-divider">/</span> 首爾</div>
+          </div>
+          <div className="hero-photo" role="img" aria-label="首爾冬季城市景色">
+            <div className="hero-photo-caption">
+              <span>DESTINATION / 001</span>
+              <strong>Seoul, South Korea</strong>
+            </div>
+          </div>
         </div>
-        <div className="hero-orbit hero-orbit-one" />
-        <div className="hero-orbit hero-orbit-two" />
-        <div className="hero-seal"><span>SEOUL</span><strong>首爾</strong><small>2026 · WINTER</small></div>
-        <div className="hero-index">01 — 05</div>
+        <div className="hero-index">21 DEC — 25 DEC</div>
       </section>
 
       <section className="countdown-card">
@@ -166,6 +171,35 @@ function HomePage() {
         <QuickCard to="/packing" icon={<CheckSquare size={19} />} title="出發行李檢查" detail="TRAVEL CHECKLIST" number="05" />
         <QuickCard to="/photos" icon={<Camera size={19} />} title="照片收藏" detail="PHOTO NOTES" number="06" />
       </div>
+
+      <section className="flight-preview">
+        <div className="flight-preview-heading">
+          <div>
+            <div className="eyebrow">FLIGHT DETAILS</div>
+            <h2>航班行程</h2>
+          </div>
+          <NavLink to="/flights" className="flight-more">完整資訊 <ChevronRight size={14} /></NavLink>
+        </div>
+        <div className="flight-preview-card">
+          <div className="flight-leg">
+            <div className="flight-leg-date">去程｜12 月 21 日</div>
+            <div className="flight-leg-route">
+              <div className="flight-airport"><strong>07:05</strong><span>台北 TPE</span></div>
+              <div className="flight-middle"><span>BR 170</span><i /><small>2 小時 25 分</small></div>
+              <div className="flight-airport right"><strong>10:30</strong><span>首爾 ICN</span></div>
+            </div>
+          </div>
+          <div className="flight-preview-divider" />
+          <div className="flight-leg">
+            <div className="flight-leg-date">回程｜12 月 25 日</div>
+            <div className="flight-leg-route">
+              <div className="flight-airport"><strong>19:45</strong><span>首爾 ICN</span></div>
+              <div className="flight-middle"><span>BR 159</span><i /><small>2 小時 55 分</small></div>
+              <div className="flight-airport right"><strong>21:40</strong><span>台北 TPE</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="notice-card">
         <div className="notice-icon"><ShieldCheck size={18} strokeWidth={1.6} /></div>
