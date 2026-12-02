@@ -223,6 +223,8 @@ function FlightsPage() {
   return <><PageHeading eyebrow="FLIGHT DETAILS" title="航班行程" description="去程與回程資訊集中查看。"/><FlightCard/><div className="flight-extra-grid"><div><span>航空公司</span><strong>長榮航空 EVA Air</strong></div><div><span>出發機場</span><strong>台北桃園 TPE</strong></div><div><span>抵達機場</span><strong>首爾仁川 ICN</strong></div><div><span>托運行李</span><strong>以電子機票為準</strong></div></div></>;
 }
 
+type PackingItem = { id: string; group: string; label: string; checked: boolean; };
+
 const defaultPacking = [
   {id:'passport',group:'重要證件',label:'護照'},{id:'cash-krw',group:'重要證件',label:'韓幣'},{id:'cash-twd',group:'重要證件',label:'台幣'},{id:'card',group:'重要證件',label:'信用卡'},
   {id:'charger',group:'電子用品',label:'充電器'},{id:'powerbank',group:'電子用品',label:'行動電源'},{id:'adapter',group:'電子用品',label:'轉換插頭'},{id:'phone',group:'電子用品',label:'手機／網卡或 eSIM'},
@@ -232,14 +234,14 @@ const defaultPacking = [
 ];
 
 function PackingPage() {
-  const [items,setItems]=useState(()=>{try{const v=localStorage.getItem('travel-collection-packing');return v?JSON.parse(v):defaultPacking.map(x=>({...x,checked:false}));}catch{return defaultPacking.map(x=>({...x,checked:false}));}});
+  const [items,setItems]=useState<PackingItem[]>(()=>{try{const v=localStorage.getItem('travel-collection-packing');return v?JSON.parse(v) as PackingItem[]:defaultPacking.map(x=>({...x,checked:false}));}catch{return defaultPacking.map(x=>({...x,checked:false}));}});
   const [newItem,setNewItem]=useState('');
   useEffect(()=>{localStorage.setItem('travel-collection-packing',JSON.stringify(items));},[items]);
-  const groups=Array.from(new Set(items.map((x:{group:string})=>x.group)));
-  const checked=items.filter((x:{checked:boolean})=>x.checked).length;
-  const add=()=>{if(!newItem.trim())return;setItems((prev:any[])=>[...prev,{id:'custom-'+Date.now(),group:'自訂項目',label:newItem.trim(),checked:false}]);setNewItem('');};
+  const groups=Array.from(new Set(items.map(x=>x.group)));
+  const checked=items.filter(x=>x.checked).length;
+  const add=()=>{if(!newItem.trim())return;setItems(prev=>[...prev,{id:'custom-'+Date.now(),group:'自訂項目',label:newItem.trim(),checked:false}]);setNewItem('');};
   return <><PageHeading eyebrow="TRAVEL CHECKLIST" title="出發行李檢查" description="出發前逐項確認；想到新的物品，可以直接新增。"/><div className="packing-progress"><div><strong>{checked} / {items.length}</strong><span>項已完成</span></div><div className="progress-track"><span style={{width:(items.length?checked/items.length*100:0)+'%'}}/></div></div>
-    {groups.map(group=><section className="packing-group" key={group}><h2>{group}</h2><div className="packing-items">{items.filter((x:{group:string})=>x.group===group).map((x:{id:string;label:string;checked:boolean})=><label className={x.checked?'packing-item checked':'packing-item'} key={x.id}><input type="checkbox" checked={x.checked} onChange={e=>setItems((prev:any[])=>prev.map(y=>y.id===x.id?{...y,checked:e.target.checked}:y))}/><span className="custom-check"><Check size={13}/></span><span>{x.label}</span>{x.id.startsWith('custom-')&&<button type="button" onClick={e=>{e.preventDefault();setItems((prev:any[])=>prev.filter(y=>y.id!==x.id));}} aria-label="刪除項目"><X size={14}/></button>}</label>)}</div></section>)}
+    {groups.map(group=><section className="packing-group" key={group}><h2>{group}</h2><div className="packing-items">{items.filter(x=>x.group===group).map(x=><label className={x.checked?'packing-item checked':'packing-item'} key={x.id}><input type="checkbox" checked={x.checked} onChange={e=>setItems(prev=>prev.map(y=>y.id===x.id?{...y,checked:e.target.checked}:y))}/><span className="custom-check"><Check size={13}/></span><span>{x.label}</span>{x.id.startsWith('custom-')&&<button type="button" onClick={e=>{e.preventDefault();setItems(prev=>prev.filter(y=>y.id!==x.id));}} aria-label="刪除項目"><X size={14}/></button>}</label>)}</div></section>)}
     <div className="add-item-row"><input value={newItem} onChange={e=>setNewItem(e.target.value)} onKeyDown={e=>e.key==='Enter'&&add()} placeholder="新增自己想到的物品"/><button onClick={add} disabled={!newItem.trim()}><Plus size={16}/> 新增</button></div>
     <p className="packing-note"><AlertTriangle size={15}/> 下雪時，依照個人習慣及天氣狀況準備保暖用品。勾選狀態目前保存在這台裝置。</p>
   </>;
