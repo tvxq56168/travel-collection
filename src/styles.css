@@ -487,3 +487,17 @@ body{font-size:16px}
 .facility-grid>div{display:flex;align-items:center;min-height:44px;padding:10px 12px;border:1px solid #dfe4ed;border-radius:10px;background:rgba(255,255,255,.8)}
 .facility-grid strong{font-size:14px;line-height:1.5;color:#4c586d}
 @media(max-width:680px){.accommodation-facilities{padding:14px;border-radius:13px}.facility-grid{gap:7px}.facility-grid>div{padding:9px 10px}.facility-grid strong{font-size:13px}}
+
+/* Day 5 accommodation checkout checklist */
+.checkout-checklist{margin:16px 0;padding:0;border:1px solid #e1e5ed;border-radius:15px;background:linear-gradient(135deg,#f5f6f9,#fff);box-shadow:0 5px 15px rgba(43,54,73,.04);overflow:hidden}
+.checkout-checklist summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;cursor:pointer;list-style:none;color:#3f4c62}
+.checkout-checklist summary::-webkit-details-marker{display:none}
+.checkout-checklist summary>span{display:flex;flex-direction:column;gap:5px}
+.checkout-checklist summary strong{font-size:17px}
+.checkout-checklist summary small{font-size:13px;color:#7b8493}
+.checkout-checklist[open] summary{border-bottom:1px solid #e3e6ed;background:#eef1f6}
+.checkout-checklist[open] summary>svg{transform:rotate(180deg)}
+.checkout-checklist summary>svg{transition:transform .2s}
+.checkout-checklist ul{margin:0;padding:15px 20px 18px 40px}
+.checkout-checklist li{padding:6px 0 6px 3px;font-size:15px;line-height:1.75;color:#555f70}
+@media(max-width:680px){.checkout-checklist summary{padding:14px 15px}.checkout-checklist summary strong{font-size:16px}.checkout-checklist ul{padding:12px 15px 15px 34px}.checkout-checklist li{font-size:14px;line-height:1.7}}
