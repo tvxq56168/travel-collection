@@ -85,7 +85,7 @@ const places: Place[] = [
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
 const dayPlans = [
   {date:'12/21',weekday:'一',title:'抵達首爾・弘大與延南洞',areas:['弘大','延南洞'],summary:'抵達仁川機場後，搭乘 AREX 普通列車前往弘大入口站，先寄放行李、換匯，再安排午餐與弘大、延南洞購物。',focus:'抵達日保留彈性；若提早抵達，可先換匯再寄放行李，晚餐依餓的時間自由選擇。'},
-  {date:'12/22',weekday:'二',title:'望遠市場・新村・弘大',areas:['望遠市場','新村','弘大'],summary:'望遠市場 → 新村商圈 → 晚餐（二選一）→ E-Mart → 住宿。',focus:'自由行程，不設定固定時間。'},
+  {date:'12/22',weekday:'二',title:'望遠市場・新村・弘大',areas:['望遠市場','新村','弘大'],summary:'望遠市場 → 新村商圈 → 晚餐（二選一）→ E-Mart → ACE Mart → 住宿。',focus:'自由行程，不設定固定時間。'},
   {date:'12/23',weekday:'三',title:'高速巴士地下街・東大門',areas:['高速巴士地下街','東大門'],summary:'高速巴士地下街 GOTO MALL、東大門。',focus:'詳細時間及餐廳待安排。'},
   {date:'12/24',weekday:'四',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞、孔德。',focus:'詳細時間及餐廳待安排。'},
   {date:'12/25',weekday:'五',title:'醫美・返台',areas:[],summary:'最後一天安排醫美，之後前往仁川機場搭乘 BR159。',focus:'醫美療程與搭機間隔需依診所及醫師指示確認。'},
@@ -203,8 +203,9 @@ function DayTwoRoute() {
     {stop('③ 晚餐（二選一）','選項 A：善良烤腸｜選項 B：新村辣燉牛排骨',<div className="choice-grid">{choice('gopchang')}{choice('sosin')}</div>)}
     <p style={{margin:'12px 0'}}>🚶 吃飽後步行前往 E-Mart</p>
     {stop('④ E-Mart 新村店（이마트 신촌점）','🚇 新村站 7、8 號出口附近｜採買零食、食品、伴手禮。',<div className="choice-grid">{choice('emart')}</div>)}
+    {stop('⑤ ACE Mart 新村（에이스마트）','🚇 新村站 8 號出口約 218 公尺｜水果、草莓採買；貼文參考價 ₩2,980／盒，依當日標價。',<div className="choice-grid">{choice('ace-mart-sinchon')}</div>)}
     {rail(2,'新村站 → 弘大入口站（1站）')}
-    {stop('⑤ 返回住宿','🚇 弘大入口站 9 號出口｜放置購物戰利品、休息。')}
+    {stop('⑥ 返回住宿','🚇 弘大入口站 9 號出口｜放置購物戰利品、休息。')}
     <p style={{marginTop:12}}>全天不限制時間；若還有體力，再自由安排弘大周邊活動。</p>
   </div></section>;
 }
