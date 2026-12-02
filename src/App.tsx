@@ -15,7 +15,7 @@ type Place = {
   id: string; area: string; category: Category; name: string; ko: string;
   description: string; mustOrder?: string; note?: string; address?: string;
   hours?: string; menu?: MenuItem[]; menuSource?: string; menuUpdated?: string;
-  image?: string; storage?: string; taxRefund?: string;
+  itineraryImage?: string; storeImage?: string; image?: string; storage?: string; taxRefund?: string;
 };
 
 const places: Place[] = [
@@ -166,7 +166,7 @@ function FlightLeg({date,fromTime,from,toTime,to,flight,duration}:{date:string;f
 }
 
 function StoreChoice({place}:{place:Place}) {
-  return <NavLink to={'/places?area='+encodeURIComponent(place.area)+'&category='+place.category+'&place='+encodeURIComponent(place.id)} className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}>{place.image?<img src={place.image} alt={place.name}/>:<><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></>}</div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></NavLink>;
+  return <NavLink to={'/places?area='+encodeURIComponent(place.area)+'&category='+place.category+'&place='+encodeURIComponent(place.id)} className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}>{(place.itineraryImage||place.image)?<img src={place.itineraryImage||place.image} alt={place.name}/> :<><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></>}</div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></NavLink>;
 }
 
 function AreaChoices({area}:{area:string}) {
@@ -226,7 +226,7 @@ function ItineraryPage() {
 function PlaceCard({place}:{place:Place}) {
   const [copied,setCopied]=useState(false);
   const copy=async()=>{const text=place.address||place.ko;try{await navigator.clipboard.writeText(text);setCopied(true);window.setTimeout(()=>setCopied(false),1600);}catch{window.prompt('複製韓文地址／店名',text);}};
-  return <article className="place-card"><div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}>{place.image?<img src={place.image} alt={place.name}/>:<><span>{place.category==='food'?'FOOD NOTE':place.category==='service'?'SERVICE NOTE':'SHOP NOTE'}</span><strong>{place.name}</strong></>}</div>
+  return <article className="place-card"><div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}>{(place.storeImage||place.image)?<img src={place.storeImage||place.image} alt={place.name}/> :<><span>{place.category==='food'?'FOOD NOTE':place.category==='service'?'SERVICE NOTE':'SHOP NOTE'}</span><strong>{place.name}</strong></>}</div>
     <div className="place-card-body"><div className="place-card-top"><span className="place-area">{place.area}</span>{place.note&&<span className="place-tag">{place.note}</span>}</div><h3>{place.name}</h3><p className="place-ko">{place.ko}</p><p className="place-desc">{place.description}</p>
       {place.mustOrder&&<div className="must-order"><span>推薦品項</span><strong>{place.mustOrder}</strong></div>}
       {place.menu?.length?<div className="menu-prices"><div className="menu-prices-title">菜單價格 <span>韓元 KRW</span></div>{place.menu.map(item=><div className="menu-price-row" key={item.name}><span>{item.name}</span><strong>{item.price}</strong></div>)}<a className="menu-source" href={place.menuSource} target="_blank" rel="noreferrer">價格來源：{place.menuUpdated||'公開菜單'} <ExternalLink size={12}/></a></div>:<div className="price-note">{priceText(place)}</div>}
