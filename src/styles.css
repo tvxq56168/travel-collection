@@ -501,3 +501,8 @@ body{font-size:16px}
 .checkout-checklist ul{margin:0;padding:15px 20px 18px 40px}
 .checkout-checklist li{padding:6px 0 6px 3px;font-size:15px;line-height:1.75;color:#555f70}
 @media(max-width:680px){.checkout-checklist summary{padding:14px 15px}.checkout-checklist summary strong{font-size:16px}.checkout-checklist ul{padding:12px 15px 15px 34px}.checkout-checklist li{font-size:14px;line-height:1.7}}
+
+/* Money Box service details */
+.place-storage{margin-top:12px;padding:13px 14px;border:1px solid #e3e7ee;border-radius:12px;background:linear-gradient(135deg,#f1f4f8,#fafbfd)}
+.place-storage strong{display:block;margin-bottom:5px;color:#46546b;font-size:14px}
+.place-storage p{margin:0;color:#697487;font-size:13px;line-height:1.65}
