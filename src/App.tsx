@@ -10,54 +10,50 @@ import { NavLink, Route, Routes, useNavigate, useSearchParams } from 'react-rout
 import { isSupabaseConfigured } from './lib/supabase';
 
 type Category = 'food' | 'shopping';
+type MenuItem = { name: string; price: string };
 type Place = {
   id: string; area: string; category: Category; name: string; ko: string;
-  description: string; mustOrder?: string; note?: string;
+  description: string; mustOrder?: string; note?: string; address?: string;
+  hours?: string; menu?: MenuItem[]; menuSource?: string; menuUpdated?: string;
+  image?: string;
 };
 
 const places: Place[] = [
-  {id:'gim-suk',area:'弘大',category:'food',name:'金熟成',ko:'김숙성',description:'熟成豬肉、水芹菜。',mustOrder:'熟成五花肉、水芹菜'},
-  {id:'donjunam',area:'弘大',category:'food',name:'Donjunam',ko:'돈주는남자',description:'濟州豬肉、炭火初烤。',mustOrder:'濟州豬肉拼盤'},
-  {id:'git-tteul',area:'弘大',category:'food',name:'GIT TTEUL',ko:'깃뜰',description:'利川豬肉拼盤。',mustOrder:'豬肉拼盤'},
-  {id:'bongsan',area:'弘大',category:'food',name:'鳳山精肉',ko:'봉산정육',description:'1++ 韓牛及牛舌。',mustOrder:'特上牛舌、韓牛'},
-  {id:'hansabal',area:'弘大',category:'food',name:'一沙鉢居酒屋',ko:'한사발포차 홍대점',description:'韓式居酒屋與下酒菜。'},
-  {id:'iga',area:'弘大',category:'food',name:'李家小章魚',ko:'이가네쭈꾸미 홍대본점',description:'乾炒型小章魚，無湯汁。',mustOrder:'乾炒小章魚'},
-  {id:'yop',area:'弘大',category:'food',name:'獵奇辣炒年糕',ko:'동대문엽기떡볶이 홍대점',description:'韓式辣炒年糕，可依當天口味選擇口味。',mustOrder:'原味／玫瑰／麻辣玫瑰（口味待選）'},
-  {id:'bbq-chicken',area:'弘大',category:'food',name:'BBQ 炸雞 弘大店',ko:'BBQ치킨 홍대점',description:'韓式炸雞；實際分店與菜單待確認。'},
-  {id:'eggdrop',area:'弘大',category:'food',name:'Egg Drop 弘大店',ko:'에그드랍 홍대점',description:'韓式蛋沙拉／蛋三明治。',mustOrder:'招牌蛋三明治'},
-  {id:'yeonnam-jokbal',area:'延南洞',category:'food',name:'延南豬腳 1987',ko:'연남족발1987',description:'炸豬腳及傳統豬腳。',mustOrder:'炸豬腳'},
-  {id:'peace-yeonnam',area:'延南洞',category:'food',name:'和平延南',ko:'평화연남',description:'章魚、牛腸、鮮蝦鍋，有湯汁。',mustOrder:'章魚牛腸鮮蝦鍋'},
-  {id:'brothers-yeonnam',area:'延南洞',category:'food',name:'兄弟特殊部位烤肉 延南店',ko:'형제특수부위 연남점',description:'特殊部位烤肉，與孔德店同品牌。',mustOrder:'橫膈膜、松阪豬'},
-  {id:'mandong',area:'延南洞',category:'food',name:'萬東製菓',ko:'만동제과 연남',description:'延南洞麵包店。',mustOrder:'蒜香麵包'},
-  {id:'little-victory',area:'延南洞',category:'food',name:'Little Victory',ko:'리틀빅토리 연남',description:'延南洞甜點店。',mustOrder:'可麗露'},
-  {id:'chimney',area:'弘大',category:'food',name:'Chimney Mansion',ko:'Chimney Mansion',description:'煙囪麵包。',mustOrder:'煙囪麵包'},
-  {id:'gopchang',area:'新村',category:'food',name:'善良烤腸',ko:'착한곱창 신촌',description:'已選定的新村烤腸店。',mustOrder:'綜合烤腸（品項以現場菜單為準）'},
-  {id:'sosin',area:'新村',category:'food',name:'新村辣燉牛排骨',ko:'소신이쏘 신촌본점',description:'辣燉牛排骨，可選辣度。',mustOrder:'辣燉牛排骨／奶油口味'},
+  {id:'gim-suk',area:'弘大',category:'food',name:'金熟成',ko:'김숙성 홍대점',description:'480 小時交叉熟成豬肉，搭配水芹菜與熟成泡菜。',mustOrder:'熟成五花肉（160g）、特選豬頸肉（160g）',address:'서울특별시 마포구 홍익로3길 32, 1층 일부호',hours:'每日 12:00–翌日 02:00',image:'https://cdn.imweb.me/thumbnail/20260402/01f422cd66405.jpg',menu:[{name:'熟成五花肉 160g',price:'₩17,000'},{name:'特選豬頸肉 160g',price:'₩17,000'},{name:'金熟成 Special 1',price:'₩79,000'},{name:'金熟成 Special 2',price:'₩56,000'},{name:'韓牛生牛肉拌飯',price:'₩15,000'}],menuSource:'https://www.hongdae-restaurant.kr/ko/menu',menuUpdated:'2026 年 10 月'},
+  {id:'donjunam',area:'弘大',category:'food',name:'Donjunam',ko:'돈주는남자',description:'濟州豬肉、炭火初烤。',mustOrder:'濟州炭火初烤豬肉（근고기）',address:'서울특별시 마포구 잔다리로6길 34-9'},
+  {id:'git-tteul',area:'弘大',category:'food',name:'GIT TTEUL｜깃뜰',ko:'깃뜰 홍대본점',description:'利川豬肉火爐燒烤，店員協助烤肉。',mustOrder:'利川豬肉拼盤 500g',address:'서울특별시 마포구 잔다리로3안길 27',hours:'每日 12:00–22:40；午休 15:00–16:00；最後點餐 21:40',image:'https://www.hongdae-koreanbbq.com/menu/pork-platter.jpg',menu:[{name:'利川豬肉拼盤 500g',price:'₩56,000'},{name:'利川豬肉半份拼盤 250g',price:'₩28,000'},{name:'깃뜰살 特選部位',price:'₩19,000'},{name:'숨결살 150g',price:'₩19,000'},{name:'元祖大醬湯',price:'₩9,000'},{name:'水芹韓式湯麵',price:'₩7,000'}],menuSource:'https://www.hongdae-koreanbbq.com/ko/menu',menuUpdated:'網站現行菜單'},
+  {id:'bongsan',area:'弘大',category:'food',name:'鳳山精肉',ko:'봉산정육 홍대본점',description:'1++ 韓牛與高品質豬肉，主打肉品燒烤。',mustOrder:'韓牛特上牛舌、韓牛、豬肉拼盤',address:'서울특별시 마포구 양화로16길 30, 1층',hours:'每日 12:00–23:00',image:'https://ak-d.tripcdn.com/images/1mi4c224x97zkfqto6B32.jpg?proc=source%2Ftrip',menu:[{name:'帶皮五花肉',price:'₩17,000'},{name:'特上韓牛牛舌',price:'₩41,000'},{name:'特上豬頸肉',price:'₩17,000'},{name:'黑豬調味排骨',price:'₩21,000'},{name:'韓牛沙朗',price:'₩38,000'},{name:'紫蘇油蕨菜拌飯',price:'₩10,000'}],menuSource:'https://eatrank.co.kr/매장/봉산정육-홍대본점',menuUpdated:'2026 年 10 月 7 日'},
+  {id:'hansabal',area:'弘大',category:'food',name:'一沙鉢居酒屋',ko:'한사발포차 홍대점',description:'韓式居酒屋，適合多人分享鍋物與下酒菜。',mustOrder:'곱도리탕（雞肉牛腸鍋）；菜單價格尚未核實',address:'서울특별시 마포구 와우산로 76, 1층'},
+  {id:'iga',area:'弘大',category:'food',name:'李家小章魚',ko:'이가네쭈꾸미',description:'乾炒型小章魚，沒有湯汁。',mustOrder:'乾炒小章魚'},
+  {id:'yop',area:'弘大',category:'food',name:'獵奇年糕',ko:'동대문엽기떡볶이 홍대점',description:'韓式辣炒年糕；依當天想吃的口味選擇。',mustOrder:'辣炒年糕／玫瑰口味'},
+  {id:'bbq-chicken',area:'弘大',category:'food',name:'BBQ 炸雞 弘大店',ko:'BBQ치킨 홍대점',description:'韓式炸雞；分店地址與現行菜單尚待確認。',mustOrder:'炸雞品項依當日菜單選擇'},
+  {id:'yeonnam-jokbal',area:'延南洞',category:'food',name:'延南豬腳 1987',ko:'연남족발1987 연남점',description:'招牌為炸豬腳，也有傳統豬腳與半半拼盤。',mustOrder:'炸豬腳拼盤',address:'서울특별시 마포구 동교로 222, 1층',hours:'週一至週四 15:30–24:00；週五至週日 12:00–24:00',menu:[{name:'炸豬腳套餐',price:'₩49,000'},{name:'豬腳套餐',price:'₩42,000'},{name:'豬腳＋辣豬腳半半套餐',price:'₩58,000'},{name:'炸豬腳半半套餐',price:'₩65,000'},{name:'生牡蠣泡菜',price:'₩15,000'}],menuSource:'https://eatrank.co.kr/매장/연남족발1987-연남점',menuUpdated:'2026 年 10 月 24 日'},
+  {id:'peace-yeonnam',area:'延南洞',category:'food',name:'和平延南',ko:'평화연남',description:'章魚、牛腸、鮮蝦鍋，有湯汁。',mustOrder:'낙곱새전골（章魚、牛腸、鮮蝦鍋）',address:'서울특별시 마포구 동교로 254-1',hours:'11:30–22:00；平日午休 15:00–16:30；週末無午休',menu:[{name:'낙곱새鍋（2 人）',price:'₩35,000'},{name:'낙곱새鍋（3–4 人）',price:'₩49,000'},{name:'곱도리탕 小份',price:'₩35,000'},{name:'辣椒炸物（2 個）',price:'₩6,000'}],menuSource:'https://www.daangn.com/kr/local-profile/평화연남-h5ywpchidqg1/',menuUpdated:'2026 年 12 月查詢'},
+  {id:'brothers-yeonnam',area:'延南洞',category:'food',name:'兄弟特殊部位烤肉 延南店',ko:'형제특수부위 연남점',description:'豬肉特殊部位燒烤，店員協助烤肉。',mustOrder:'豬肉特殊部位拼盤、松阪豬',address:'서울특별시 마포구 동교로 258',hours:'每日 15:00–翌日 01:00'},
+  {id:'mandong',area:'延南洞',category:'food',name:'萬東製菓',ko:'만동제과',description:'延南洞麵包店。',mustOrder:'蒜香麵包'},
+  {id:'little-victory',area:'延南洞',category:'food',name:'Little Victory',ko:'리틀빅토리',description:'延南洞甜點店。',mustOrder:'甜點依當日供應選擇'},
+  {id:'gopchang',area:'新村',category:'food',name:'善良烤腸',ko:'착한곱창',description:'新村烤腸店，已列為最終選擇。',mustOrder:'綜合烤腸／特選綜合烤腸',address:'서울특별시 서대문구 연세로9길 19, 1층',hours:'週一至週六 16:00–翌日 01:00；週日公休；最後點餐 00:30',menu:[{name:'綜合烤腸',price:'₩9,900'},{name:'特選綜合烤腸',price:'₩15,000'},{name:'牛腸',price:'₩13,900'},{name:'大腸',price:'₩9,900'},{name:'鐵板炒飯',price:'₩2,900'}],menuSource:'https://eatrank.co.kr/매장/착한곱창',menuUpdated:'2026 年 10 月 21 日'},
+  {id:'sosin',area:'新村',category:'food',name:'新村辣燉牛排骨',ko:'소신이쏘 신촌본점',description:'辣燉牛排骨，可選辣度；另有奶油口味。',mustOrder:'辣燉牛排骨／奶油牛排骨',address:'서울특별시 서대문구 연세로5가길 19, 1층',hours:'每日 12:00–22:00；午休 15:00–17:00；最後點餐 21:00',menu:[{name:'辣燉牛排骨（每人）',price:'₩17,000'},{name:'奶油牛排骨（每人）',price:'₩17,500'},{name:'平日午餐辣燉牛排骨',price:'₩11,000'},{name:'炒飯',price:'₩2,000'},{name:'起司炒飯',price:'₩4,000'}],menuSource:'https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx',menuUpdated:'2026 年 12 月 2 日查詢'},
+  {id:'ugly-bakery',area:'新村',category:'food',name:'Ugly Bakery',ko:'어글리베이커리',description:'麵包店；依當日供應選擇。',mustOrder:'抹茶／大蔥麵包（依當日供應）'},
   {id:'standard',area:'聖水洞',category:'food',name:'Standard Bread',ko:'스탠다드브레드 성수',description:'麵包、吐司，適合早餐或外帶。',mustOrder:'吐司、麵包'},
   {id:'onion',area:'聖水洞',category:'food',name:'Cafe Onion',ko:'어니언 성수',description:'工業風咖啡廳與麵包。',mustOrder:'麵包、咖啡'},
-  {id:'butty',area:'聖水洞',category:'food',name:'BUTTY',ko:'BUTTY',description:'聖水洞三明治店。',mustOrder:'三明治'},
+  {id:'butty',area:'聖水洞',category:'food',name:'BUTTY',ko:'버티 성수',description:'聖水洞咖啡／餐食收藏。'},
   {id:'seongsu-jokbal',area:'聖水洞',category:'food',name:'聖水豬腳',ko:'성수족발',description:'聖水洞豬腳店。',mustOrder:'豬腳'},
   {id:'jojo',area:'聖水洞',category:'food',name:'JOJO 蛤蜊刀削麵',ko:'조조칼국수 성수점',description:'蛤蜊湯刀削麵，適合冬天。',mustOrder:'蛤蜊刀削麵'},
-  {id:'gongneung',area:'東大門',category:'food',name:'孔陵一隻雞 東大門店',ko:'공릉닭한마리 동대문점',description:'之前吃過且喜歡，東大門店優先。',mustOrder:'一隻雞湯、麵條'},
-  {id:'rijeongwon',area:'孔德',category:'food',name:'利庭園 孔德店',ko:'리정원 공덕점',description:'花切乾式熟成肉，店員代烤。',mustOrder:'熟成五花肉'},
-  {id:'brothers-gongdeok',area:'孔德',category:'food',name:'兄弟特殊部位烤肉 孔德店',ko:'형제특수부위 공덕점',description:'特殊部位烤肉；與延南店同品牌。',mustOrder:'特殊部位、松阪豬'},
+  {id:'gongneung',area:'東大門',category:'food',name:'孔陵一隻雞',ko:'공릉닭한마리 동대문',description:'東大門優先；新村分店為備案。',mustOrder:'一隻雞湯、刀削麵'},
+  {id:'brothers-gongdeok',area:'孔德',category:'food',name:'兄弟特殊部位烤肉 孔德店',ko:'형제특수부위 공덕점',description:'特殊部位烤肉；與延南店同品牌。',mustOrder:'豬肉特殊部位、松阪豬'},
   {id:'mapo-samgyetang',area:'孔德',category:'food',name:'麻浦元祖人蔘雞湯',ko:'마포원조삼계탕',description:'傳統人蔘雞湯。',mustOrder:'原味人蔘雞湯'},
-  {id:'mangwon-market',area:'望遠市場',category:'food',name:'望遠市場',ko:'망원시장',description:'傳統市場與各式小吃；各攤營業時間不同。',mustOrder:'依當天想吃的小吃選擇'},
-  {id:'ugly-bakery',area:'望遠市場',category:'food',name:'Ugly Bakery',ko:'어글리베이커리',description:'內餡豐富的麵包店。',mustOrder:'抹茶／大蔥麵包（品項依當日供應）'},
-  {id:'musinsa-hd',area:'弘大',category:'shopping',name:'MUSINSA Store 弘大',ko:'무신사 스토어 홍대',description:'多品牌韓系服飾。'},
-  {id:'off-pharmacy',area:'弘大',category:'shopping',name:'OFF Pharmacy',ko:'OFF Pharmacy 홍대',description:'生活選物；門市商品資訊待確認。'},
-  {id:'loofon',area:'弘大',category:'shopping',name:'LOOFON',ko:'LOOFON 홍대',description:'女裝。'},
-  {id:'koclo',area:'弘大',category:'shopping',name:'KO&CLO',ko:'KO&CLO 홍대',description:'簡約風格服飾。'},
-  {id:'hemeko',area:'弘大',category:'shopping',name:'HEMEKO 弘大店',ko:'헤메코 홍대점',description:'彩妝、小眾品牌與刷具。'},
-  {id:'musinsa-mega',area:'聖水洞',category:'shopping',name:'MUSINSA Mega Store',ko:'무신사 메가스토어 성수',description:'大型多品牌服飾店。'},
-  {id:'musinsa-daelim',area:'聖水洞',category:'shopping',name:'MUSINSA 大林倉庫',ko:'무신사 대림창고',description:'倉庫型服飾門市。'},
-  {id:'olive-n',area:'聖水洞',category:'shopping',name:'Olive Young N 聖水旗艦店',ko:'올리브영 N 성수',description:'保養、彩妝與藥妝；已指定前往。'},
-  {id:'nyunyu',area:'聖水洞',category:'shopping',name:'NYUNYU 聖水店',ko:'뉴뉴 성수',description:'飾品、帽子與配件。'},
-  {id:'chaakan',area:'聖水洞',category:'shopping',name:'CHAAKAN｜착한구두',ko:'착한구두',description:'鞋款店；已加入收藏。'},
-  {id:'dundun',area:'東大門',category:'shopping',name:'dundun 東大門',ko:'던던 동대문',description:'綜合購物商場。'},
-  {id:'hyundai-outlet',area:'東大門',category:'shopping',name:'現代 City Outlet 東大門',ko:'현대시티아울렛 동대문점',description:'品牌服飾與折扣購物。'},
-  {id:'apm',area:'東大門',category:'shopping',name:'apM 本館',ko:'apM 동대문',description:'批發商場；可能有同款至少兩件的購買條件。',note:'彈性安排'},
-  {id:'olive-doota',area:'東大門',category:'shopping',name:'Olive Young DOOTA',ko:'올리브영 두타점',description:'東大門補貨選項。'},
+  {id:'mangwon-market',area:'望遠市場',category:'food',name:'望遠市場',ko:'망원시장',description:'傳統市場與各式小吃；各攤營業時間不同。',mustOrder:'當天自由逛吃'},
+  {id:'loofon',area:'弘大',category:'shopping',name:'LOOFON',ko:'LOOFON',description:'弘大女裝購物收藏。'},
+  {id:'koclo',area:'弘大',category:'shopping',name:'KO&CLO',ko:'KO&CLO',description:'弘大服飾購物收藏。'},
+  {id:'chimney',area:'弘大',category:'shopping',name:'Chimney Mansion',ko:'치미니맨션',description:'已收藏店家；到店後依現場商品挑選。'},
+  {id:'lowket',area:'東大門',category:'shopping',name:'LOWKET',ko:'로우켓',description:'東大門購物收藏。'},
+  {id:'beidelli',area:'東大門',category:'shopping',name:'BEIDELLI',ko:'베이델리',description:'東大門服飾購物收藏。'},
+  {id:'loe',area:'東大門',category:'shopping',name:'LOE',ko:'로에',description:'東大門購物收藏。'},
+  {id:'hetras',area:'東大門',category:'shopping',name:'HETRAS',ko:'헤트라스',description:'東大門香氛／生活用品購物收藏。'},
+  {id:'chaakan',area:'東大門',category:'shopping',name:'CHAAKAN｜착한구두',ko:'착한구두',description:'鞋款店；已加入收藏。'},
+  {id:'dundun',area:'東大門',category:'shopping',name:'dundun 東大門',ko:'던던 동대문',description:'綜合購物商場，含大創。'},
+  {id:'apm',area:'東大門',category:'shopping',name:'apM 本館',ko:'apM 플레이스',description:'批發商場；B1 LONDON FLAT B123，批發購買可能要求同款兩件。',note:'彈性安排'},
   {id:'goto',area:'高速巴士地下街',category:'shopping',name:'高速巴士地下街 GOTO MALL',ko:'고투몰',description:'平價服飾、大衣、毛衣、褲子與包包。',note:'建議預留較長購物時間'},
   {id:'emart',area:'新村',category:'shopping',name:'E-Mart 新村店',ko:'이마트 신촌점',description:'零食、泡麵、食品與 1+1 採買。'},
 ];
@@ -72,7 +68,7 @@ const dayPlans = [
 ];
 
 const naverSearch = (query: string) => 'https://map.naver.com/p/search/' + encodeURIComponent(query);
-const priceText = (p: Place) => p.category === 'food' ? '實際菜單價格待核實' : '依商品／品項';
+const priceText = (p: Place) => p.menu?.length ? '已找到可查證菜單' : p.category === 'food' ? '目前沒有可核實的公開價格，不顯示猜測數字' : '依商品／品項現場標價';
 
 function useCountdown() {
   const [now, setNow] = useState(Date.now());
@@ -144,7 +140,7 @@ function FlightLeg({date,fromTime,from,toTime,to,flight,duration}:{date:string;f
 }
 
 function StoreChoice({place}:{place:Place}) {
-  return <div className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></div>;
+  return <div className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}>{place.image?<img src={place.image} alt={place.name}/>:<><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></>}</div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></div>;
 }
 
 function AreaChoices({area}:{area:string}) {
@@ -173,13 +169,16 @@ function ItineraryPage() {
 
 function PlaceCard({place}:{place:Place}) {
   const [copied,setCopied]=useState(false);
-  const copy=async()=>{try{await navigator.clipboard.writeText(place.ko);setCopied(true);window.setTimeout(()=>setCopied(false),1600);}catch{window.prompt('複製韓文店名',place.ko);}};
-  return <article className="place-card"><div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}><span>{place.category==='food'?'FOOD NOTE':'SHOP NOTE'}</span><strong>{place.name}</strong></div>
-    <div className="place-card-body"><div className="place-card-top"><span className="place-area">{place.area}</span>{place.note&&<span className="place-tag">{place.note}</span>}</div><h3>{place.name}</h3><p className="place-ko">{place.ko}</p><p className="place-desc">{place.description}</p>{place.mustOrder&&<div className="must-order"><span>推薦重點</span><strong>{place.mustOrder}</strong></div>}<div className="price-note">{priceText(place)}</div>
-      <div className="place-actions"><button onClick={copy} className="text-action"><Copy size={14}/>{copied?'已複製':'複製韓文店名'}</button><a href={naverSearch(place.ko)} target="_blank" rel="noreferrer" className="text-action">NAVER 地圖 <ArrowUpRight size={14}/></a></div></div>
+  const copy=async()=>{const text=place.address||place.ko;try{await navigator.clipboard.writeText(text);setCopied(true);window.setTimeout(()=>setCopied(false),1600);}catch{window.prompt('複製韓文地址／店名',text);}};
+  return <article className="place-card"><div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}>{place.image?<img src={place.image} alt={place.name}/>:<><span>{place.category==='food'?'FOOD NOTE':'SHOP NOTE'}</span><strong>{place.name}</strong></>}</div>
+    <div className="place-card-body"><div className="place-card-top"><span className="place-area">{place.area}</span>{place.note&&<span className="place-tag">{place.note}</span>}</div><h3>{place.name}</h3><p className="place-ko">{place.ko}</p><p className="place-desc">{place.description}</p>
+      {place.mustOrder&&<div className="must-order"><span>推薦品項</span><strong>{place.mustOrder}</strong></div>}
+      {place.menu?.length?<div className="menu-prices"><div className="menu-prices-title">菜單價格 <span>韓元 KRW</span></div>{place.menu.map(item=><div className="menu-price-row" key={item.name}><span>{item.name}</span><strong>{item.price}</strong></div>)}<a className="menu-source" href={place.menuSource} target="_blank" rel="noreferrer">價格來源：{place.menuUpdated||'公開菜單'} <ExternalLink size={12}/></a></div>:<div className="price-note">{priceText(place)}</div>}
+      {place.address&&<div className="place-address"><span>韓文地址</span><strong>{place.address}</strong></div>}
+      {place.hours&&<div className="place-hours"><Clock3 size={13}/>{place.hours}</div>}
+      <div className="place-actions"><button onClick={copy} className="text-action"><Copy size={14}/>{copied?'已複製':place.address?'複製韓文地址':'複製韓文店名'}</button><a href={naverSearch(place.address||place.ko)} target="_blank" rel="noreferrer" className="text-action">NAVER 地圖 <ArrowUpRight size={14}/></a></div></div>
   </article>;
 }
-
 function PlacesPage() {
   const [params,setParams]=useSearchParams();
   const [query,setQuery]=useState('');
