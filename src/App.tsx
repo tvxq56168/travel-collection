@@ -1,300 +1,261 @@
-import { useEffect, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import {
-  CalendarDays,
-  Camera,
-  CheckSquare,
-  ChevronRight,
-  Clock3,
-  Compass,
-  House,
-  MapPinned,
-  Plane,
-  ShieldCheck,
-  Utensils,
+  AlertTriangle, ArrowRight, ArrowUpRight, CalendarDays, Camera, Check,
+  CheckCircle2, CheckSquare, ChevronDown, ChevronRight, Clock3, Compass,
+  Copy, CreditCard, Download, ExternalLink, House, Luggage, MapPin, MapPinned,
+  Navigation, Plane, Plus, Search, ShieldCheck, ShoppingBag, Store, TrainFront,
+  Utensils, X,
 } from 'lucide-react';
-import { NavLink, Route, Routes } from 'react-router-dom';
+import { NavLink, Route, Routes, useNavigate, useSearchParams } from 'react-router-dom';
 import { isSupabaseConfigured } from './lib/supabase';
 
-const tripStart = new Date('2026-12-21T07:05:00+08:00').getTime();
+type Category = 'food' | 'shopping';
+type Place = {
+  id: string; area: string; category: Category; name: string; ko: string;
+  description: string; mustOrder?: string; note?: string;
+};
 
-const navigation = [
-  { to: '/', label: '旅行首頁', icon: House, end: true },
-  { to: '/itinerary', label: '每日行程', icon: CalendarDays },
-  { to: '/places', label: '店家', icon: Utensils },
-  { to: '/transport', label: '交通指南', icon: MapPinned },
-  { to: '/flights', label: '航班行程', icon: Plane },
-  { to: '/packing', label: '行李清單', icon: CheckSquare },
-  { to: '/photos', label: '照片收藏', icon: Camera },
+const places: Place[] = [
+  {id:'gim-suk',area:'弘大',category:'food',name:'金熟成',ko:'김숙성',description:'熟成豬肉、水芹菜。',mustOrder:'熟成五花肉、水芹菜'},
+  {id:'donjunam',area:'弘大',category:'food',name:'Donjunam',ko:'돈주는남자',description:'濟州豬肉、炭火初烤。',mustOrder:'濟州豬肉拼盤'},
+  {id:'git-tteul',area:'弘大',category:'food',name:'GIT TTEUL',ko:'깃뜰',description:'利川豬肉拼盤。',mustOrder:'豬肉拼盤'},
+  {id:'bongsan',area:'弘大',category:'food',name:'鳳山精肉',ko:'봉산정육',description:'1++ 韓牛及牛舌。',mustOrder:'特上牛舌、韓牛'},
+  {id:'hansabal',area:'弘大',category:'food',name:'一沙鉢居酒屋',ko:'한사발포차 홍대점',description:'韓式居酒屋與下酒菜。'},
+  {id:'iga',area:'弘大',category:'food',name:'李家小章魚',ko:'이가네쭈꾸미 홍대본점',description:'乾炒型小章魚，無湯汁。',mustOrder:'乾炒小章魚'},
+  {id:'yop',area:'弘大',category:'food',name:'獵奇辣炒年糕',ko:'동대문엽기떡볶이 홍대점',description:'韓式辣炒年糕，可依當天口味選擇口味。',mustOrder:'原味／玫瑰／麻辣玫瑰（口味待選）'},
+  {id:'bbq-chicken',area:'弘大',category:'food',name:'BBQ 炸雞 弘大店',ko:'BBQ치킨 홍대점',description:'韓式炸雞；實際分店與菜單待確認。'},
+  {id:'eggdrop',area:'弘大',category:'food',name:'Egg Drop 弘大店',ko:'에그드랍 홍대점',description:'韓式蛋沙拉／蛋三明治。',mustOrder:'招牌蛋三明治'},
+  {id:'yeonnam-jokbal',area:'延南洞',category:'food',name:'延南豬腳 1987',ko:'연남족발1987',description:'炸豬腳及傳統豬腳。',mustOrder:'炸豬腳'},
+  {id:'peace-yeonnam',area:'延南洞',category:'food',name:'和平延南',ko:'평화연남',description:'章魚、牛腸、鮮蝦鍋，有湯汁。',mustOrder:'章魚牛腸鮮蝦鍋'},
+  {id:'brothers-yeonnam',area:'延南洞',category:'food',name:'兄弟特殊部位烤肉 延南店',ko:'형제특수부위 연남점',description:'特殊部位烤肉，與孔德店同品牌。',mustOrder:'橫膈膜、松阪豬'},
+  {id:'mandong',area:'延南洞',category:'food',name:'萬東製菓',ko:'만동제과 연남',description:'延南洞麵包店。',mustOrder:'蒜香麵包'},
+  {id:'little-victory',area:'延南洞',category:'food',name:'Little Victory',ko:'리틀빅토리 연남',description:'延南洞甜點店。',mustOrder:'可麗露'},
+  {id:'chimney',area:'弘大',category:'food',name:'Chimney Mansion',ko:'Chimney Mansion',description:'煙囪麵包。',mustOrder:'煙囪麵包'},
+  {id:'gopchang',area:'新村',category:'food',name:'善良烤腸',ko:'착한곱창 신촌',description:'已選定的新村烤腸店。',mustOrder:'綜合烤腸（品項以現場菜單為準）'},
+  {id:'sosin',area:'新村',category:'food',name:'新村辣燉牛排骨',ko:'소신이쏘 신촌본점',description:'辣燉牛排骨，可選辣度。',mustOrder:'辣燉牛排骨／奶油口味'},
+  {id:'standard',area:'聖水洞',category:'food',name:'Standard Bread',ko:'스탠다드브레드 성수',description:'麵包、吐司，適合早餐或外帶。',mustOrder:'吐司、麵包'},
+  {id:'onion',area:'聖水洞',category:'food',name:'Cafe Onion',ko:'어니언 성수',description:'工業風咖啡廳與麵包。',mustOrder:'麵包、咖啡'},
+  {id:'butty',area:'聖水洞',category:'food',name:'BUTTY',ko:'BUTTY',description:'聖水洞三明治店。',mustOrder:'三明治'},
+  {id:'seongsu-jokbal',area:'聖水洞',category:'food',name:'聖水豬腳',ko:'성수족발',description:'聖水洞豬腳店。',mustOrder:'豬腳'},
+  {id:'jojo',area:'聖水洞',category:'food',name:'JOJO 蛤蜊刀削麵',ko:'조조칼국수 성수점',description:'蛤蜊湯刀削麵，適合冬天。',mustOrder:'蛤蜊刀削麵'},
+  {id:'gongneung',area:'東大門',category:'food',name:'孔陵一隻雞 東大門店',ko:'공릉닭한마리 동대문점',description:'之前吃過且喜歡，東大門店優先。',mustOrder:'一隻雞湯、麵條'},
+  {id:'rijeongwon',area:'孔德',category:'food',name:'利庭園 孔德店',ko:'리정원 공덕점',description:'花切乾式熟成肉，店員代烤。',mustOrder:'熟成五花肉'},
+  {id:'brothers-gongdeok',area:'孔德',category:'food',name:'兄弟特殊部位烤肉 孔德店',ko:'형제특수부위 공덕점',description:'特殊部位烤肉；與延南店同品牌。',mustOrder:'特殊部位、松阪豬'},
+  {id:'mapo-samgyetang',area:'孔德',category:'food',name:'麻浦元祖人蔘雞湯',ko:'마포원조삼계탕',description:'傳統人蔘雞湯。',mustOrder:'原味人蔘雞湯'},
+  {id:'mangwon-market',area:'望遠市場',category:'food',name:'望遠市場',ko:'망원시장',description:'傳統市場與各式小吃；各攤營業時間不同。',mustOrder:'依當天想吃的小吃選擇'},
+  {id:'ugly-bakery',area:'望遠市場',category:'food',name:'Ugly Bakery',ko:'어글리베이커리',description:'內餡豐富的麵包店。',mustOrder:'抹茶／大蔥麵包（品項依當日供應）'},
+  {id:'musinsa-hd',area:'弘大',category:'shopping',name:'MUSINSA Store 弘大',ko:'무신사 스토어 홍대',description:'多品牌韓系服飾。'},
+  {id:'off-pharmacy',area:'弘大',category:'shopping',name:'OFF Pharmacy',ko:'OFF Pharmacy 홍대',description:'生活選物；門市商品資訊待確認。'},
+  {id:'loofon',area:'弘大',category:'shopping',name:'LOOFON',ko:'LOOFON 홍대',description:'女裝。'},
+  {id:'koclo',area:'弘大',category:'shopping',name:'KO&CLO',ko:'KO&CLO 홍대',description:'簡約風格服飾。'},
+  {id:'hemeko',area:'弘大',category:'shopping',name:'HEMEKO 弘大店',ko:'헤메코 홍대점',description:'彩妝、小眾品牌與刷具。'},
+  {id:'musinsa-mega',area:'聖水洞',category:'shopping',name:'MUSINSA Mega Store',ko:'무신사 메가스토어 성수',description:'大型多品牌服飾店。'},
+  {id:'musinsa-daelim',area:'聖水洞',category:'shopping',name:'MUSINSA 大林倉庫',ko:'무신사 대림창고',description:'倉庫型服飾門市。'},
+  {id:'olive-n',area:'聖水洞',category:'shopping',name:'Olive Young N 聖水旗艦店',ko:'올리브영 N 성수',description:'保養、彩妝與藥妝；已指定前往。'},
+  {id:'nyunyu',area:'聖水洞',category:'shopping',name:'NYUNYU 聖水店',ko:'뉴뉴 성수',description:'飾品、帽子與配件。'},
+  {id:'chaakan',area:'聖水洞',category:'shopping',name:'CHAAKAN｜착한구두',ko:'착한구두',description:'鞋款店；已加入收藏。'},
+  {id:'dundun',area:'東大門',category:'shopping',name:'dundun 東大門',ko:'던던 동대문',description:'綜合購物商場。'},
+  {id:'hyundai-outlet',area:'東大門',category:'shopping',name:'現代 City Outlet 東大門',ko:'현대시티아울렛 동대문점',description:'品牌服飾與折扣購物。'},
+  {id:'apm',area:'東大門',category:'shopping',name:'apM 本館',ko:'apM 동대문',description:'批發商場；可能有同款至少兩件的購買條件。',note:'彈性安排'},
+  {id:'olive-doota',area:'東大門',category:'shopping',name:'Olive Young DOOTA',ko:'올리브영 두타점',description:'東大門補貨選項。'},
+  {id:'goto',area:'高速巴士地下街',category:'shopping',name:'高速巴士地下街 GOTO MALL',ko:'고투몰',description:'平價服飾、大衣、毛衣、褲子與包包。',note:'建議預留較長購物時間'},
+  {id:'emart',area:'新村',category:'shopping',name:'E-Mart 新村店',ko:'이마트 신촌점',description:'零食、泡麵、食品與 1+1 採買。'},
 ];
+
+const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
+const dayPlans = [
+  {date:'12/21',weekday:'一',title:'抵達首爾・弘大與延南洞',areas:['弘大','延南洞'],summary:'10:30 抵達仁川機場，搭 AREX 前往弘大入口站，先換匯、寄放行李。',focus:'抵達日先以弘大周邊為主，不安排固定用餐時間。'},
+  {date:'12/22',weekday:'二',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞集中逛美妝、服飾與咖啡麵包店，之後前往孔德。',focus:'美食與購物混合收藏，當天依體力及想吃的店彈性選擇。'},
+  {date:'12/23',weekday:'三',title:'高速巴士地下街・東大門',areas:['高速巴士地下街','東大門'],summary:'先逛 GOTO MALL，再安排東大門購物及孔陵一隻雞。',focus:'GOTO MALL 建議保留 3–4 小時；apM 為彈性選項。'},
+  {date:'12/24',weekday:'四',title:'望遠市場・新村・弘大',areas:['望遠市場','新村','弘大'],summary:'望遠市場小吃、E-Mart 新村採買，再回弘大周邊。',focus:'望遠市場避開週一；各攤營業時間不同。'},
+  {date:'12/25',weekday:'五',title:'醫美・返台',areas:[],summary:'最後一天安排醫美，之後前往仁川機場搭乘 BR159。',focus:'醫美療程與搭機間隔需依診所及醫師指示確認。'},
+];
+
+const naverSearch = (query: string) => 'https://map.naver.com/p/search/' + encodeURIComponent(query);
+const priceText = (p: Place) => p.category === 'food' ? '實際菜單價格待核實' : '依商品／品項';
 
 function useCountdown() {
   const [now, setNow] = useState(Date.now());
+  useEffect(() => { const timer = window.setInterval(() => setNow(Date.now()), 1000); return () => window.clearInterval(timer); }, []);
+  const end = new Date('2026-12-21T07:05:00+08:00').getTime();
+  const left = Math.max(0, end - now);
+  return {days:Math.floor(left/86400000),hours:Math.floor(left%86400000/3600000),minutes:Math.floor(left%3600000/60000),seconds:Math.floor(left%60000/1000),started:now>=end};
+}
 
-  useEffect(() => {
-    const timer = window.setInterval(() => setNow(Date.now()), 1000);
-    return () => window.clearInterval(timer);
-  }, []);
-
-  const remaining = Math.max(0, tripStart - now);
-  return {
-    days: Math.floor(remaining / 86_400_000),
-    hours: Math.floor((remaining % 86_400_000) / 3_600_000),
-    minutes: Math.floor((remaining % 3_600_000) / 60_000),
-    seconds: Math.floor((remaining % 60_000) / 1000),
-    started: now >= tripStart,
-  };
+function PageHeading({eyebrow,title,description}:{eyebrow:string;title:string;description:string}) {
+  return <div className="page-heading"><div className="eyebrow">{eyebrow}</div><h1>{title}</h1><p>{description}</p></div>;
 }
 
 function Sidebar() {
-  return (
-    <aside className="sidebar">
-      <div className="brand">
-        <div className="brand-mark"><Compass size={19} strokeWidth={1.55} /></div>
-        <div>
-          <div className="brand-name">TRAVEL COLLECTION</div>
-          <div className="brand-subtitle">A JOURNEY, WELL KEPT</div>
-        </div>
-      </div>
-      <div className="sidebar-label">YOUR JOURNEY</div>
-      <nav className="side-nav" aria-label="主要導覽">
-        {navigation.map(({ to, label, icon: Icon, end }) => (
-          <NavLink key={to} to={to} end={end} className={({ isActive }) => isActive ? 'nav-link active' : 'nav-link'}>
-            <Icon size={17} strokeWidth={1.55} />
-            <span>{label}</span>
-          </NavLink>
-        ))}
-      </nav>
-      <div className="sidebar-bottom">
-        <div className="read-only-note"><ShieldCheck size={15} /> 同行者唯讀瀏覽</div>
-        <NavLink to="/admin" className="admin-link">管理者入口 <ChevronRight size={14} /></NavLink>
-        <div className="sidebar-edition">SEOUL EDITION · 2026</div>
-      </div>
-    </aside>
-  );
+  const links = [
+    {to:'/',label:'旅行首頁',icon:House,end:true},{to:'/itinerary',label:'每日行程',icon:CalendarDays},
+    {to:'/places',label:'店家',icon:Utensils},{to:'/transport',label:'交通指南',icon:MapPinned},
+    {to:'/flights',label:'航班行程',icon:Plane},{to:'/packing',label:'行李清單',icon:CheckSquare},
+    {to:'/photos',label:'照片收藏',icon:Camera},
+  ];
+  return <aside className="sidebar">
+    <div className="brand"><div className="brand-mark"><Compass size={19}/></div><div><div className="brand-name">TRAVEL COLLECTION</div><div className="brand-subtitle">A JOURNEY, WELL KEPT</div></div></div>
+    <div className="sidebar-label">YOUR JOURNEY</div>
+    <nav className="side-nav">{links.map(({to,label,icon:Icon,end})=><NavLink key={to} to={to} end={end} className={({isActive})=>isActive?'nav-link active':'nav-link'}><Icon size={17}/><span>{label}</span></NavLink>)}</nav>
+    <div className="sidebar-bottom"><div className="read-only-note"><ShieldCheck size={15}/> 同行者免登入・唯讀</div><NavLink to="/admin" className="admin-link">管理者入口 <ChevronRight size={14}/></NavLink><div className="sidebar-edition">SEOUL EDITION · 2026</div></div>
+  </aside>;
 }
 
 function MobileHeader() {
-  return (
-    <header className="mobile-header">
-      <div className="brand-mark"><Compass size={17} strokeWidth={1.55} /></div>
-      <span className="mobile-brand">TRAVEL COLLECTION</span>
-      <NavLink to="/admin" aria-label="管理者入口" className="mobile-admin"><ShieldCheck size={18} /></NavLink>
-    </header>
-  );
+  return <header className="mobile-header"><div className="brand-mark"><Compass size={17}/></div><span className="mobile-brand">TRAVEL COLLECTION</span><NavLink to="/admin" className="mobile-admin" aria-label="管理者入口"><ShieldCheck size={18}/></NavLink></header>;
 }
 
 function MobileNav() {
-  const mobileItems = navigation.filter(item => item.to !== "/flights").map(item => ({...item,label: ({"/":"首頁","/itinerary":"行程","/places":"店家","/transport":"交通","/packing":"準備","/photos":"照片"} as Record<string,string>)[item.to] || item.label}));
-  return (
-    <nav className="mobile-nav" aria-label="手機導覽">
-      {mobileItems.map(({ to, label, icon: Icon, end }) => (
-        <NavLink key={to} to={to} end={end} className={({ isActive }) => isActive ? 'mobile-nav-link active' : 'mobile-nav-link'}>
-          <Icon size={18} strokeWidth={1.65} />
-          <span>{label}</span>
-        </NavLink>
-      ))}
-    </nav>
-  );
+  const links=[{to:'/',label:'首頁',icon:House,end:true},{to:'/itinerary',label:'行程',icon:CalendarDays},{to:'/places',label:'店家',icon:Utensils},{to:'/transport',label:'交通',icon:MapPinned},{to:'/flights',label:'航班',icon:Plane},{to:'/packing',label:'準備',icon:CheckSquare}];
+  return <nav className="mobile-nav">{links.map(({to,label,icon:Icon,end})=><NavLink key={to} to={to} end={end} className={({isActive})=>isActive?'mobile-nav-link active':'mobile-nav-link'}><Icon size={18}/><span>{label}</span></NavLink>)}</nav>;
 }
 
-function PageHeading({ eyebrow, title, description }: { eyebrow: string; title: string; description: string }) {
-  return (
-    <div className="page-heading">
-      <div className="eyebrow">{eyebrow}</div>
-      <h1>{title}</h1>
-      <p>{description}</p>
-    </div>
-  );
-}
+function SiteFooter() { return <footer className="site-footer"><span>TRAVEL COLLECTION</span><i>·</i> A personal travel journal</footer>; }
 
 function HomePage() {
-  const countdown = useCountdown();
-
-  return (
-    <>
-      <section className="hero">
-        <div className="hero-topline">
-          <span>VOL. 01 / WINTER 2026</span>
-          <span className="hero-topline-rule" />
-          <span>SOUTH KOREA</span>
-        </div>
-        <div className="hero-main">
-          <div className="hero-copy">
-            <div className="hero-kicker">12.21 — 12.25 <span>·</span> 5 DAYS / 4 NIGHTS</div>
-            <h1>SEOUL<span>.</span></h1>
-            <p>首爾・冬日旅行</p>
-            <div className="hero-location"><span className="hero-location-mark" /> SOUTH KOREA <span className="hero-location-divider">/</span> 首爾</div>
-          </div>
-          <div className="hero-photo" role="img" aria-label="首爾冬季城市景色">
-            <div className="hero-photo-caption">
-              <span>DESTINATION / 001</span>
-              <strong>Seoul, South Korea</strong>
-            </div>
-          </div>
-        </div>
-        <div className="hero-index">21 DEC — 25 DEC</div>
-      </section>
-
-      <section className="countdown-card">
-        <div className="countdown-heading">
-          <div>
-            <div className="eyebrow">COUNTING DOWN TO TAKEOFF</div>
-            <h2>{countdown.started ? '旅程已經開始' : '下一站，首爾。'}</h2>
-          </div>
-          <div className="countdown-icon"><Clock3 size={19} strokeWidth={1.5} /></div>
-        </div>
-        {countdown.started ? (
-          <p className="countdown-started">祝旅途順利，享受首爾的每一天。</p>
-        ) : (
-          <div className="countdown-units">
-            <CountdownUnit value={countdown.days} label="天" />
-            <span className="countdown-divider" />
-            <CountdownUnit value={countdown.hours} label="小時" />
-            <span className="countdown-divider" />
-            <CountdownUnit value={countdown.minutes} label="分鐘" />
-            <span className="countdown-divider" />
-            <CountdownUnit value={countdown.seconds} label="秒" />
-          </div>
-        )}
-        <div className="countdown-foot"><span className="countdown-foot-dot" /> 2026.12.21 MON · 07:05 TPE</div>
-      </section>
-
-      <section className="flight-preview">
-        <div className="flight-preview-heading">
-          <div>
-            <div className="eyebrow">FLIGHT DETAILS</div>
-            <h2>航班行程</h2>
-          </div>
-          <NavLink to="/flights" className="flight-more">完整資訊 <ChevronRight size={14} /></NavLink>
-        </div>
-        <div className="flight-preview-card">
-          <div className="flight-leg">
-            <div className="flight-leg-date">去程｜12 月 21 日</div>
-            <div className="flight-leg-route">
-              <div className="flight-airport"><strong>07:05</strong><span>台北 TPE</span></div>
-              <div className="flight-middle"><small>2 小時 25 分</small><div className="flight-track"><Plane size={19} strokeWidth={1.6} aria-hidden="true" /></div><span>BR 170</span></div>
-              <div className="flight-airport right"><strong>10:30</strong><span>首爾 ICN</span></div>
-            </div>
-          </div>
-          <div className="flight-preview-divider" />
-          <div className="flight-leg">
-            <div className="flight-leg-date">回程｜12 月 25 日</div>
-            <div className="flight-leg-route">
-              <div className="flight-airport"><strong>19:45</strong><span>首爾 ICN</span></div>
-              <div className="flight-middle"><small>2 小時 55 分</small><div className="flight-track"><Plane size={19} strokeWidth={1.6} aria-hidden="true" /></div><span>BR 159</span></div>
-              <div className="flight-airport right"><strong>21:40</strong><span>台北 TPE</span></div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section className="notice-card">
-        <div className="notice-icon"><ShieldCheck size={18} strokeWidth={1.6} /></div>
-        <div><strong>同行者免登入即可查看</strong><p>把網址分享給同行者即可瀏覽；旅行內容由管理者統一維護，同行者僅能查看。</p></div>
-      </section>
-      <div className="home-signoff">A LITTLE JOURNEY, A LOT TO REMEMBER.</div>
-    </>
-  );
+  const c=useCountdown();
+  return <>
+    <section className="hero"><div className="hero-topline"><span>VOL. 01 / WINTER 2026</span><span className="hero-topline-rule"/><span>SOUTH KOREA</span></div>
+      <div className="hero-main"><div className="hero-copy"><div className="hero-kicker">12.21 — 12.25 <span>·</span> 5 DAYS / 4 NIGHTS</div><h1>SEOUL<span>.</span></h1><p>首爾・冬日旅行</p><div className="hero-location"><span className="hero-location-mark"/> SOUTH KOREA <span className="hero-location-divider">/</span> 首爾</div></div>
+      <div className="hero-photo" role="img" aria-label="首爾城市景色"><div className="hero-photo-caption"><span>DESTINATION / 001</span><strong>Seoul, South Korea</strong></div></div></div><div className="hero-index">21 DEC — 25 DEC</div></section>
+    <section className="countdown-card"><div className="countdown-heading"><div><div className="eyebrow">COUNTING DOWN TO TAKEOFF</div><h2>{c.started?'旅程已經開始':'下一站，首爾。'}</h2></div><div className="countdown-icon"><Clock3 size={19}/></div></div>
+      {c.started?<p className="countdown-started">祝旅途順利，享受首爾的每一天。</p>:<div className="countdown-units"><Countdown value={c.days} label="天"/><span className="countdown-divider"/><Countdown value={c.hours} label="小時"/><span className="countdown-divider"/><Countdown value={c.minutes} label="分鐘"/><span className="countdown-divider"/><Countdown value={c.seconds} label="秒"/></div>}
+      <div className="countdown-foot"><span className="countdown-foot-dot"/> 2026.12.21 MON · 07:05 TPE</div></section>
+    <section className="flight-preview"><div className="flight-preview-heading"><div><div className="eyebrow">FLIGHT DETAILS</div><h2>航班行程</h2></div><NavLink to="/flights" className="flight-more">完整資訊 <ChevronRight size={14}/></NavLink></div><FlightCard compact/></section>
+    <section className="home-plan"><div className="section-title-row"><div><div className="eyebrow">YOUR FIVE DAYS</div><h2>旅行行程</h2></div><NavLink to="/itinerary" className="flight-more">查看每日行程 <ChevronRight size={14}/></NavLink></div>
+      <div className="home-days">{dayPlans.map((d,i)=><NavLink to="/itinerary" key={d.date} className="home-day"><span className="home-day-no">0{i+1}</span><span className="home-day-date">{d.date}</span><span className="home-day-title">{d.title}</span><ChevronRight size={15}/></NavLink>)}</div></section>
+    <section className="notice-card"><div className="notice-icon"><ShieldCheck size={18}/></div><div><strong>同行者免登入即可查看</strong><p>把網址分享給同行者即可瀏覽；旅行內容由管理者統一維護，同行者僅能查看。</p></div></section>
+    <div className="home-signoff">A LITTLE JOURNEY, A LOT TO REMEMBER.</div>
+  </>;
 }
 
-function CountdownUnit({ value, label }: { value: number; label: string }) {
-  return <div className="countdown-unit"><strong>{String(value).padStart(2, '0')}</strong><span>{label}</span></div>;
+function Countdown({value,label}:{value:number;label:string}) { return <div className="countdown-unit"><strong>{String(value).padStart(2,'0')}</strong><span>{label}</span></div>; }
+
+function FlightCard({compact=false}:{compact?:boolean}) {
+  return <div className="flight-preview-card">
+    <FlightLeg date="去程｜12 月 21 日" fromTime="07:05" from="台北 TPE" toTime="10:30" to="首爾 ICN" flight="BR 170" duration="2 小時 25 分"/>
+    <div className="flight-preview-divider"/>
+    <FlightLeg date="回程｜12 月 25 日" fromTime="19:45" from="首爾 ICN" toTime="21:40" to="台北 TPE" flight="BR 159" duration="2 小時 55 分"/>
+    {!compact&&<div className="flight-note">航班時間以航空公司及電子機票資訊為準。</div>}
+  </div>;
+}
+function FlightLeg({date,fromTime,from,toTime,to,flight,duration}:{date:string;fromTime:string;from:string;toTime:string;to:string;flight:string;duration:string}) {
+  return <div className="flight-leg"><div className="flight-leg-date">{date}</div><div className="flight-leg-route"><div className="flight-airport"><strong>{fromTime}</strong><span>{from}</span></div><div className="flight-middle"><small>{duration}</small><div className="flight-track"><Plane size={18}/></div><span>{flight}</span></div><div className="flight-airport right"><strong>{toTime}</strong><span>{to}</span></div></div></div>;
 }
 
-function QuickCard({ to, icon, title, detail, number }: { to: string; icon: React.ReactNode; title: string; detail: string; number: string }) {
-  return (
-    <NavLink to={to} className="quick-card">
-      <span className="quick-number">{number}</span>
-      <div className="quick-icon">{icon}</div>
-      <div className="quick-text"><strong>{title}</strong><span>{detail}</span></div>
-      <ChevronRight size={16} className="quick-arrow" />
-    </NavLink>
-  );
+function StoreChoice({place}:{place:Place}) {
+  return <div className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></div>;
 }
 
-function EmptyPage({ eyebrow, title, description, icon: Icon, note }: {
-  eyebrow: string;
-  title: string;
-  description: string;
-  icon: typeof CalendarDays;
-  note: string;
-}) {
-  return (
-    <>
-      <PageHeading eyebrow={eyebrow} title={title} description={description} />
-      <section className="empty-panel">
-        <div className="empty-icon"><Icon size={24} strokeWidth={1.5} /></div>
-        <h2>內容準備中</h2>
-        <p>{note}</p>
-        <span className="empty-footnote">正式內容將由管理後台維護，資料確認後才會公開顯示。</span>
-      </section>
-    </>
-  );
+function AreaChoices({area}:{area:string}) {
+  const nav=useNavigate();
+  const food=places.filter(p=>p.area===area&&p.category==='food');
+  const shopping=places.filter(p=>p.area===area&&p.category==='shopping');
+  const shownFood=food.slice(0,2), shownShopping=shopping.slice(0,2);
+  return <section className="day-area"><div className="day-area-head"><div><span className="eyebrow">{area.toUpperCase()} / AREA</span><h3>{area}</h3></div><a href={naverSearch(area+' 서울')} target="_blank" rel="noreferrer" className="map-mini-link"><MapPin size={14}/> 地區地圖</a></div>
+    <div className="choice-section"><h4><Utensils size={16}/> 美食選擇</h4>{food.length?<div className="choice-grid">{shownFood.map(p=><StoreChoice key={p.id} place={p}/>)}</div>:<p className="choice-empty">目前沒有收藏美食。</p>}<button className="choice-all" onClick={()=>nav('/places?area='+encodeURIComponent(area)+'&category=food')}>查看全部 {food.length} 間美食 <ArrowRight size={16}/></button></div>
+    <div className="choice-section"><h4><ShoppingBag size={16}/> 購物選擇</h4>{shopping.length?<div className="choice-grid">{shownShopping.map(p=><StoreChoice key={p.id} place={p}/>)}</div>:<p className="choice-empty">目前沒有收藏購物店家。</p>}<button className="choice-all" onClick={()=>nav('/places?area='+encodeURIComponent(area)+'&category=shopping')}>查看此區全部購物店家 <ArrowRight size={16}/></button></div>
+  </section>;
 }
 
 function ItineraryPage() {
-  return <EmptyPage eyebrow="DAY BY DAY" title="每日行程" description="依日期查看每天安排，保留彈性，不需要把每個時段排滿。" icon={CalendarDays} note="每日行程、地點、備註與地圖連結會集中在這裡。" />;
+  const [selected,setSelected]=useState(0);
+  const day=dayPlans[selected];
+  return <>
+    <PageHeading eyebrow="DAY BY DAY" title="每日行程" description="依日期查看每天安排；美食與購物分開呈現，當天依照喜好自由選擇。"/>
+    <div className="itinerary-tabs">{dayPlans.map((d,i)=><button key={d.date} className={selected===i?'day-tab selected':'day-tab'} onClick={()=>setSelected(i)}><small>DAY 0{i+1}</small><strong>{d.date}</strong><span>週{d.weekday}</span></button>)}</div>
+    <section className="day-intro"><span className="eyebrow">DAY 0{selected+1} / {day.date} · 2026</span><h2>{day.title}</h2><p>{day.summary}</p><span className="draft-note">{day.focus}</span></section>
+    {selected===0&&<div className="arrival-strip"><div><span className="eyebrow">ARRIVAL</span><strong>10:30　仁川機場 ICN</strong><p>AREX → 弘大入口站 3 號出口 → Money Box 延南店 → 住宿寄放行李</p></div><a href="http://xhslink.com/o/1FRCB4RfVuW" target="_blank" rel="noreferrer">機場到弘大教學 <ExternalLink size={13}/></a></div>}
+    {selected===4&&<div className="arrival-strip"><div><span className="eyebrow">RETURN FLIGHT</span><strong>19:45　BR 159</strong><p>醫美診所與療程時間待確認，需預留前往仁川機場及登機時間。</p></div><NavLink to="/flights">航班資訊 <ChevronRight size={14}/></NavLink></div>}
+    <div className="day-regions"><h3>地區美食與購物選擇</h3>{day.areas.length?day.areas.map(area=><AreaChoices key={area} area={area}/>):<div className="empty-panel compact-empty"><p>當日以醫美與返程為主，診所及療程確認後再補入。</p></div>}</div>
+  </>;
+}
+
+function PlaceCard({place}:{place:Place}) {
+  const [copied,setCopied]=useState(false);
+  const copy=async()=>{try{await navigator.clipboard.writeText(place.ko);setCopied(true);window.setTimeout(()=>setCopied(false),1600);}catch{window.prompt('複製韓文店名',place.ko);}};
+  return <article className="place-card"><div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}><span>{place.category==='food'?'FOOD NOTE':'SHOP NOTE'}</span><strong>{place.name}</strong></div>
+    <div className="place-card-body"><div className="place-card-top"><span className="place-area">{place.area}</span>{place.note&&<span className="place-tag">{place.note}</span>}</div><h3>{place.name}</h3><p className="place-ko">{place.ko}</p><p className="place-desc">{place.description}</p>{place.mustOrder&&<div className="must-order"><span>推薦重點</span><strong>{place.mustOrder}</strong></div>}<div className="price-note">{priceText(place)}</div>
+      <div className="place-actions"><button onClick={copy} className="text-action"><Copy size={14}/>{copied?'已複製':'複製韓文店名'}</button><a href={naverSearch(place.ko)} target="_blank" rel="noreferrer" className="text-action">NAVER 地圖 <ArrowUpRight size={14}/></a></div></div>
+  </article>;
 }
 
 function PlacesPage() {
-  return <EmptyPage eyebrow="PLACES & FOOD" title="美食與購物" description="把想去的店集中收藏，當天依照位置與心情決定要去哪一家。" icon={Utensils} note="每家店會整理中文店名、韓文店名、韓文地址、必點推薦、實際菜單價格、營業資訊與 NAVER 地圖導航。未查證的價格不會當成實際價格顯示。" />;
+  const [params,setParams]=useSearchParams();
+  const [query,setQuery]=useState('');
+  const area=params.get('area')||'全部';
+  const category=params.get('category')||'all';
+  const filtered=useMemo(()=>places.filter(p=>(area==='全部'||p.area===area)&&(category==='all'||p.category===category)&&(!query||[p.name,p.ko,p.description].join(' ').toLowerCase().includes(query.toLowerCase()))),[area,category,query]);
+  const setArea=(v:string)=>{const next=new URLSearchParams(params);if(v==='全部')next.delete('area');else next.set('area',v);setParams(next);};
+  const setCategory=(v:string)=>{const next=new URLSearchParams(params);if(v==='all')next.delete('category');else next.set('category',v);setParams(next);};
+  return <>
+    <PageHeading eyebrow="PLACES & STORES" title="店家" description="依地區整理已收藏的美食與購物店家；價格只顯示已重新核實的資料。"/>
+    <div className="place-tools"><label className="search-box"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="搜尋店名、韓文名稱"/></label><div className="filter-row"><button className={category==='all'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('all')}>全部</button><button className={category==='food'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('food')}><Utensils size={13}/> 美食</button><button className={category==='shopping'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('shopping')}><ShoppingBag size={13}/> 購物</button></div></div>
+    <div className="area-filter">{areaNames.map(a=><button key={a} className={area===a?'area-chip active':'area-chip'} onClick={()=>setArea(a)}>{a}</button>)}</div>
+    <div className="places-result-head"><span>{area==='全部'?'全部地區':area}</span><strong>{filtered.length} 間店家</strong></div>
+    <div className="places-grid">{filtered.map(p=><PlaceCard key={p.id} place={p}/>)}</div>
+    <section className="map-section"><div><span className="eyebrow">NAVER MAP</span><h2>地區地圖與逛街動線</h2><p>先用 NAVER 地圖查看該區收藏店家。完整地圖標記、推薦出口及步行順序，需逐店核對地址與座標後才會標示，避免提供錯誤路線。</p></div><a className="outline-link" href={naverSearch(area==='全部'?'서울 맛집 쇼핑':area+' 서울')} target="_blank" rel="noreferrer">開啟 NAVER 地圖 <ExternalLink size={14}/></a></section>
+  </>;
 }
 
 function TransportPage() {
-  return <EmptyPage eyebrow="GETTING AROUND" title="交通指南" description="從機場到住宿，以及每天移動時需要的交通資訊。" icon={MapPinned} note="會整理機場交通、地鐵路線、轉乘站、車站出口、步行時間與一鍵導航。" />;
+  const [tab,setTab]=useState<'airport'|'daily'|'climate'>('airport');
+  const [direction,setDirection]=useState<'arrival'|'return'>('arrival');
+  return <>
+    <PageHeading eyebrow="GETTING AROUND" title="交通指南" description="機場交通・每日交通・氣候同行卡充值。交通資訊不顯示車資。"/>
+    <div className="transport-tabs"><button className={tab==='airport'?'transport-tab active':'transport-tab'} onClick={()=>setTab('airport')}><Plane size={16}/>機場交通</button><button className={tab==='daily'?'transport-tab active':'transport-tab'} onClick={()=>setTab('daily')}><TrainFront size={16}/>每日交通</button><button className={tab==='climate'?'transport-tab active':'transport-tab'} onClick={()=>setTab('climate')}><CreditCard size={16}/>氣候卡充值</button></div>
+    {tab==='airport'&&<><div className="direction-switch"><button className={direction==='arrival'?'selected':''} onClick={()=>setDirection('arrival')}>去程・抵達韓國</button><button className={direction==='return'?'selected':''} onClick={()=>setDirection('return')}>回程・返回台灣</button></div>
+      <section className="transport-route-card"><span className="eyebrow">AIRPORT RAILROAD / AREX</span><div className="route-stations"><div><strong>{direction==='arrival'?'仁川機場':'弘大入口站'}</strong><span>{direction==='arrival'?'ICN':'홍대입구역'}</span></div><ArrowRight size={22}/><div><strong>{direction==='arrival'?'弘大入口站':'仁川機場'}</strong><span>{direction==='arrival'?'홍대입구역':'ICN'}</span></div></div><div className="route-line"><span>AREX 機場鐵路普通列車</span><small>實際搭乘方向以車站電子看板為準</small></div></section>
+      <div className="step-list">{(direction==='arrival'?[
+        ['01','抵達仁川機場','入境、領取行李。'],['02','尋找 Airport Railroad 指標','前往機場鐵路乘車處。'],['03','搭乘 AREX 普通列車','往首爾站方向，搭乘前確認列車種類。'],['04','弘大入口站下車','홍대입구역。'],['05','3 號出口出站','前往 Money Box 延南店及住宿寄放行李。']
+      ]:[
+        ['01','前往弘大入口站','預留從住宿前往車站及搬運行李時間。'],['02','搭乘 AREX 普通列車','往仁川機場方向，確認列車終點。'],['03','仁川機場下車','確認 BR159 航班所在航廈。'],['04','辦理登機及托運','19:45 BR159 起飛。']
+      ]).map(([n,title,desc])=><div className="step-row" key={n}><span>{n}</span><div><strong>{title}</strong><p>{desc}</p></div></div>)}</div>
+      <a className="tutorial-link" href={direction==='arrival'?'http://xhslink.com/o/1FRCB4RfVuW':'http://xhslink.com/o/6kdmOrX6WKy'} target="_blank" rel="noreferrer"><div className="tutorial-icon"><TrainFront size={19}/></div><div><strong>{direction==='arrival'?'仁川機場 → 弘大':'弘大 → 仁川機場'}｜小紅書搭乘教學</strong><span>點擊開啟你提供的 AREX 教學連結</span></div><ExternalLink size={16}/></a>
+      <a className="naver-link" href={naverSearch(direction==='arrival'?'홍대입구역 3번출구':'홍대입구역 공항철도')} target="_blank" rel="noreferrer">開啟 NAVER Map <ArrowUpRight size={14}/></a>
+    </>}
+    {tab==='daily'&&<div className="daily-transport-list">{dayPlans.map((d,i)=><article className="daily-transport-card" key={d.date}><div className="daily-transport-date"><span>DAY 0{i+1}</span><strong>{d.date}</strong></div><div className="daily-transport-copy"><h3>{d.title}</h3><p>{i===0?'仁川機場 → 弘大入口站 3 號出口 → 延南洞住宿。':d.areas.length?d.areas.join(' → '):'醫美診所 → 仁川機場。'}</p><small>地鐵線、轉乘站、推薦出口及步行時間待逐段核實。</small></div></article>)}</div>}
+    {tab==='climate'&&<section className="climate-card"><div className="climate-kicker">CLIMATE CARD / 기후동행카드</div><h2>氣候同行卡充值</h2><p className="climate-sub">購買實體卡與車站充值注意事項</p><div className="climate-price"><span>便利商店購買實體卡</span><strong>₩3,000 <small>／張</small></strong></div><div className="warning-box"><AlertTriangle size={19}/><div><strong>弘大入口站充值注意</strong><p>依你提供的現場資訊：弘大只有 1、2、8、9 號出口方向可進站充值。進站後尋找交通卡充值機。</p></div></div><div className="exit-grid">{[1,2,8,9].map(n=><div key={n}><strong>{n}</strong><span>號出口</span></div>)}</div><div className="kiosk-photo-placeholder"><CreditCard size={28}/><span>氣候卡充值機實拍照片</span><small>已記錄你提供的照片；正式網站圖片檔待上傳</small></div><p className="climate-note">充值前先確認購買的卡片類型及可使用範圍；不同卡種及設備操作可能不同。</p></section>}
+  </>;
 }
 
 function FlightsPage() {
-  return <EmptyPage eyebrow="FLIGHT DETAILS" title="航班行程" description="去程與回程航班資訊集中查看。" icon={Plane} note="航班日期、起降時間、機場、航班編號與飛行時間會以卡片方式呈現。" />;
+  return <><PageHeading eyebrow="FLIGHT DETAILS" title="航班行程" description="去程與回程資訊集中查看。"/><FlightCard/><div className="flight-extra-grid"><div><span>航空公司</span><strong>長榮航空 EVA Air</strong></div><div><span>出發機場</span><strong>台北桃園 TPE</strong></div><div><span>抵達機場</span><strong>首爾仁川 ICN</strong></div><div><span>托運行李</span><strong>以電子機票為準</strong></div></div></>;
 }
 
+const defaultPacking = [
+  {id:'passport',group:'重要證件',label:'護照'},{id:'cash-krw',group:'重要證件',label:'韓幣'},{id:'cash-twd',group:'重要證件',label:'台幣'},{id:'card',group:'重要證件',label:'信用卡'},
+  {id:'charger',group:'電子用品',label:'充電器'},{id:'powerbank',group:'電子用品',label:'行動電源'},{id:'adapter',group:'電子用品',label:'轉換插頭'},{id:'phone',group:'電子用品',label:'手機／網卡或 eSIM'},
+  {id:'skincare',group:'保養與化妝',label:'保養品'},{id:'makeup',group:'保養與化妝',label:'化妝品'},
+  {id:'coat',group:'冬季衣物',label:'冬天外套'},{id:'pants',group:'冬季衣物',label:'褲子'},{id:'underwear',group:'冬季衣物',label:'內衣褲'},{id:'gloves',group:'冬季衣物',label:'手套'},{id:'beanie',group:'冬季衣物',label:'毛帽'},
+  {id:'medicine',group:'其他用品',label:'個人常備藥品'},{id:'tissues',group:'其他用品',label:'面紙／濕紙巾'}
+];
+
 function PackingPage() {
-  return <EmptyPage eyebrow="TRAVEL CHECKLIST" title="出發行李檢查" description="出發前逐項勾選，也可以自行新增想到的物品。" icon={CheckSquare} note="護照、韓幣、台幣、信用卡、充電器、行動電源、轉換插頭、保養品、化妝品、冬季衣物與自訂項目都會在這裡管理。" />;
+  const [items,setItems]=useState(()=>{try{const v=localStorage.getItem('travel-collection-packing');return v?JSON.parse(v):defaultPacking.map(x=>({...x,checked:false}));}catch{return defaultPacking.map(x=>({...x,checked:false}));}});
+  const [newItem,setNewItem]=useState('');
+  useEffect(()=>{localStorage.setItem('travel-collection-packing',JSON.stringify(items));},[items]);
+  const groups=Array.from(new Set(items.map((x:{group:string})=>x.group)));
+  const checked=items.filter((x:{checked:boolean})=>x.checked).length;
+  const add=()=>{if(!newItem.trim())return;setItems((prev:any[])=>[...prev,{id:'custom-'+Date.now(),group:'自訂項目',label:newItem.trim(),checked:false}]);setNewItem('');};
+  return <><PageHeading eyebrow="TRAVEL CHECKLIST" title="出發行李檢查" description="出發前逐項確認；想到新的物品，可以直接新增。"/><div className="packing-progress"><div><strong>{checked} / {items.length}</strong><span>項已完成</span></div><div className="progress-track"><span style={{width:(items.length?checked/items.length*100:0)+'%'}}/></div></div>
+    {groups.map(group=><section className="packing-group" key={group}><h2>{group}</h2><div className="packing-items">{items.filter((x:{group:string})=>x.group===group).map((x:{id:string;label:string;checked:boolean})=><label className={x.checked?'packing-item checked':'packing-item'} key={x.id}><input type="checkbox" checked={x.checked} onChange={e=>setItems((prev:any[])=>prev.map(y=>y.id===x.id?{...y,checked:e.target.checked}:y))}/><span className="custom-check"><Check size={13}/></span><span>{x.label}</span>{x.id.startsWith('custom-')&&<button type="button" onClick={e=>{e.preventDefault();setItems((prev:any[])=>prev.filter(y=>y.id!==x.id));}} aria-label="刪除項目"><X size={14}/></button>}</label>)}</div></section>)}
+    <div className="add-item-row"><input value={newItem} onChange={e=>setNewItem(e.target.value)} onKeyDown={e=>e.key==='Enter'&&add()} placeholder="新增自己想到的物品"/><button onClick={add} disabled={!newItem.trim()}><Plus size={16}/> 新增</button></div>
+    <p className="packing-note"><AlertTriangle size={15}/> 下雪時，依照個人習慣及天氣狀況準備保暖用品。勾選狀態目前保存在這台裝置。</p>
+  </>;
 }
 
 function PhotosPage() {
-  return <EmptyPage eyebrow="PHOTO NOTES" title="照片收藏" description="集中保存這趟旅行想看的照片與紀錄。" icon={Camera} note="照片會依旅行專案分類，支援手機與電腦瀏覽。" />;
+  return <><PageHeading eyebrow="PHOTO NOTES" title="照片收藏" description="集中保存這趟旅行的店家照片、參考圖片與備忘。"/><div className="photo-note-panel"><Camera size={28}/><h2>旅行照片整理區</h2><p>這裡預留照片與文字說明的位置。正式照片上傳與跨裝置同步，需要完成 Supabase Storage 設定後啟用。</p></div></>;
 }
 
 function AdminPage() {
-  return (
-    <>
-      <PageHeading eyebrow="OWNER WORKSPACE" title="管理後台" description="只有管理者登入後，才能新增、修改與整理旅行資料。" />
-      <section className="admin-status-card">
-        <div className="admin-status-icon"><ShieldCheck size={21} strokeWidth={1.5} /></div>
-        <div>
-          <h2>{isSupabaseConfigured ? '資料庫連線設定已提供' : '等待 Supabase 設定'}</h2>
-          <p>{isSupabaseConfigured ? 'Supabase 環境變數已讀取；下一步會完成登入與資料權限驗證。' : '目前尚未連接 Supabase，因此管理者登入與資料編輯功能尚未啟用。'}</p>
-        </div>
-        <span className={isSupabaseConfigured ? 'status-pill ready' : 'status-pill'}>{isSupabaseConfigured ? '已設定環境變數' : '尚未設定'}</span>
-      </section>
-      <div className="security-note"><ShieldCheck size={17} /><p>安全原則：同行者不需要帳號，只能讀取已發布的旅行內容；管理者必須登入，且資料庫會以 Row Level Security（RLS）限制修改權限。</p></div>
-    </>
-  );
+  const exportData=()=>{const data={trip:{title:'Seoul 2026',start:'2026-12-21',end:'2026-12-25'},days:dayPlans,places};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='seoul-2026-travel-data.json';a.click();URL.revokeObjectURL(url);};
+  return <><PageHeading eyebrow="OWNER WORKSPACE" title="管理後台" description="管理者統一維護旅行專案；同行者只讀取已發布內容。"/><section className="admin-status-card"><div className="admin-status-icon"><ShieldCheck size={22}/></div><div><h2>{isSupabaseConfigured?'Supabase 已設定':'尚未連接 Supabase'}</h2><p>{isSupabaseConfigured?'資料庫連線設定已提供；登入及權限流程仍需完成驗證。':'目前正式網站尚未設定 Supabase URL 與 anon key，因此新增、修改、刪除及跨裝置同步尚未啟用。'}</p></div><span className="status-pill">{isSupabaseConfigured?'待驗證':'待設定'}</span></section><div className="admin-actions"><button onClick={exportData}><Download size={16}/> 匯出目前旅行資料</button><button disabled><Camera size={16}/> 照片備份（待啟用）</button><button disabled><Copy size={16}/> 複製旅行專案（待啟用）</button></div><div className="security-note"><ShieldCheck size={17}/><p>同行者不需要登入；管理者登入與資料修改必須由 Supabase Auth 及資料表 RLS 控制。未完成後端設定前，這個版本先作為可瀏覽的網站預覽，不會假裝已具備多人同步管理功能。</p></div></>;
 }
 
 export default function App() {
-  return (
-    <div className="app-shell">
-      <Sidebar />
-      <MobileHeader />
-      <main className="main-content">
-        <div className="content-wrap">
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/itinerary" element={<ItineraryPage />} />
-            <Route path="/places" element={<PlacesPage />} />
-            <Route path="/transport" element={<TransportPage />} />
-            <Route path="/flights" element={<FlightsPage />} />
-            <Route path="/packing" element={<PackingPage />} />
-            <Route path="/photos" element={<PhotosPage />} />
-            <Route path="/admin" element={<AdminPage />} />
-            <Route path="*" element={<HomePage />} />
-          </Routes>
-          <footer className="site-footer"><span>TRAVEL COLLECTION</span><i>·</i> A personal travel journal</footer>
-        </div>
-      </main>
-      <MobileNav />
-    </div>
-  );
+  return <div className="app-shell"><Sidebar/><MobileHeader/><main className="main-content"><div className="content-wrap"><Routes>
+    <Route path="/" element={<HomePage/>}/><Route path="/itinerary" element={<ItineraryPage/>}/><Route path="/places" element={<PlacesPage/>}/><Route path="/transport" element={<TransportPage/>}/><Route path="/flights" element={<FlightsPage/>}/><Route path="/packing" element={<PackingPage/>}/><Route path="/photos" element={<PhotosPage/>}/><Route path="/admin" element={<AdminPage/>}/><Route path="*" element={<HomePage/>}/>
+  </Routes><SiteFooter/></div></main><MobileNav/></div>;
 }
