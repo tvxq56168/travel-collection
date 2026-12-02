@@ -70,8 +70,8 @@ const places: Place[] = [
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
 const dayPlans = [
   {date:'12/21',weekday:'一',title:'抵達首爾・弘大與延南洞',areas:['弘大','延南洞'],summary:'10:30 抵達仁川機場，搭 AREX 前往弘大入口站，先換匯、寄放行李。',focus:'抵達日先以弘大周邊為主，不安排固定用餐時間。'},
-  {date:'12/22',weekday:'二',title:'聖水洞・東大門',areas:['聖水洞','東大門'],summary:'白天集中逛聖水洞美妝、服飾與咖啡麵包店，再安排東大門購物及孔陵一隻雞。',focus:'東大門購物店家依當天營業狀況與體力彈性選擇。'},
-  {date:'12/23',weekday:'三',title:'高速巴士地下街・孔德',areas:['高速巴士地下街','孔德'],summary:'先逛 GOTO MALL，再安排孔德區域的美食收藏。',focus:'GOTO MALL 建議保留 3–4 小時；孔德店家依當天想吃的選擇。'},
+  {date:'12/22',weekday:'二',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞、孔德。',focus:'詳細時間及餐廳待安排。'},
+  {date:'12/23',weekday:'三',title:'高速巴士地下街・東大門',areas:['高速巴士地下街','東大門'],summary:'高速巴士地下街 GOTO MALL、東大門。',focus:'詳細時間及餐廳待安排。'},
   {date:'12/24',weekday:'四',title:'望遠市場・新村・弘大',areas:['望遠市場','新村','弘大'],summary:'望遠市場小吃、E-Mart 新村採買，再回弘大周邊。',focus:'望遠市場避開週一；各攤營業時間不同。'},
   {date:'12/25',weekday:'五',title:'醫美・返台',areas:[],summary:'最後一天安排醫美，之後前往仁川機場搭乘 BR159。',focus:'醫美療程與搭機間隔需依診所及醫師指示確認。'},
 ];
@@ -149,7 +149,7 @@ function FlightLeg({date,fromTime,from,toTime,to,flight,duration}:{date:string;f
 }
 
 function StoreChoice({place}:{place:Place}) {
-  return <div className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}>{place.image?<img src={place.image} alt={place.name}/>:<><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></>}</div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></div>;
+  return <NavLink to={'/places?area='+encodeURIComponent(place.area)+'&category='+place.category+'&place='+encodeURIComponent(place.id)} className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}>{place.image?<img src={place.image} alt={place.name}/>:<><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></>}</div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></NavLink>;
 }
 
 function AreaChoices({area}:{area:string}) {
@@ -163,6 +163,14 @@ function AreaChoices({area}:{area:string}) {
   </section>;
 }
 
+const timelineItems: string[][][] = [
+ [['07:05','桃園機場出發','BR170'],['10:30','抵達仁川機場','入境、領行李'],['抵達後','前往弘大','AREX、3 號出口、換匯及寄放行李'],['16:00','住宿入住','Check-in'],['時間待定','弘大・延南洞','自由選擇店家']],
+ [['時間待定','聖水洞','美食及購物'],['時間待定','孔德','美食及購物']],
+ [['時間待定','高速巴士地下街','購物'],['時間待定','東大門','美食及購物']],
+ [['時間待定','望遠市場','自由活動'],['時間待定','新村','自由活動'],['時間待定','弘大','自由活動']],
+ [['12:00 前','住宿退房','行李安排'],['時間待定','醫美','預約待確認'],['時間待定','前往仁川機場','依療程時間安排'],['19:45','仁川機場出發','BR159'],['21:40','抵達桃園機場','旅程結束']]
+];
+
 function ItineraryPage() {
   const [selected,setSelected]=useState(0);
   const day=dayPlans[selected];
@@ -172,7 +180,7 @@ function ItineraryPage() {
     <section className="day-intro"><span className="eyebrow">DAY 0{selected+1} / {day.date} · 2026</span><h2>{day.title}</h2><p>{day.summary}</p><span className="draft-note">{day.focus}</span></section>
     {selected===0&&<div className="arrival-strip"><div><span className="eyebrow">ARRIVAL</span><strong>10:30　仁川機場 ICN</strong><p>AREX → 弘大入口站 3 號出口 → Money Box 延南店 → 住宿寄放行李</p></div><a href="http://xhslink.com/o/1FRCB4RfVuW" target="_blank" rel="noreferrer">機場到弘大教學 <ExternalLink size={13}/></a></div>}
     {selected===4&&<div className="arrival-strip"><div><span className="eyebrow">RETURN FLIGHT</span><strong>19:45　BR 159</strong><p>醫美診所與療程時間待確認，需預留前往仁川機場及登機時間。</p></div><NavLink to="/flights">航班資訊 <ChevronRight size={14}/></NavLink></div>}
-    <div className="day-regions"><h3>地區美食與購物選擇</h3>{day.areas.length?day.areas.map(area=><AreaChoices key={area} area={area}/>):<div className="empty-panel compact-empty"><p>當日以醫美與返程為主，診所及療程確認後再補入。</p></div>}</div>
+    <section className="timeline-section"><h3>當日安排</h3><ol className="day-timeline">{timelineItems[selected].map(([time,title,detail],i)=><li key={i}><span className="timeline-time">{time}</span><span className="timeline-marker"><span/></span><div className="timeline-content"><strong>{title}</strong><p>{detail}</p></div></li>)}</ol></section><div className="day-regions"><h3>地區美食與購物選擇</h3>{day.areas.length?day.areas.map(area=><AreaChoices key={area} area={area}/>):<div className="empty-panel compact-empty"><p>當日以醫美與返程為主，診所及療程確認後再補入。</p></div>}</div><NavLink className="day-transport" to="/transport?tab=daily"><MapPinned size={20}/><div><strong>當日交通與路線</strong><p>地鐵、轉乘、出口與步行資訊</p></div><ChevronRight size={16}/></NavLink>
   </>;
 }
 
@@ -193,21 +201,23 @@ function PlacesPage() {
   const [query,setQuery]=useState('');
   const area=params.get('area')||'全部';
   const category=params.get('category')||'all';
-  const filtered=useMemo(()=>places.filter(p=>(area==='全部'||p.area===area)&&(category==='all'||p.category===category)&&(!query||[p.name,p.ko,p.description].join(' ').toLowerCase().includes(query.toLowerCase()))),[area,category,query]);
-  const setArea=(v:string)=>{const next=new URLSearchParams(params);if(v==='全部')next.delete('area');else next.set('area',v);setParams(next);};
-  const setCategory=(v:string)=>{const next=new URLSearchParams(params);if(v==='all')next.delete('category');else next.set('category',v);setParams(next);};
+  const placeId=params.get('place');
+  const filtered=useMemo(()=>places.filter(p=>(!placeId||p.id===placeId)&&(area==='全部'||p.area===area)&&(category==='all'||p.category===category)&&(!query||[p.name,p.ko,p.description].join(' ').toLowerCase().includes(query.toLowerCase()))),[area,category,query,placeId]);
+  const setArea=(v:string)=>{const next=new URLSearchParams(params);next.delete('place');if(v==='全部')next.delete('area');else next.set('area',v);setParams(next);};
+  const setCategory=(v:string)=>{const next=new URLSearchParams(params);next.delete('place');if(v==='all')next.delete('category');else next.set('category',v);setParams(next);};
   return <>
     <PageHeading eyebrow="PLACES & STORES" title="店家" description="依地區整理已收藏的美食與購物店家；價格只顯示已重新核實的資料。"/>
     <div className="place-tools"><label className="search-box"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="搜尋店名、韓文名稱"/></label><div className="filter-row"><button className={category==='all'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('all')}>全部</button><button className={category==='food'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('food')}><Utensils size={13}/> 美食</button><button className={category==='shopping'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('shopping')}><ShoppingBag size={13}/> 購物</button></div></div>
     <div className="area-filter">{areaNames.map(a=><button key={a} className={area===a?'area-chip active':'area-chip'} onClick={()=>setArea(a)}>{a}</button>)}</div>
-    <div className="places-result-head"><span>{area==='全部'?'全部地區':area}</span><strong>{filtered.length} 間店家</strong></div>
+    {placeId&&<button className="filter-pill" onClick={()=>{const next=new URLSearchParams(params);next.delete('place');setParams(next);}}>返回此區全部店家</button>}<div className="places-result-head"><span>{area==='全部'?'全部地區':area}</span><strong>{filtered.length} 間店家</strong></div>
     <div className="places-grid">{filtered.map(p=><PlaceCard key={p.id} place={p}/>)}</div>
     <section className="map-section"><div><span className="eyebrow">NAVER MAP</span><h2>地區地圖與逛街動線</h2><p>先用 NAVER 地圖查看該區收藏店家。完整地圖標記、推薦出口及步行順序，需逐店核對地址與座標後才會標示，避免提供錯誤路線。</p></div><a className="outline-link" href={naverSearch(area==='全部'?'서울 맛집 쇼핑':area+' 서울')} target="_blank" rel="noreferrer">開啟 NAVER 地圖 <ExternalLink size={14}/></a></section>
   </>;
 }
 
 function TransportPage() {
-  const [tab,setTab]=useState<'airport'|'daily'|'climate'>('airport');
+  const [transportParams]=useSearchParams();
+  const [tab,setTab]=useState<'airport'|'daily'|'climate'>(transportParams.get('tab')==='daily'?'daily':'airport');
   const [direction,setDirection]=useState<'arrival'|'return'>('arrival');
   return <>
     <PageHeading eyebrow="GETTING AROUND" title="交通指南" description="機場交通・每日交通・氣候同行卡充值。交通資訊不顯示車資。"/>
@@ -228,7 +238,7 @@ function TransportPage() {
 }
 
 function FlightsPage() {
-  return <><PageHeading eyebrow="FLIGHT DETAILS" title="航班行程" description="去程與回程資訊集中查看。"/><FlightCard/><div className="flight-extra-grid"><div><span>航空公司</span><strong>長榮航空 EVA Air</strong></div><div><span>出發機場</span><strong>台北桃園 TPE</strong></div><div><span>抵達機場</span><strong>首爾仁川 ICN</strong></div><div><span>托運行李</span><strong>以電子機票為準</strong></div></div></>;
+  return <><PageHeading eyebrow="FLIGHT DETAILS" title="航班行程" description="去程與回程資訊集中查看。"/><FlightCard/><div className="flight-extra-grid"><div><span>航空公司</span><strong>長榮航空 EVA Air</strong></div><div><span>出發機場</span><strong>台北桃園 TPE</strong></div><div><span>抵達機場</span><strong>首爾仁川 ICN</strong></div><div><span>托運行李</span><strong>23 公斤（以電子機票為準）</strong></div></div></>;
 }
 
 type PackingItem = { id: string; group: string; label: string; checked: boolean; };
