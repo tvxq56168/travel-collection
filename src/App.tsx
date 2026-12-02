@@ -196,7 +196,7 @@ function DayTwoRoute() {
     {stop('住宿出發','弘大入口站 9 號入口')}
     {rail(2,'弘大入口站 → 合井站（1站）')}
     {rail(6,'合井站 → 望遠站（1站）',true)}
-    {stop('① 望遠市場（망원시장）','🚇 望遠站 2 號出口｜市場小吃、自由逛街、購物。')}
+    {stop('① 望遠市場（망원시장）','🚇 望遠站 2 號出口｜市場小吃、自由逛街、購物。',<><h4 style={{margin:'14px 0 10px'}}>望遠市場收藏美食</h4><div className="choice-grid">{places.filter(p=>p.area==='望遠市場'&&p.category==='food'&&p.id!=='mangwon-market').map(p=><StoreChoice key={p.id} place={p}/>)}</div></> )}
     {rail(6,'望遠站 → 合井站（1站）')}
     {rail(2,'合井站 → 弘大入口站 → 新村站（2站）',true)}
     {stop('② 新村商圈（신촌）','🚇 新村站 2、3 號出口｜自由逛街、購物。')}
