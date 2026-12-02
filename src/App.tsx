@@ -53,8 +53,8 @@ const places: Place[] = [
   {id:'hetras',area:'東大門',category:'shopping',name:'HETRAS',ko:'헤트라스',description:'東大門香氛／生活用品購物收藏。'},
   {id:'chaakan',area:'聖水洞',category:'shopping',name:'CHAAKAN｜착한구두',ko:'착한구두',description:'鞋款店；已加入收藏。'},
   {id:'fact-alive',area:'聖水洞',category:'shopping',name:'FACT ALIVE',ko:'팩트얼라이브',description:'2F Brand Select Shop；韓系選品與服飾。'},
-  {id:'lowket',area:'聖水洞',category:'shopping',name:'LOWKET',ko:'로우켓',description:'韓系女裝與日常穿搭。'},
-  {id:'beidelli',area:'聖水洞',category:'shopping',name:'BEIDELLI',ko:'베이델리',description:'韓系女裝選品。'},
+  {id:'lowket-seongsu',area:'聖水洞',category:'shopping',name:'LOWKET',ko:'로우켓',description:'韓系女裝與日常穿搭。'},
+  {id:'beidelli-seongsu',area:'聖水洞',category:'shopping',name:'BEIDELLI',ko:'베이델리',description:'韓系女裝選品。'},
   {id:'home29cm',area:'聖水洞',category:'shopping',name:'29CM HOME',ko:'29CM HOME',description:'家居生活選物店。'},
   {id:'musinsa-hd',area:'弘大',category:'shopping',name:'MUSINSA Store 弘大',ko:'무신사 스토어 홍대',description:'多品牌韓系服飾。'},
   {id:'musinsa-mega',area:'聖水洞',category:'shopping',name:'MUSINSA Mega Store',ko:'무신사 메가스토어 성수',description:'大型多品牌服飾店。'},
@@ -210,7 +210,7 @@ function PlacesPage() {
     <div className="place-tools"><label className="search-box"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="搜尋店名、韓文名稱"/></label><div className="filter-row"><button className={category==='all'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('all')}>全部</button><button className={category==='food'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('food')}><Utensils size={13}/> 美食</button><button className={category==='shopping'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('shopping')}><ShoppingBag size={13}/> 購物</button></div></div>
     <div className="area-filter">{areaNames.map(a=><button key={a} className={area===a?'area-chip active':'area-chip'} onClick={()=>setArea(a)}>{a}</button>)}</div>
     {placeId&&<button className="filter-pill" onClick={()=>{const next=new URLSearchParams(params);next.delete('place');setParams(next);}}>返回此區全部店家</button>}<div className="places-result-head"><span>{area==='全部'?'全部地區':area}</span><strong>{filtered.length} 間店家</strong></div>
-    <div className="places-grid">{filtered.map(p=><PlaceCard key={p.id} place={p}/>)}</div>
+    <div className="places-grid" key={JSON.stringify([area,category,placeId])}>{filtered.map(p=><PlaceCard key={p.id} place={p}/>)}</div>{filtered.length===0&&<div className="empty-panel compact-empty"><p>此篩選條件沒有符合的店家。</p></div>}
     <section className="map-section"><div><span className="eyebrow">NAVER MAP</span><h2>地區地圖與逛街動線</h2><p>先用 NAVER 地圖查看該區收藏店家。完整地圖標記、推薦出口及步行順序，需逐店核對地址與座標後才會標示，避免提供錯誤路線。</p></div><a className="outline-link" href={naverSearch(area==='全部'?'서울 맛집 쇼핑':area+' 서울')} target="_blank" rel="noreferrer">開啟 NAVER 地圖 <ExternalLink size={14}/></a></section>
   </>;
 }
