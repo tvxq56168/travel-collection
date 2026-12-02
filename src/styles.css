@@ -466,3 +466,15 @@ body{font-size:16px}
 .admin-status-card{padding:16px;border-radius:14px;flex-wrap:wrap}
 .flight-extra-grid>div{padding:13px;border-radius:11px}
 }
+
+/* Accommodation amenities note in packing checklist */
+.accommodation-provided{margin:20px 0;padding:17px;border:1px solid #dce5e1;border-radius:15px;background:linear-gradient(135deg,#edf3f0,#f8faf9);box-shadow:0 5px 15px rgba(49,77,69,.045)}
+.accommodation-heading{display:flex;flex-direction:column;gap:5px;margin-bottom:13px}
+.accommodation-heading .eyebrow{color:#71847d}
+.accommodation-heading>strong{font-size:17px;color:#354d45}
+.accommodation-items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.accommodation-items>div{display:flex;flex-direction:column;gap:4px;padding:11px 12px;border:1px solid #dce7e1;border-radius:10px;background:rgba(255,255,255,.75)}
+.accommodation-items>div strong{font-size:15px;color:#3d554c}
+.accommodation-items>div span{font-size:13px;line-height:1.6;color:#687a72}
+.accommodation-items .accommodation-towel{grid-column:1/-1}
+@media(max-width:680px){.accommodation-provided{padding:14px;border-radius:13px}.accommodation-items{gap:7px}.accommodation-items>div{padding:10px}.accommodation-items>div strong{font-size:14px}.accommodation-items>div span{font-size:12px}}
