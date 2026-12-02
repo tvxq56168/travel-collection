@@ -374,3 +374,95 @@ body{font-size:16px}
 .flight-middle span{font-size:9px}
 .flight-track{height:23px}
 }
+
+/* Consistent card system across the travel site — cool editorial palette */
+.quick-card{border:1px solid #e0e5ee;border-radius:14px;background:linear-gradient(135deg,#f6f8fb,#edf1f7);box-shadow:0 5px 16px rgba(43,54,73,.045)}
+.quick-card:hover{border-color:#c6cfdd;background:#f4f6fa;box-shadow:0 8px 20px rgba(43,54,73,.075)}
+.notice-card{border:1px solid #e0e4ed;border-radius:14px;background:linear-gradient(120deg,#f1f3f8,#f7f7fa);padding:17px 18px;box-shadow:0 5px 16px rgba(43,54,73,.04)}
+.notice-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#e1e7f0;color:#4c5a72;flex:0 0 auto}
+.day-tab{border:1px solid #e1e5ed;border-radius:12px;background:linear-gradient(180deg,#fff,#f7f8fb);box-shadow:0 3px 10px rgba(43,54,73,.035);transition:background .2s,border-color .2s,transform .2s}
+.day-tab.selected{background:linear-gradient(145deg,#344158,#4a5870);border-color:#344158;box-shadow:0 6px 15px rgba(43,54,73,.16)}
+.day-tab:not(.selected):hover{background:#eef2f7;border-color:#cbd3df}
+.day-area{border:1px solid #e1e5ed;border-radius:16px;background:linear-gradient(145deg,#f8f9fc,#f2f4f8);padding:19px;box-shadow:0 5px 16px rgba(43,54,73,.045)}
+.day-area-head{padding-bottom:12px}
+.choice-section{border-top:1px solid #dfe4ec}
+.choice-photo{border-radius:12px;background:linear-gradient(145deg,#e8edf4,#f3f1f4);color:#5c687c}
+.choice-card{padding:7px;border:1px solid #e4e7ee;border-radius:13px;background:#fff;box-shadow:0 3px 10px rgba(43,54,73,.035)}
+.choice-photo{width:100%}
+.choice-name,.choice-ko{padding-left:3px;padding-right:3px}
+.arrival-strip{border:1px solid #dce4ef;border-left:4px solid #71829e;border-radius:14px;background:linear-gradient(110deg,#edf2f8,#f7f8fb);box-shadow:0 5px 16px rgba(43,54,73,.04)}
+.day-transport{border:1px solid #dce3ed;border-radius:14px;background:linear-gradient(110deg,#e9eef5,#f3f5f8);box-shadow:0 5px 16px rgba(43,54,73,.045)}
+.home-days{display:grid;gap:8px;border:0;background:transparent}
+.home-day{border:1px solid #e2e6ed;border-radius:12px;background:linear-gradient(110deg,#fff,#f7f8fb);padding:15px 14px;box-shadow:0 3px 10px rgba(43,54,73,.035);transition:transform .2s,border-color .2s}
+.home-day:hover{transform:translateY(-1px);border-color:#cbd3df}
+.home-day-no{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#e8edf4;color:#46546b}
+.place-card{overflow:hidden;border:1px solid #e0e4eb;border-radius:16px;background:#fff;box-shadow:0 7px 20px rgba(43,54,73,.055);transition:transform .2s,box-shadow .2s}
+.place-card:hover{transform:translateY(-2px);box-shadow:0 11px 25px rgba(43,54,73,.09)}
+.place-image{overflow:hidden;background:linear-gradient(135deg,#e8edf4,#f1eff2)}
+.place-image.food-photo{background:linear-gradient(135deg,#f2e9e4,#f7f2ee)}
+.place-image.shop-photo{background:linear-gradient(135deg,#e7edf1,#eef0f4)}
+.place-image img{width:100%;height:100%;object-fit:cover}
+.place-card-body{padding:16px}
+.place-area{display:inline-flex;padding:5px 9px;border-radius:999px;background:#edf1f6;color:#526078}
+.place-tag{display:inline-flex;padding:5px 9px;border-radius:999px;background:#f3eee8;color:#786954}
+.place-address{padding:12px;border:1px solid #e5e8ee;border-radius:10px;background:#f7f8fa}
+.place-actions{border-color:#e5e8ee}
+.transport-route-card{border:1px solid #dce3ed;border-radius:17px;background:linear-gradient(145deg,#edf2f8,#f8f9fb);padding:22px;box-shadow:0 7px 20px rgba(43,54,73,.055)}
+.route-stations{padding:17px 0}
+.route-stations>div{padding:11px 12px;border-radius:12px;background:rgba(255,255,255,.72)}
+.route-line{padding:13px 12px 0;border-top:1px solid #dce3ed}
+.step-row{grid-template-columns:36px 1fr;align-items:center;margin:8px 0;padding:13px 14px;border:1px solid #e5e8ee;border-radius:12px;background:#fff;box-shadow:0 3px 10px rgba(43,54,73,.03)}
+.step-row>span{width:32px;height:32px;border-radius:10px;background:#e9eef5;color:#4b5a73;font-weight:600}
+.step-row:last-child{border-bottom:1px solid #e5e8ee}
+.tutorial-link{border:1px solid #e1e4ec;border-radius:14px;background:linear-gradient(110deg,#f1f2f7,#fafafd);box-shadow:0 5px 15px rgba(43,54,73,.04)}
+.tutorial-icon{border-radius:11px;background:#e3e8f1;color:#4c5b74}
+.daily-transport-list{display:grid;gap:10px}
+.daily-transport-card{border:1px solid #e1e5ed;border-radius:15px;background:linear-gradient(110deg,#fff,#f6f8fb);box-shadow:0 5px 15px rgba(43,54,73,.04)}
+.daily-transport-date{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:7px;padding:10px;border-radius:11px;background:#e9eef5;color:#46546b}
+.daily-transport-date span{color:#6a7890}
+.climate-card{border:1px solid #dce6e3;border-radius:18px;background:linear-gradient(145deg,#eef4f2,#f8faf9);padding:22px;box-shadow:0 7px 20px rgba(49,77,69,.055)}
+.climate-kicker{color:#71847d}
+.climate-price{padding:15px 14px;margin-top:15px;border:0;border-radius:12px;background:#e3ede9}
+.climate-price strong{color:#344e46}
+.warning-box{border:1px solid #eee1c9;border-radius:12px;background:#fbf4e8;color:#775d35}
+.exit-grid>div{border:1px solid #dce5e1;border-radius:11px;background:#e7efec;color:#435c53}
+.kiosk-photo-placeholder{border:1px dashed #c6d4ce;border-radius:13px;background:#f5f8f6}
+.packing-progress{border:1px solid #dfe4ec;border-radius:15px;background:linear-gradient(120deg,#eef2f7,#f8f9fb);padding:19px;box-shadow:0 5px 15px rgba(43,54,73,.04)}
+.progress-track{height:7px;border-radius:99px;background:#dfe5ed;overflow:hidden}
+.progress-track span{border-radius:99px;background:linear-gradient(90deg,#667a98,#9ba9bd)}
+.packing-group{padding:15px;border:1px solid #e3e7ee;border-radius:15px;background:#f7f8fa}
+.packing-group h2{display:flex;align-items:center;gap:8px}
+.packing-group h2:before{content:"";width:5px;height:19px;border-radius:99px;background:#8191aa}
+.packing-items{gap:8px}
+.packing-item{border:1px solid #e1e5ec;border-radius:10px;background:#fff;padding:13px;box-shadow:0 2px 7px rgba(43,54,73,.025)}
+.packing-item.checked{border-color:#cbdcd4;background:#f0f6f2}
+.packing-item.checked .custom-check{background:#607b6e;border-color:#607b6e}
+.custom-check{border-radius:6px}
+.add-item-row input{border:1px solid #dfe4ec;border-radius:10px;background:#fff}
+.add-item-row button,.admin-actions button{border-radius:10px;background:#3c4a61;border-color:#3c4a61}
+.packing-note{padding:13px 15px;border:1px solid #e9e2d5;border-radius:12px;background:#faf6ef}
+.photo-note-panel{border:1px solid #e1e4ed;border-radius:18px;background:linear-gradient(145deg,#f0f2f7,#fafafd);box-shadow:0 7px 20px rgba(43,54,73,.05)}
+.admin-status-card{border:1px solid #dce3ed;border-radius:16px;background:linear-gradient(110deg,#edf2f8,#f8f9fb);box-shadow:0 6px 18px rgba(43,54,73,.045)}
+.admin-status-icon{border-radius:12px;background:#e0e7f0;color:#4b5a73}
+.status-pill{border-radius:999px;background:#e3e9f1;color:#526078}
+.security-note{border:1px solid #e2e4ec;border-radius:14px;background:#f2f3f7}
+.flight-extra-grid>div{border:1px solid #e1e5ed;border-radius:13px;background:linear-gradient(145deg,#f1f4f8,#fafbfd);box-shadow:0 4px 13px rgba(43,54,73,.04)}
+.flight-note{border-radius:0 0 15px 15px;background:#f2f4f8}
+.empty-panel{border:1px solid #e1e5ed;border-radius:16px;background:linear-gradient(145deg,#f6f7fa,#fff);box-shadow:0 6px 18px rgba(43,54,73,.04)}
+@media(max-width:680px){
+.day-area{padding:14px;border-radius:14px}
+.choice-card{padding:6px;border-radius:11px}
+.place-card{border-radius:14px}
+.place-card-body{padding:14px}
+.transport-route-card{padding:17px;border-radius:15px}
+.route-stations>div{padding:9px 7px}
+.step-row{padding:12px 11px;gap:9px}
+.daily-transport-card{grid-template-columns:66px minmax(0,1fr);gap:10px;padding:12px;border-radius:13px}
+.daily-transport-date{padding:8px 6px}
+.climate-card{padding:17px;border-radius:15px}
+.packing-group{padding:12px;border-radius:13px}
+.packing-items{grid-template-columns:repeat(2,minmax(0,1fr))}
+.packing-item{padding:11px 9px;gap:7px}
+.admin-status-card{padding:16px;border-radius:14px;flex-wrap:wrap}
+.flight-extra-grid>div{padding:13px;border-radius:11px}
+}
