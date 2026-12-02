@@ -198,7 +198,7 @@ function DayTwoRoute() {
     {rail(6,'望遠站 → 合井站（1站）')}
     {rail(2,'合井站 → 弘大入口站 → 新村站（2站）',true)}
     {stop('② 新村商圈（신촌）','🚇 新村站 2、3 號出口｜自由逛街、購物。')}
-    {stop('③ 晚餐（二選一）','選項 A：善良烤腸｜選項 B：新村辣燉牛排骨。當天自行決定。',<div className="choice-grid">{choice('gopchang')}{choice('sosin')}</div>)}
+    {stop('③ 晚餐（二選一）','選項 A：善良烤腸｜選項 B：新村辣燉牛排骨')}
     <p style={{margin:'12px 0'}}>🚶 吃飽後步行前往 E-Mart</p>
     {stop('④ E-Mart 新村店（이마트 신촌점）','🚇 新村站 7、8 號出口附近｜採買零食、食品、伴手禮。',<div className="choice-grid">{choice('emart')}</div>)}
     {rail(2,'新村站 → 弘大入口站（1站）')}
