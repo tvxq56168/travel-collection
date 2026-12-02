@@ -163,7 +163,7 @@ function FlightLeg({date,fromTime,from,toTime,to,flight,duration}:{date:string;f
   return <div className="flight-leg"><div className="flight-leg-date">{date}</div><div className="flight-leg-route"><div className="flight-airport"><strong>{fromTime}</strong><span>{from}</span></div><div className="flight-middle"><small>{duration}</small><div className="flight-track"><Plane size={18}/></div><span>{flight}</span></div><div className="flight-airport right"><strong>{toTime}</strong><span>{to}</span></div></div></div>;
 }
 
-const photoUrl=(src?:string)=>src?.startsWith('/images/')?import.meta.env.BASE_URL+src.slice(1):src;
+const photoUrl=(src?:string)=>{if(!src)return undefined;if(src.startsWith('/images/'))return `${import.meta.env.BASE_URL}${src.slice(1)}?v=20261203`;return src;};
 function StoreChoice({place}:{place:Place}) {
   return <NavLink to={'/places?area='+encodeURIComponent(place.area)+'&category='+place.category+'&place='+encodeURIComponent(place.id)} className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}>{(place.itineraryImage||place.image)?<img src={photoUrl(place.itineraryImage||place.image)} alt={place.name}/> :<><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></>}</div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></NavLink>;
 }
