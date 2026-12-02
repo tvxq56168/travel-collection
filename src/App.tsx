@@ -19,6 +19,10 @@ type Place = {
 };
 
 const places: Place[] = [
+{"id":"ace-mart-sinchon","area":"新村","category":"shopping","name":"ACE Mart 新村","ko":"에이스마트","description":"水果、生鮮蔬菜採買。新村站 8 號出口約 218 公尺（依提供的貼文）。貼文草莓曾售 ₩2,980／盒，實際價格依當日標價。","address":"서울 마포구 신촌로16길 24","hours":"營業時間尚未核實","note":"水果・草莓"},
+{"id":"daiso-sinchon","area":"新村","category":"shopping","name":"DAISO 新村本店","ko":"다이소 신촌본점","description":"生活用品、美妝小物、旅行用品。依截圖暫列新村本店。","address":"서울 마포구 신촌로 90","hours":"公開資料有 10:00–22:00 與 11:00–22:00 兩種紀錄，開門時間待確認"},
+{"id":"nobrand-sinchon","area":"新村","category":"shopping","name":"No Brand 西大門新村店","ko":"노브랜드 서대문신촌점","description":"平價零食、食品及生活用品。","address":"서울 서대문구 명물길 32","hours":"10:00–22:00；公休日依官方公告"},
+
 {"id":"hoonhoon-hotteok","name":"勳勳糖餅","ko":"훈훈호떡","description":"現炸韓式糖餅，推薦鹹甜起司粉口味。","mustOrder":"起司粉糖餅、玉米糖餅","address":"서울 마포구 포은로6길 25 지하1층","hours":"週二至週日 11:00–20:30；週一休息","menu":[{"name":"玉米糖餅","price":"₩1,500"},{"name":"OREO 糖餅","price":"₩2,000"},{"name":"堅果糖餅","price":"₩2,000"}],"menuSource":"https://eatrank.co.kr/매장/훈훈호떡","menuUpdated":"2026/10/25 登錄資料","area":"望遠市場","category":"food"},
 {"id":"make-better-things","name":"Make Better Things 蛋塔","ko":"메이크베러띵스","description":"蛋塔專賣店，有原味、玉米及季節限定口味。","mustOrder":"原味蛋塔、玉米蛋塔","address":"서울 마포구 월드컵로17길 37 1층","hours":"週二至週五 12:00–20:00；週六日 12:00–19:00；週一休息","menu":[{"name":"原味蛋塔","price":"₩4,000"},{"name":"玉米蛋塔","price":"₩4,500"},{"name":"巧克力蛋塔","price":"₩4,500"}],"menuSource":"https://www.diningcode.com/profile.php?rid=f2jVYd96rxOp","menuUpdated":"公開店家資料","area":"望遠市場","category":"food"},
 {"id":"wooyirak","name":"雨耳樂 望遠總店","ko":"우이락 망원본점","description":"大支青辣椒包肉餡後油炸，另有調味口味。","mustOrder":"原味炸辣椒、調味炸辣椒","address":"서울 마포구 포은로8길 22","hours":"每日 11:00–22:00；最後點餐 21:00","menu":[{"name":"原味炸辣椒","price":"₩12,000"},{"name":"莫札瑞拉起司炸辣椒","price":"₩13,000"}],"menuSource":"https://eatrank.co.kr/매장/우이락-망원본점","menuUpdated":"公開菜單參考","area":"望遠市場","category":"food"},
