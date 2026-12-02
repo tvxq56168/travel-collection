@@ -19,7 +19,7 @@ type Place = {
 };
 
 const places: Place[] = [
-  {id:'moneybox-yeonnam',area:'弘大／延南洞',category:'service',name:'MONEY BOX 延南洞店',ko:'머니박스 연남동지점',note:'韓幣換匯・行李寄存資訊',description:'弘大入口站附近的 MONEY BOX 換匯分店。官方資料可確認換匯服務；行李寄存是否提供及收費，尚未在官方資訊中找到公告。',address:'서울특별시 마포구 월드컵북로2길 93',hours:'每日 09:00–21:00',storage:'參考價格：每件行李 4 小時 ₩5,000（依你先前提供的資訊；MONEY BOX 官方尚未公布寄存服務與價格，請到店前先電話確認）。'},
+  {id:'moneybox-yeonnam',area:'弘大',category:'service',name:'MONEY BOX 延南洞店',ko:'머니박스 연남동지점',note:'韓幣換匯・行李寄存資訊',description:'弘大入口站附近的 MONEY BOX 換匯分店。官方資料可確認換匯服務；行李寄存是否提供及收費，尚未在官方資訊中找到公告。',address:'서울특별시 마포구 월드컵북로2길 93',hours:'每日 09:00–21:00',storage:'參考價格：每件行李 4 小時 ₩5,000（依你先前提供的資訊；MONEY BOX 官方尚未公布寄存服務與價格，請到店前先電話確認）。'},
 
   {id:'gim-suk',area:'弘大',category:'food',name:'金熟成',ko:'김숙성 홍대점',description:'480 小時交叉熟成豬肉，搭配水芹菜與熟成泡菜。',mustOrder:'熟成五花肉（160g）、特選豬頸肉（160g）',address:'서울특별시 마포구 홍익로3길 32, 1층 일부호',hours:'每日 12:00–翌日 02:00',menu:[{name:'熟成五花肉 160g',price:'₩17,000'},{name:'特選豬頸肉 160g',price:'₩17,000'},{name:'特選背脊肉 150g',price:'₩19,000'},{name:'金熟成 Special 1',price:'₩79,000'},{name:'金熟成 Special 2',price:'₩56,000'},{name:'韓牛生牛肉拌飯',price:'₩15,000'},{name:'名品金熟成 Special',price:'₩188,000'}],menuSource:'https://www.hongdae-restaurant.kr/ko/menu',menuUpdated:'2026 年 10 月（店家菜單）'},
   {id:'donjunam',area:'弘大',category:'food',name:'Donjunam',ko:'돈주는남자',description:'濟州豬肉、炭火初烤。',mustOrder:'濟州炭火初烤豬肉（근고기）',address:'서울특별시 마포구 잔다리로6길 34-9'},
