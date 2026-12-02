@@ -84,7 +84,7 @@ const places: Place[] = [
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
 const dayPlans = [
   {date:'12/21',weekday:'一',title:'抵達首爾・弘大與延南洞',areas:['弘大','延南洞'],summary:'抵達仁川機場後，搭乘 AREX 普通列車前往弘大入口站，先寄放行李、換匯，再安排午餐與弘大、延南洞購物。',focus:'抵達日保留彈性；若提早抵達，可先換匯再寄放行李，晚餐依餓的時間自由選擇。'},
-  {date:'12/22',weekday:'二',title:'望遠市場・新村・弘大',areas:['望遠市場','新村','弘大'],summary:'望遠市場小吃、E-Mart 新村採買，再回弘大周邊。',focus:'望遠市場避開週一；各攤營業時間不同。'},
+  {date:'12/22',weekday:'二',title:'望遠市場・新村・弘大',areas:['望遠市場','新村','弘大'],summary:'望遠市場 → 新村商圈 → 晚餐（二選一）→ E-Mart → 住宿。',focus:'自由行程，不設定固定時間。'},
   {date:'12/23',weekday:'三',title:'高速巴士地下街・東大門',areas:['高速巴士地下街','東大門'],summary:'高速巴士地下街 GOTO MALL、東大門。',focus:'詳細時間及餐廳待安排。'},
   {date:'12/24',weekday:'四',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞、孔德。',focus:'詳細時間及餐廳待安排。'},
   {date:'12/25',weekday:'五',title:'醫美・返台',areas:[],summary:'最後一天安排醫美，之後前往仁川機場搭乘 BR159。',focus:'醫美療程與搭機間隔需依診所及醫師指示確認。'},
@@ -186,6 +186,27 @@ const timelineItems: string[][][] = [
  [['12:00 前','住宿退房','行李安排'],['時間待定','醫美','預約待確認'],['時間待定','前往仁川機場','依療程時間安排'],['19:45','仁川機場出發','BR159'],['21:40','抵達桃園機場','旅程結束']]
 ];
 
+function DayTwoRoute() {
+  const rail=(line:2|6,route:string,transfer=false)=><div style={{borderLeft:'4px solid '+(line===2?'#00A84D':'#CD7C2F'),padding:'9px 14px',margin:'9px 0'}}><strong style={{color:line===2?'#00863D':'#A65B14'}}>{line===2?'🟢':'🟤'} {transfer?'轉乘':''}地鐵 {line} 號線</strong><div style={{marginTop:5}}>{route}</div></div>;
+  const stop=(title:string,detail:string,children?:React.ReactNode)=><div style={{padding:'16px 0',borderBottom:'1px solid #dfe4df'}}><strong style={{fontSize:17}}>{title}</strong><p style={{margin:'6px 0',lineHeight:1.7}}>{detail}</p>{children}</div>;
+  const choice=(id:string)=>{const p=places.find(p=>p.id===id);return p?<StoreChoice key={id} place={p}/>:null;};
+  return <section className="timeline-section"><h3>當日安排</h3><div style={{padding:'4px 0',lineHeight:1.6}}>
+    {stop('住宿出發','弘大入口站 9 號入口')}
+    {rail(2,'弘大入口站 → 合井站（1站）')}
+    {rail(6,'合井站 → 望遠站（1站）',true)}
+    {stop('① 望遠市場（망원시장）','🚇 望遠站 2 號出口｜市場小吃、自由逛街、購物。')}
+    {rail(6,'望遠站 → 合井站（1站）')}
+    {rail(2,'合井站 → 弘大入口站 → 新村站（2站）',true)}
+    {stop('② 新村商圈（신촌）','🚇 新村站 2、3 號出口｜自由逛街、購物。')}
+    {stop('③ 晚餐（二選一）','選項 A：善良烤腸｜選項 B：新村辣燉牛排骨。當天自行決定。',<div className="choice-grid">{choice('gopchang')}{choice('sosin')}</div>)}
+    <p style={{margin:'12px 0'}}>🚶 吃飽後步行前往 E-Mart</p>
+    {stop('④ E-Mart 新村店（이마트 신촌점）','🚇 新村站 7、8 號出口附近｜採買零食、食品、伴手禮。',<div className="choice-grid">{choice('emart')}</div>)}
+    {rail(2,'新村站 → 弘大入口站（1站）')}
+    {stop('⑤ 返回住宿','🚇 弘大入口站 9 號出口｜放置購物戰利品、休息。')}
+    <p style={{marginTop:12}}>全天不限制時間；若還有體力，再自由安排弘大周邊活動。</p>
+  </div></section>;
+}
+
 function ItineraryPage() {
   const [selected,setSelected]=useState(0);
   const day=dayPlans[selected];
@@ -196,7 +217,7 @@ function ItineraryPage() {
     {selected===0&&<div className="arrival-strip"><div><span className="eyebrow">AIRPORT TRANSFER</span><strong>仁川機場 → 弘大入口站</strong><p>AREX 普通列車（各站停靠）搭乘方式與路線教學。</p></div><a href="http://xhslink.com/o/1FRCB4RfVuW" target="_blank" rel="noreferrer">查看 AREX 搭乘教學 <ExternalLink size={13}/></a></div>}
     {selected===4&&<div className="arrival-strip"><div><span className="eyebrow">AIRPORT TRANSFER</span><strong>弘大入口站 → 仁川機場</strong><p>AREX 普通列車（各站停靠）搭乘方式與路線教學。</p></div><a href="http://xhslink.com/o/6kdmOrX6WKy" target="_blank" rel="noreferrer">查看弘大到機場教學 <ExternalLink size={13}/></a></div>}
     {selected===4&&<details className="checkout-checklist"><summary><span><strong>退房前清單</strong><small>點擊查看</small></span><ChevronDown size={18}/></summary><ul><li>清洗用過的餐具。</li><li>清理垃圾並分類回收（未清理或嚴重髒污將收取 50,000 韓元清潔費）。</li><li>關閉電視、電熱毯等電器，並將電視遙控器放回原位。</li><li>確認房門已上鎖。</li><li>遺留大型物品（例如行李箱）將收取處理費用；設施或物品如有損壞、遺失或故障，可能需要賠償維修或更換費用（即使退房後才發現也一樣），請在退房前告知住宿方。</li></ul></details>}
-    {selected===0&&(<section className="notice-card"><div className="notice-icon"><House size={18}/></div><div style={{flex:1,minWidth:0}}><div className="eyebrow">ACCOMMODATION</div><h2 style={{fontSize:20,margin:"8px 0"}}>入住指南（弘大入口 9 號出口）</h2><p>13:00 後才可提前寄放行李｜16:00 入住｜12/25 12:00 退房</p><a className="outline-link" style={{marginTop:12,borderRadius:10,background:"#fff"}} href="https://kkreaboy-a11y.github.io/hongdaestuido/notime/" target="_blank" rel="noreferrer">查看入住指南 <ExternalLink size={14}/></a></div></section>)}<section className="timeline-section"><h3>當日安排</h3><ol className="day-timeline">{timelineItems[selected].map(([time,title,detail],i)=><li key={i}><span className="timeline-time">{time}</span><span className="timeline-marker"><span/></span><div className="timeline-content"><strong>{title}</strong>{detail&&<p>{detail}</p>}</div></li>)}</ol></section><div className="day-regions"><h3>地區美食與購物選擇</h3>{day.areas.length?day.areas.map(area=><AreaChoices key={area} area={area}/>):<div className="empty-panel compact-empty"><p>當日以醫美與返程為主，診所及療程確認後再補入。</p></div>}</div><NavLink className="day-transport" to="/transport?tab=daily"><MapPinned size={20}/><div><strong>當日交通與路線</strong><p>地鐵、轉乘、出口與步行資訊</p></div><ChevronRight size={16}/></NavLink>
+    {selected===0&&(<section className="notice-card"><div className="notice-icon"><House size={18}/></div><div style={{flex:1,minWidth:0}}><div className="eyebrow">ACCOMMODATION</div><h2 style={{fontSize:20,margin:"8px 0"}}>入住指南（弘大入口 9 號出口）</h2><p>13:00 後才可提前寄放行李｜16:00 入住｜12/25 12:00 退房</p><a className="outline-link" style={{marginTop:12,borderRadius:10,background:"#fff"}} href="https://kkreaboy-a11y.github.io/hongdaestuido/notime/" target="_blank" rel="noreferrer">查看入住指南 <ExternalLink size={14}/></a></div></section>)}{selected===1?<DayTwoRoute/>:(<section className="timeline-section"><h3>當日安排</h3><ol className="day-timeline">{timelineItems[selected].map(([time,title,detail],i)=><li key={i}><span className="timeline-time">{time}</span><span className="timeline-marker"><span/></span><div className="timeline-content"><strong>{title}</strong>{detail&&<p>{detail}</p>}</div></li>)}</ol></section>)}<div className="day-regions"><h3>地區美食與購物選擇</h3>{day.areas.length?day.areas.map(area=><AreaChoices key={area} area={area}/>):<div className="empty-panel compact-empty"><p>當日以醫美與返程為主，診所及療程確認後再補入。</p></div>}</div><NavLink className="day-transport" to="/transport?tab=daily"><MapPinned size={20}/><div><strong>當日交通與路線</strong><p>地鐵、轉乘、出口與步行資訊</p></div><ChevronRight size={16}/></NavLink>
   </>;
 }
 
