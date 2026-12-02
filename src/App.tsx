@@ -247,12 +247,13 @@ const defaultPacking = [
   {id:'passport',group:'重要證件',label:'護照'},{id:'cash-krw',group:'重要證件',label:'韓幣'},{id:'cash-twd',group:'重要證件',label:'台幣'},{id:'card',group:'重要證件',label:'信用卡'},
   {id:'charger',group:'電子用品',label:'充電器'},{id:'powerbank',group:'電子用品',label:'行動電源'},{id:'adapter',group:'電子用品',label:'轉換插頭'},{id:'phone',group:'電子用品',label:'手機／網卡或 eSIM'},
   {id:'skincare',group:'保養與化妝',label:'保養品'},{id:'makeup',group:'保養與化妝',label:'化妝品'},
-  {id:'coat',group:'冬季衣物',label:'冬天外套'},{id:'pants',group:'冬季衣物',label:'褲子'},{id:'underwear',group:'冬季衣物',label:'內衣褲'},{id:'gloves',group:'冬季衣物',label:'手套'},{id:'beanie',group:'冬季衣物',label:'毛帽'},
+  {id:'toothpaste',group:'盥洗用品',label:'牙膏'},{id:'toothbrush',group:'盥洗用品',label:'牙刷'},{id:'face-wash',group:'盥洗用品',label:'洗面乳'},{id:'comb',group:'盥洗用品',label:'梳子'},{id:'contacts',group:'盥洗用品',label:'隱形眼鏡'},
+  {id:'coat',group:'冬季衣物',label:'冬天外套'},{id:'pants',group:'冬季衣物',label:'褲子'},{id:'underwear',group:'冬季衣物',label:'內衣褲'},{id:'socks',group:'冬季衣物',label:'襪子'},{id:'pajamas',group:'冬季衣物',label:'睡衣'},{id:'scarf',group:'冬季衣物',label:'圍巾'},{id:'gloves',group:'冬季衣物',label:'手套'},{id:'beanie',group:'冬季衣物',label:'毛帽'},
   {id:'medicine',group:'其他用品',label:'個人常備藥品'},{id:'tissues',group:'其他用品',label:'面紙／濕紙巾'}
 ];
 
 function PackingPage() {
-  const [items,setItems]=useState<PackingItem[]>(()=>{try{const v=localStorage.getItem('travel-collection-packing');return v?JSON.parse(v) as PackingItem[]:defaultPacking.map(x=>({...x,checked:false}));}catch{return defaultPacking.map(x=>({...x,checked:false}));}});
+  const [items,setItems]=useState<PackingItem[]>(()=>{try{const v=localStorage.getItem('travel-collection-packing');const saved=v?JSON.parse(v) as PackingItem[]:[];const savedIds=new Set(saved.map(x=>x.id));return [...saved,...defaultPacking.filter(x=>!savedIds.has(x.id)).map(x=>({...x,checked:false}))];}catch{return defaultPacking.map(x=>({...x,checked:false}));}});
   const [newItem,setNewItem]=useState('');
   useEffect(()=>{localStorage.setItem('travel-collection-packing',JSON.stringify(items));},[items]);
   const groups=Array.from(new Set(items.map(x=>x.group)));
@@ -260,7 +261,7 @@ function PackingPage() {
   const add=()=>{if(!newItem.trim())return;setItems(prev=>[...prev,{id:'custom-'+Date.now(),group:'自訂項目',label:newItem.trim(),checked:false}]);setNewItem('');};
   return <><PageHeading eyebrow="TRAVEL CHECKLIST" title="出發行李檢查" description="出發前逐項確認；想到新的物品，可以直接新增。"/><div className="packing-progress"><div><strong>{checked} / {items.length}</strong><span>項已完成</span></div><div className="progress-track"><span style={{width:(items.length?checked/items.length*100:0)+'%'}}/></div></div>
     {groups.map(group=><section className="packing-group" key={group}><h2>{group}</h2><div className="packing-items">{items.filter(x=>x.group===group).map(x=><label className={x.checked?'packing-item checked':'packing-item'} key={x.id}><input type="checkbox" checked={x.checked} onChange={e=>setItems(prev=>prev.map(y=>y.id===x.id?{...y,checked:e.target.checked}:y))}/><span className="custom-check"><Check size={13}/></span><span>{x.label}</span>{x.id.startsWith('custom-')&&<button type="button" onClick={e=>{e.preventDefault();setItems(prev=>prev.filter(y=>y.id!==x.id));}} aria-label="刪除項目"><X size={14}/></button>}</label>)}</div></section>)}
-    <div className="add-item-row"><input value={newItem} onChange={e=>setNewItem(e.target.value)} onKeyDown={e=>e.key==='Enter'&&add()} placeholder="新增自己想到的物品"/><button onClick={add} disabled={!newItem.trim()}><Plus size={16}/> 新增</button></div>
+<section className="accommodation-provided"><div className="accommodation-heading"><span className="eyebrow">ACCOMMODATION</span><strong>住宿已提供・免攜帶</strong></div><div className="accommodation-items"><div><strong>洗髮精</strong><span>住宿有提供</span></div><div><strong>沐浴乳</strong><span>住宿有提供</span></div><div className="accommodation-towel"><strong>浴巾與毛巾</strong><span>每人 1 條浴巾，另提供 2 條小毛巾</span></div></div></section>\n    <div className="add-item-row"><input value={newItem} onChange={e=>setNewItem(e.target.value)} onKeyDown={e=>e.key==='Enter'&&add()} placeholder="新增自己想到的物品"/><button onClick={add} disabled={!newItem.trim()}><Plus size={16}/> 新增</button></div>
     <p className="packing-note"><AlertTriangle size={15}/> 下雪時，依照個人習慣及天氣狀況準備保暖用品。勾選狀態目前保存在這台裝置。</p>
   </>;
 }
