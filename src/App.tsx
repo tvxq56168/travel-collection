@@ -15,7 +15,7 @@ type Place = {
   id: string; area: string; category: Category; name: string; ko: string;
   description: string; mustOrder?: string; note?: string; address?: string;
   hours?: string; menu?: MenuItem[]; menuSource?: string; menuUpdated?: string;
-  image?: string; storage?: string;
+  image?: string; storage?: string; taxRefund?: string;
 };
 
 const places: Place[] = [
@@ -78,7 +78,7 @@ const places: Place[] = [
   {id:'dundun',area:'東大門',category:'shopping',name:'dundun 東大門',ko:'던던 동대문',description:'綜合購物商場，含大創。'},
   {id:'apm',area:'東大門',category:'shopping',name:'apM 本館',ko:'apM 플레이스',description:'批發商場；B1 LONDON FLAT B123，批發購買可能要求同款兩件。',note:'彈性安排'},
   {id:'goto',area:'高速巴士地下街',category:'shopping',name:'高速巴士地下街 GOTO MALL',ko:'고투몰',description:'平價服飾、大衣、毛衣、褲子與包包。',note:'建議預留較長購物時間'},
-  {id:'emart',area:'新村',category:'shopping',name:'E-Mart 新村店',ko:'이마트 신촌점',description:'零食、泡麵、食品與 1+1 採買。'},
+  {id:'emart',area:'新村',category:'shopping',name:'E-Mart 新村店',ko:'이마트 신촌점',description:'零食、泡麵、食品與 1+1 採買。',note:'退稅服務',address:'서울 마포구 신촌로 94',hours:'10:00–22:30',taxRefund:'單筆符合退稅資格的消費滿 ₩15,000、未滿 ₩1,000,000；旅程累計即時退稅消費上限 ₩5,000,000。請攜帶護照正本，結帳前詢問是否可即時退稅；B1 顧客服務中心可洽詢退稅方式。部分免稅商品不適用。'},
 ];
 
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
@@ -209,6 +209,7 @@ function PlaceCard({place}:{place:Place}) {
       {place.menu?.length?<div className="menu-prices"><div className="menu-prices-title">菜單價格 <span>韓元 KRW</span></div>{place.menu.map(item=><div className="menu-price-row" key={item.name}><span>{item.name}</span><strong>{item.price}</strong></div>)}<a className="menu-source" href={place.menuSource} target="_blank" rel="noreferrer">價格來源：{place.menuUpdated||'公開菜單'} <ExternalLink size={12}/></a></div>:<div className="price-note">{priceText(place)}</div>}
       {place.address&&<div className="place-address"><span>韓文地址</span><strong>{place.address}</strong></div>}
       {place.hours&&<div className="place-hours"><Clock3 size={13}/>{place.hours}</div>}
+      {place.taxRefund&&<div className="place-storage"><strong>退稅資訊</strong><p>{place.taxRefund}</p><p>韓文詢問：즉시 택스리펀 되나요?（可以現場即時退稅嗎？）</p></div>}
       {place.storage&&<div className="place-storage"><strong>行李寄存價格</strong><p>{place.storage}</p></div>}
       <div className="place-actions"><button onClick={copy} className="text-action"><Copy size={14}/>{copied?'已複製':place.address?'複製韓文地址':'複製韓文店名'}</button><a href={naverSearch(place.address||place.ko)} target="_blank" rel="noreferrer" className="text-action">NAVER 地圖 <ArrowUpRight size={14}/></a></div></div>
   </article>;
