@@ -9,16 +9,18 @@ import {
 import { NavLink, Route, Routes, useNavigate, useSearchParams } from 'react-router-dom';
 import { isSupabaseConfigured } from './lib/supabase';
 
-type Category = 'food' | 'shopping';
+type Category = 'food' | 'shopping' | 'service';
 type MenuItem = { name: string; price: string };
 type Place = {
   id: string; area: string; category: Category; name: string; ko: string;
   description: string; mustOrder?: string; note?: string; address?: string;
   hours?: string; menu?: MenuItem[]; menuSource?: string; menuUpdated?: string;
-  image?: string;
+  image?: string; storage?: string;
 };
 
 const places: Place[] = [
+  {id:'moneybox-yeonnam',area:'弘大／延南洞',category:'service',name:'MONEY BOX 延南洞店',ko:'머니박스 연남동지점',note:'韓幣換匯・行李寄存資訊',description:'弘大入口站附近的 MONEY BOX 換匯分店。官方資料可確認換匯服務；行李寄存是否提供及收費，尚未在官方資訊中找到公告。',address:'서울특별시 마포구 월드컵북로2길 93',hours:'每日 09:00–21:00',storage:'參考價格：每件行李 4 小時 ₩5,000（依你先前提供的資訊；MONEY BOX 官方尚未公布寄存服務與價格，請到店前先電話確認）。'},
+
   {id:'gim-suk',area:'弘大',category:'food',name:'金熟成',ko:'김숙성 홍대점',description:'480 小時交叉熟成豬肉，搭配水芹菜與熟成泡菜。',mustOrder:'熟成五花肉（160g）、特選豬頸肉（160g）',address:'서울특별시 마포구 홍익로3길 32, 1층 일부호',hours:'每日 12:00–翌日 02:00',menu:[{name:'熟成五花肉 160g',price:'₩17,000'},{name:'特選豬頸肉 160g',price:'₩17,000'},{name:'特選背脊肉 150g',price:'₩19,000'},{name:'金熟成 Special 1',price:'₩79,000'},{name:'金熟成 Special 2',price:'₩56,000'},{name:'韓牛生牛肉拌飯',price:'₩15,000'},{name:'名品金熟成 Special',price:'₩188,000'}],menuSource:'https://www.hongdae-restaurant.kr/ko/menu',menuUpdated:'2026 年 10 月（店家菜單）'},
   {id:'donjunam',area:'弘大',category:'food',name:'Donjunam',ko:'돈주는남자',description:'濟州豬肉、炭火初烤。',mustOrder:'濟州炭火初烤豬肉（근고기）',address:'서울특별시 마포구 잔다리로6길 34-9'},
   {id:'git-tteul',area:'弘大',category:'food',name:'GIT TTEUL｜깃뜰',ko:'깃뜰 홍대본점',description:'利川豬肉拼盤燒烤。',mustOrder:'利川豬肉拼盤；價格及地址待官方菜單／地圖再次確認'},
@@ -77,7 +79,7 @@ const dayPlans = [
 ];
 
 const naverSearch = (query: string) => 'https://map.naver.com/p/search/' + encodeURIComponent(query);
-const priceText = (p: Place) => p.menu?.length ? '已找到可查證菜單' : p.category === 'food' ? '目前沒有可核實的公開價格，不顯示猜測數字' : '依商品／品項現場標價';
+const priceText = (p: Place) => p.menu?.length ? '已找到可查證菜單' : p.category === 'food' ? '目前沒有可核實的公開價格，不顯示猜測數字' : p.category === 'service' ? '換匯服務；行李寄存費用請以店家現場確認為準' : '依商品／品項現場標價';
 
 function useCountdown() {
   const [now, setNow] = useState(Date.now());
@@ -165,7 +167,7 @@ function AreaChoices({area}:{area:string}) {
 }
 
 const timelineItems: string[][][] = [
- [['10:30','抵達仁川機場','入境、領取行李'],['12:30–13:00','抵達弘大入口站','搭乘 AREX 普通列車（各站停靠），直達弘大入口站'],['13:00','住宿寄放行李','住宿從 13:00 起才開放提前寄放行李。如果提早抵達，可以先前往 MONEY BOX 延南洞店換匯並寄放行李（每件行李 4 小時 5,000 韓元），寄放滿 4 小時後，再取回行李前往住宿寄放。'],['13:30','MONEY BOX 延南洞店（弘大入口站 3 號出口）','兌換韓幣。'],['14:00','午餐','從收藏店家選擇'],['吃完飯','弘大、延南洞購物',''],['肚子餓隨時','晚餐','從收藏店家選擇']],
+ [['10:30','抵達仁川機場','入境、領取行李'],['12:30–13:00','抵達弘大入口站','搭乘 AREX 普通列車（各站停靠），直達弘大入口站'],['13:00','住宿寄放行李','住宿從 13:00 起才開放提前寄放行李。如果提早抵達，可以先前往 MONEY BOX 延南洞店換匯；行李寄存服務及收費請先向店家確認。'],['13:30','MONEY BOX 延南洞店（弘大入口站 3 號出口）','兌換韓幣。'],['14:00','午餐','從收藏店家選擇'],['吃完飯','弘大、延南洞購物',''],['肚子餓隨時','晚餐','從收藏店家選擇']],
  [['時間待定','望遠市場','自由活動'],['時間待定','新村','自由活動'],['時間待定','弘大','自由活動']],
  [['時間待定','高速巴士地下街','購物'],['時間待定','東大門','美食及購物']],
  [['時間待定','聖水洞','美食及購物'],['時間待定','孔德','美食及購物']],
@@ -189,12 +191,13 @@ function ItineraryPage() {
 function PlaceCard({place}:{place:Place}) {
   const [copied,setCopied]=useState(false);
   const copy=async()=>{const text=place.address||place.ko;try{await navigator.clipboard.writeText(text);setCopied(true);window.setTimeout(()=>setCopied(false),1600);}catch{window.prompt('複製韓文地址／店名',text);}};
-  return <article className="place-card"><div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}>{place.image?<img src={place.image} alt={place.name}/>:<><span>{place.category==='food'?'FOOD NOTE':'SHOP NOTE'}</span><strong>{place.name}</strong></>}</div>
+  return <article className="place-card"><div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}>{place.image?<img src={place.image} alt={place.name}/>:<><span>{place.category==='food'?'FOOD NOTE':place.category==='service'?'SERVICE NOTE':'SHOP NOTE'}</span><strong>{place.name}</strong></>}</div>
     <div className="place-card-body"><div className="place-card-top"><span className="place-area">{place.area}</span>{place.note&&<span className="place-tag">{place.note}</span>}</div><h3>{place.name}</h3><p className="place-ko">{place.ko}</p><p className="place-desc">{place.description}</p>
       {place.mustOrder&&<div className="must-order"><span>推薦品項</span><strong>{place.mustOrder}</strong></div>}
       {place.menu?.length?<div className="menu-prices"><div className="menu-prices-title">菜單價格 <span>韓元 KRW</span></div>{place.menu.map(item=><div className="menu-price-row" key={item.name}><span>{item.name}</span><strong>{item.price}</strong></div>)}<a className="menu-source" href={place.menuSource} target="_blank" rel="noreferrer">價格來源：{place.menuUpdated||'公開菜單'} <ExternalLink size={12}/></a></div>:<div className="price-note">{priceText(place)}</div>}
       {place.address&&<div className="place-address"><span>韓文地址</span><strong>{place.address}</strong></div>}
       {place.hours&&<div className="place-hours"><Clock3 size={13}/>{place.hours}</div>}
+      {place.storage&&<div className="place-storage"><strong>行李寄存價格</strong><p>{place.storage}</p></div>}
       <div className="place-actions"><button onClick={copy} className="text-action"><Copy size={14}/>{copied?'已複製':place.address?'複製韓文地址':'複製韓文店名'}</button><a href={naverSearch(place.address||place.ko)} target="_blank" rel="noreferrer" className="text-action">NAVER 地圖 <ArrowUpRight size={14}/></a></div></div>
   </article>;
 }
@@ -208,8 +211,8 @@ function PlacesPage() {
   const setArea=(v:string)=>{const next=new URLSearchParams(params);next.delete('place');if(v==='全部')next.delete('area');else next.set('area',v);setParams(next);};
   const setCategory=(v:string)=>{const next=new URLSearchParams(params);next.delete('place');if(v==='all')next.delete('category');else next.set('category',v);setParams(next);};
   return <>
-    <PageHeading eyebrow="PLACES & STORES" title="店家" description="依地區整理已收藏的美食與購物店家；價格只顯示已重新核實的資料。"/>
-    <div className="place-tools"><label className="search-box"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="搜尋店名、韓文名稱"/></label><div className="filter-row"><button className={category==='all'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('all')}>全部</button><button className={category==='food'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('food')}><Utensils size={13}/> 美食</button><button className={category==='shopping'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('shopping')}><ShoppingBag size={13}/> 購物</button></div></div>
+    <PageHeading eyebrow="PLACES & STORES" title="店家" description="依地區整理已收藏的美食、購物與旅遊服務；價格資訊會標示查證狀態。"/>
+    <div className="place-tools"><label className="search-box"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="搜尋店名、韓文名稱"/></label><div className="filter-row"><button className={category==='all'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('all')}>全部</button><button className={category==='food'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('food')}><Utensils size={13}/> 美食</button><button className={category==='shopping'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('shopping')}><ShoppingBag size={13}/> 購物</button><button className={category==='service'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('service')}>服務</button></div></div>
     <div className="area-filter">{areaNames.map(a=><button key={a} className={area===a?'area-chip active':'area-chip'} onClick={()=>setArea(a)}>{a}</button>)}</div>
     {placeId&&<button className="filter-pill" onClick={()=>{const next=new URLSearchParams(params);next.delete('place');setParams(next);}}>返回此區全部店家</button>}<div className="places-result-head"><span>{area==='全部'?'全部地區':area}</span><strong>{filtered.length} 間店家</strong></div>
     <div className="places-grid" key={JSON.stringify([area,category,placeId])}>{filtered.map(p=><PlaceCard key={p.id} place={p}/>)}</div>{filtered.length===0&&<div className="empty-panel compact-empty"><p>此篩選條件沒有符合的店家。</p></div>}
