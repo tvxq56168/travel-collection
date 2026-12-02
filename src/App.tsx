@@ -19,6 +19,8 @@ type Place = {
 };
 
 const places: Place[] = [
+  {id:'off-pharmacy',area:'弘大',category:'shopping',name:'OFF Pharmacy 弘大倉儲型藥局',ko:'오프약국',description:'倉儲型藥局，販售外用藥膏、保健食品、眼藥水及皮膚修護產品。據使用者提供的貼文有中文服務。弘大入口站 9 號出口，往 POP MART 方向後右轉進巷。電話：02-336-8661。',address:'서울특별시 마포구 와우산로23길 41 1층 101호',hours:'每日 10:00–22:30（含週末；臨時休息依店家公告）',note:'可退稅・親自到訪確認',taxRefund:'使用者曾親自到訪並確認可退稅；適用商品、最低消費及辦理方式以現場為準。'},
+
 {"id":"ace-mart-sinchon","area":"新村","category":"shopping","name":"ACE Mart 新村","ko":"에이스마트","description":"水果、生鮮蔬菜採買。新村站 8 號出口約 218 公尺（依提供的貼文）。貼文草莓曾售 ₩2,980／盒，實際價格依當日標價。","address":"서울 마포구 신촌로16길 24","hours":"營業時間尚未核實","note":"水果・草莓"},
 {"id":"daiso-sinchon","area":"新村","category":"shopping","name":"DAISO 新村本店","ko":"다이소 신촌본점","description":"生活用品、美妝小物、旅行用品。依截圖暫列新村本店。","address":"서울 마포구 신촌로 90","hours":"公開資料有 10:00–22:00 與 11:00–22:00 兩種紀錄，開門時間待確認"},
 {"id":"nobrand-sinchon","area":"新村","category":"shopping","name":"No Brand 西大門新村店","ko":"노브랜드 서대문신촌점","description":"平價零食、食品及生活用品。","address":"서울 서대문구 명물길 32","hours":"10:00–22:00；公休日依官方公告"},
