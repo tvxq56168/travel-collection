@@ -478,3 +478,12 @@ body{font-size:16px}
 .accommodation-items>div span{font-size:13px;line-height:1.6;color:#687a72}
 .accommodation-items .accommodation-towel{grid-column:1/-1}
 @media(max-width:680px){.accommodation-provided{padding:14px;border-radius:13px}.accommodation-items{gap:7px}.accommodation-items>div{padding:10px}.accommodation-items>div strong{font-size:14px}.accommodation-items>div span{font-size:12px}}
+
+/* Accommodation room facilities */
+.accommodation-facilities{margin:14px 0 20px;padding:17px;border:1px solid #dfe4ed;border-radius:15px;background:linear-gradient(135deg,#eef1f6,#f8f9fb);box-shadow:0 5px 15px rgba(43,54,73,.045)}
+.accommodation-facilities .accommodation-heading .eyebrow{color:#75839a}
+.accommodation-facilities .accommodation-heading>strong{font-size:17px;color:#3e4b61}
+.facility-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.facility-grid>div{display:flex;align-items:center;min-height:44px;padding:10px 12px;border:1px solid #dfe4ed;border-radius:10px;background:rgba(255,255,255,.8)}
+.facility-grid strong{font-size:14px;line-height:1.5;color:#4c586d}
+@media(max-width:680px){.accommodation-facilities{padding:14px;border-radius:13px}.facility-grid{gap:7px}.facility-grid>div{padding:9px 10px}.facility-grid strong{font-size:13px}}
