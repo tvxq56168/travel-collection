@@ -21,7 +21,7 @@ type Place = {
 const places: Place[] = [
   {id:'gim-suk',area:'弘大',category:'food',name:'金熟成',ko:'김숙성 홍대점',description:'480 小時交叉熟成豬肉，搭配水芹菜與熟成泡菜。',mustOrder:'熟成五花肉（160g）、特選豬頸肉（160g）',address:'서울특별시 마포구 홍익로3길 32, 1층 일부호',hours:'每日 12:00–翌日 02:00',menu:[{name:'熟成五花肉 160g',price:'₩17,000'},{name:'特選豬頸肉 160g',price:'₩17,000'},{name:'特選背脊肉 150g',price:'₩19,000'},{name:'金熟成 Special 1',price:'₩79,000'},{name:'金熟成 Special 2',price:'₩56,000'},{name:'韓牛生牛肉拌飯',price:'₩15,000'},{name:'名品金熟成 Special',price:'₩188,000'}],menuSource:'https://www.hongdae-restaurant.kr/ko/menu',menuUpdated:'2026 年 10 月（店家菜單）'},
   {id:'donjunam',area:'弘大',category:'food',name:'Donjunam',ko:'돈주는남자',description:'濟州豬肉、炭火初烤。',mustOrder:'濟州炭火初烤豬肉（근고기）',address:'서울특별시 마포구 잔다리로6길 34-9'},
-  {id:'git-tteul',area:'弘大',category:'food',name:'GIT TTEUL｜깃뜰',ko:'깃뜰 홍대본점',description:'利川豬肉火爐燒烤，店員協助烤肉。',mustOrder:'利川豬肉拼盤 500g',address:'서울특별시 마포구 잔다리로3안길 27',hours:'每日 12:00–22:40；午休 15:00–16:00；最後點餐 21:40'},
+  {id:'git-tteul',area:'弘大',category:'food',name:'GIT TTEUL｜깃뜰',ko:'깃뜰 홍대본점',description:'利川豬肉拼盤燒烤。',mustOrder:'利川豬肉拼盤；價格及地址待官方菜單／地圖再次確認'},
   {id:'bongsan',area:'弘大',category:'food',name:'鳳山精肉',ko:'봉산정육 홍대본점',description:'1++ 韓牛與高品質豬肉，主打肉品燒烤。',mustOrder:'韓牛特上牛舌、韓牛、豬肉拼盤',address:'서울특별시 마포구 양화로16길 30, 1층',hours:'每日 12:00–23:00',menu:[{name:'帶皮五花肉（150g）',price:'₩17,000'},{name:'特上韓牛牛舌（100g）',price:'₩41,000'},{name:'特上豬頸肉（150g）',price:'₩17,000'},{name:'黑豬調味排骨（250g）',price:'₩21,000'},{name:'韓牛沙朗（100g）',price:'₩38,000'},{name:'紫蘇油蕨菜拌飯',price:'₩10,000'}],menuSource:'https://eatrank.co.kr/매장/봉산정육-홍대본점',menuUpdated:'2026 年 10 月 7 日（NAVER Place 登錄資料）'},
   {id:'hansabal',area:'弘大',category:'food',name:'一沙鉢居酒屋',ko:'한사발포차 홍대점',description:'韓式居酒屋，適合多人分享鍋物與下酒菜。',mustOrder:'곱도리탕（雞肉牛腸鍋）；菜單價格尚未核實',address:'서울특별시 마포구 와우산로 76, 1층'},
   {id:'iga',area:'弘大',category:'food',name:'李家小章魚',ko:'이가네쭈꾸미',description:'乾炒型小章魚，沒有湯汁。',mustOrder:'乾炒小章魚'},
@@ -34,7 +34,7 @@ const places: Place[] = [
   {id:'little-victory',area:'延南洞',category:'food',name:'Little Victory',ko:'리틀빅토리',description:'延南洞甜點店。',mustOrder:'甜點依當日供應選擇'},
   {id:'gopchang',area:'新村',category:'food',name:'善良烤腸',ko:'착한곱창',description:'新村烤腸店，已列為最終選擇。',mustOrder:'特選綜合烤腸、綜合烤腸',address:'서울특별시 서대문구 연세로9길 19, 1층',hours:'週一至週六 16:00–翌日 01:00；週日公休',menu:[{name:'特選綜合烤腸',price:'₩15,000'},{name:'綜合烤腸',price:'₩9,900'},{name:'牛大腸',price:'₩9,900'},{name:'牛小腸',price:'₩13,900'},{name:'牛心',price:'₩8,900'},{name:'石板炒飯',price:'₩2,900'}],menuSource:'https://eatrank.co.kr/매장/착한곱창',menuUpdated:'2026 年 10 月 21 日（NAVER Place 登錄資料）'},
   {id:'sosin',area:'新村',category:'food',name:'新村辣燉牛排骨',ko:'소신이쏘 신촌본점',description:'辣燉牛排骨，可選辣度；另有奶油口味。',mustOrder:'辣燉牛排骨／奶油牛排骨',address:'서울특별시 서대문구 연세로5가길 19, 1층',hours:'每日 12:00–22:00；午休 15:00–17:00；最後點餐 21:00',menu:[{name:'辣燉牛排骨（每人）',price:'₩17,000'},{name:'奶油牛排骨（每人）',price:'₩17,500'},{name:'平日午餐辣燉牛排骨',price:'₩11,000'},{name:'炒飯',price:'₩2,000'},{name:'起司炒飯',price:'₩4,000'}],menuSource:'https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx',menuUpdated:'2026 年 12 月 2 日查詢'},
-  {id:'ugly-bakery',area:'新村',category:'food',name:'Ugly Bakery',ko:'어글리베이커리',description:'麵包店；依當日供應選擇。',mustOrder:'抹茶／大蔥麵包（依當日供應）'},
+  {id:'ugly-bakery',area:'望遠市場',category:'food',name:'Ugly Bakery',ko:'어글리베이커리',description:'望遠洞麵包店；依當日供應選擇。',mustOrder:'抹茶／大蔥麵包（依當日供應）'},
   {id:'standard',area:'聖水洞',category:'food',name:'Standard Bread',ko:'스탠다드브레드 성수',description:'麵包、吐司，適合早餐或外帶。',mustOrder:'吐司、麵包'},
   {id:'onion',area:'聖水洞',category:'food',name:'Cafe Onion',ko:'어니언 성수',description:'工業風咖啡廳與麵包。',mustOrder:'麵包、咖啡'},
   {id:'butty',area:'聖水洞',category:'food',name:'BUTTY',ko:'버티 성수',description:'聖水洞咖啡／餐食收藏。'},
@@ -70,8 +70,8 @@ const places: Place[] = [
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
 const dayPlans = [
   {date:'12/21',weekday:'一',title:'抵達首爾・弘大與延南洞',areas:['弘大','延南洞'],summary:'10:30 抵達仁川機場，搭 AREX 前往弘大入口站，先換匯、寄放行李。',focus:'抵達日先以弘大周邊為主，不安排固定用餐時間。'},
-  {date:'12/22',weekday:'二',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞集中逛美妝、服飾與咖啡麵包店，之後前往孔德。',focus:'美食與購物混合收藏，當天依體力及想吃的店彈性選擇。'},
-  {date:'12/23',weekday:'三',title:'高速巴士地下街・東大門',areas:['高速巴士地下街','東大門'],summary:'先逛 GOTO MALL，再安排東大門購物及孔陵一隻雞。',focus:'GOTO MALL 建議保留 3–4 小時；apM 為彈性選項。'},
+  {date:'12/22',weekday:'二',title:'聖水洞・東大門',areas:['聖水洞','東大門'],summary:'白天集中逛聖水洞美妝、服飾與咖啡麵包店，再安排東大門購物及孔陵一隻雞。',focus:'東大門購物店家依當天營業狀況與體力彈性選擇。'},
+  {date:'12/23',weekday:'三',title:'高速巴士地下街・孔德',areas:['高速巴士地下街','孔德'],summary:'先逛 GOTO MALL，再安排孔德區域的美食收藏。',focus:'GOTO MALL 建議保留 3–4 小時；孔德店家依當天想吃的選擇。'},
   {date:'12/24',weekday:'四',title:'望遠市場・新村・弘大',areas:['望遠市場','新村','弘大'],summary:'望遠市場小吃、E-Mart 新村採買，再回弘大周邊。',focus:'望遠市場避開週一；各攤營業時間不同。'},
   {date:'12/25',weekday:'五',title:'醫美・返台',areas:[],summary:'最後一天安排醫美，之後前往仁川機場搭乘 BR159。',focus:'醫美療程與搭機間隔需依診所及醫師指示確認。'},
 ];
