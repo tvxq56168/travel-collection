@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { NavLink, Route, Routes, useNavigate, useSearchParams } from 'react-router-dom';
 import { isSupabaseConfigured } from './lib/supabase';
+import { storeAudit, gradeText, type Grade, type AuditItem } from './data/storeAudit';
 
 type Category = 'food' | 'shopping' | 'service';
 type MenuItem = { ko?: string; name: string; price: string };
@@ -18,7 +19,7 @@ type Place = {
   itineraryImage?: string; storeImage?: string; image?: string; storage?: string; taxRefund?: string;
 };
 
-const places: Place[] = [
+const placeRecords: Place[] = [
   {id:'off-pharmacy',area:'弘大',category:'shopping',name:'OFF Pharmacy 弘大倉儲型藥局',ko:'오프약국',itineraryImage:'https://ecimg.cafe24img.com/pg130b35333819004/differndeeper/web/upload/category/editor/2026/09/02/3e8022cd1048b0359ed1e5b78380e90a.jpg',storeImage:'https://ecimg.cafe24img.com/pg130b35333819004/differndeeper/web/upload/category/editor/2026/09/02/3e8022cd1048b0359ed1e5b78380e90a.jpg',description:'倉儲型藥局，販售外用藥膏、保健食品、眼藥水及皮膚修護產品。據使用者提供的貼文有中文服務。弘大入口站 9 號出口，往 POP MART 方向後右轉進巷。電話：02-336-8661。',priceNote:'藥品、保健食品及保養品依品項標價；不同品牌與規格價格不同。',mustOrder:'感冒藥、痠痛貼布、外用藥膏、皮膚修護保養品',mustOrderKo:'감기약 · 파스 · 연고 · 피부 진정 케어',address:'서울특별시 마포구 와우산로23길 41 1층 101호',hours:'每日 10:00–22:30（含週末；臨時休息依店家公告）',note:'官方店家列表照片，來源縮圖解析度較低',taxRefund:'使用者曾親自到訪並確認可退稅；適用商品、最低消費及辦理方式以現場為準。'},
 
 {"id":"ace-mart-sinchon","itineraryImage":"/images/ace-mart-user.jpg","storeImage":"/images/ace-mart-user.jpg","area":"新村","category":"shopping","name":"ACE Mart 新村","ko":"에이스마트","description":"水果、生鮮蔬菜採買。新村站 8 號出口約 218 公尺（依提供的貼文）。貼文草莓曾售 ₩2,980／盒，實際價格依當日標價。","address":"서울 마포구 신촌로16길 24","hours":"地圖商家資料標示每日 24 小時；尚未找到店家官方營業時間公告，實際營業狀況請以現場為準。","note":"水果・草莓；營業時間未經店家官方確認"},
@@ -80,6 +81,8 @@ const places: Place[] = [
   {id:'goto',area:'高速巴士地下街',category:'shopping',name:'高速巴士地下街 GOTO MALL',ko:'고투몰',itineraryImage:'https://photo.paine0602.com/2022/08/goto-mall-21.jpg',storeImage:'https://photo.paine0602.com/2022/08/goto-mall-21.jpg',description:'大型地下購物街，販售平價服飾、大衣、毛衣、褲子、包包、飾品及生活用品。',mustOrder:'大衣、毛衣、褲子、包包與飾品',mustOrderKo:'코트 · 니트 · 바지 · 가방 · 액세서리',address:'서울특별시 서초구 신반포로 지하 200',hours:'每日 10:00–22:00；春節及中秋當日休息',priceNote:'各店獨立定價，價格依款式及店家標價；可多店比價。',note:'建議預留較長購物時間'},
   {id:'emart',"itineraryImage":"https://cf.creatrip.com/original/blog/8743/d8zcrw7hqcui68mrcx4tlxrphfeiu9di.jpeg","storeImage":"https://static.inews24.com/v1/032248ee300a3d.jpg",area:'新村',category:'shopping',name:'E-Mart 新村店',ko:'이마트 신촌점',description:'零食、泡麵、食品與 1+1 採買。',note:'退稅服務',address:'서울 마포구 신촌로 94',hours:'10:00–22:30',taxRefund:'單筆符合退稅資格的消費滿 ₩15,000、未滿 ₩1,000,000；旅程累計即時退稅消費上限 ₩5,000,000。請攜帶護照正本，結帳前詢問是否可即時退稅；B1 顧客服務中心可洽詢退稅方式。部分免稅商品不適用。'},
 ];
+
+const places: Place[] = placeRecords.map(place => ({ ...place, ...storeAudit[place.id]?.corrections }));
 
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
 const dayPlans = [
@@ -171,7 +174,10 @@ const photoUrl = (src?: string) => {
   return `${import.meta.env.BASE_URL}${cleanPath.slice(1)}?v=${PHOTO_VERSION}`;
 };
 function Photo({src,name}:{src?:string;name:string}) {
+  const [failed,setFailed]=useState(false);
+  useEffect(()=>setFailed(false),[src]);
   if(!src) return null;
+  if(failed)return <div className="photo-pending" role="img" aria-label={name+'照片載入失敗'}><Camera size={24}/><span>照片暫時無法載入</span><small>來源待補／請稍後重試</small></div>;
   if(src.startsWith('sprite:')) {
     const index=Number(src.slice(7));
     const x=index%3, y=Math.floor(index/3);
@@ -179,11 +185,10 @@ function Photo({src,name}:{src?:string;name:string}) {
   }
   const isMakeBetter=name==='Make Better Things 蛋塔';
   const isLocal=src.startsWith('/images/');
-  const fallback=src.includes('20261102025127_photo4')?photoUrl('/images/make-better-things-tart.jpg'):undefined;
-  return <img className={isLocal?'local-original-photo':undefined} src={photoUrl(src)} alt={name} loading={isMakeBetter||isLocal?'eager':'lazy'} decoding="async" referrerPolicy="no-referrer" onError={fallback?(event)=>{if(event.currentTarget.dataset.fallback!=='1'){event.currentTarget.dataset.fallback='1';event.currentTarget.src=fallback;}}:undefined}/>;
+  return <img className={isLocal?'local-original-photo':undefined} src={photoUrl(src)} alt={name} loading={isMakeBetter||isLocal?'eager':'lazy'} decoding="async" referrerPolicy="no-referrer" onError={()=>setFailed(true)}/>;
 }
 function StoreChoice({place}:{place:Place}) {
-  return <NavLink to={'/places?area='+encodeURIComponent(place.area)+'&category='+place.category+'&place='+encodeURIComponent(place.id)} className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}>{(place.itineraryImage||place.image)?<Photo src={place.itineraryImage||place.image} name={place.name}/> :<><span>{place.category==='food'?'FOOD':'SHOP'}</span><strong>{place.name}</strong></>}</div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></NavLink>;
+  return <NavLink to={'/places?area='+encodeURIComponent(place.area)+'&category='+place.category+'&place='+encodeURIComponent(place.id)} className="choice-card"><div className={'choice-photo '+(place.category==='food'?'food-photo':'shop-photo')}>{<CardPhoto place={place}/>}</div><strong className="choice-name">{place.name}</strong><span className="choice-ko">{place.ko}</span></NavLink>;
 }
 
 function AreaChoices({area}:{area:string}) {
@@ -241,20 +246,62 @@ function ItineraryPage() {
   </>;
 }
 
+function DataGrade({grade}:{grade:Grade}) {
+  return <span className={'data-grade grade-'+grade} title={gradeText[grade]}>{grade} · {gradeText[grade]}</span>;
+}
+function BilingualItems({items}:{items:AuditItem[]}) {
+  return <div className="store-table-wrap"><table className="store-data-table"><thead><tr><th scope="col">韓文名稱</th><th scope="col">中文名稱</th><th scope="col">價格</th></tr></thead><tbody>{items.map((item,index)=><tr key={item.ko+'-'+index}><td lang="ko">{item.ko}</td><td>{item.name}</td><td>{item.price}</td></tr>)}</tbody></table></div>;
+}
+function CardPhoto({place,detail=false}:{place:Place;detail?:boolean}) {
+  const audit=storeAudit[place.id];
+  const src=detail?(place.storeImage||place.image||place.itineraryImage):(place.itineraryImage||place.image||place.storeImage);
+  if(audit?.photo.show===false||!src)return <div className="photo-pending" role="img" aria-label={place.name+'照片待補'}><Camera size={24}/><span>實際分店照片待補</span><small>未以其他分店照片替代</small></div>;
+  return <Photo src={src} name={place.name}/>;
+}
 function PlaceCard({place}:{place:Place}) {
   const [copied,setCopied]=useState(false);
+  const audit=storeAudit[place.id];
   const copy=async()=>{const text=place.address||place.ko;try{await navigator.clipboard.writeText(text);setCopied(true);window.setTimeout(()=>setCopied(false),1600);}catch{window.prompt('複製韓文地址／店名',text);}};
-  return <article className="place-card"><div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}>{(place.storeImage||place.image||place.itineraryImage)?<Photo src={place.storeImage||place.image||place.itineraryImage} name={place.name}/> :<><span>{place.category==='food'?'FOOD NOTE':place.category==='service'?'SERVICE NOTE':'SHOP NOTE'}</span><strong>{place.name}</strong></>}</div>
-    <div className="place-card-body"><div className="place-card-top"><span className="place-area">{place.area}</span>{place.note&&<span className="place-tag">{place.note}</span>}</div><h3>{place.name}</h3><p className="place-ko">{place.ko}</p><p className="place-desc">{place.description}</p>
-      {place.mustOrder&&<div className="must-order"><span>推薦品項 / 추천 메뉴</span><strong>{place.mustOrderKo&&<small className="must-order-ko">{place.mustOrderKo}</small>}{place.mustOrder}</strong></div>}
-      {place.menu?.length?<div className="menu-prices"><div className="menu-prices-title">菜單價格 / 메뉴·가격 <span>韓元 KRW</span></div>{place.menu.map(item=><div className="menu-price-row" key={item.name}><span className="menu-item-names">{item.ko&&<strong className="menu-item-ko">{item.ko}</strong>}<span className="menu-item-zh">{item.name}</span></span><strong className="menu-item-price">{item.price}</strong></div>)}{place.menuSource&&<a className="menu-source" href={place.menuSource} target="_blank" rel="noreferrer">價格來源：{place.menuUpdated||'公開菜單'} <ExternalLink size={12}/></a>}</div>:<div className="price-note">{priceText(place)}</div>}
-      {place.address&&<div className="place-address"><span>韓文地址</span><strong>{place.address}</strong></div>}
-      <div className={'place-hours '+(!place.hours?'place-hours-missing':'')}><Clock3 size={13}/>{place.hours||'營業時間尚未核實，請以店家當日公告為準'}</div>
-      {place.taxRefund&&<div className="place-storage"><strong>退稅資訊</strong><p>{place.taxRefund}</p><p>韓文詢問：즉시 택스리펀 되나요?（可以現場即時退稅嗎？）</p></div>}
-      {place.storage&&<div className="place-storage"><strong>行李寄存價格</strong><p>{place.storage}</p></div>}
-      <div className="place-actions"><button onClick={copy} className="text-action"><Copy size={14}/>{copied?'已複製':place.address?'複製韓文地址':'複製韓文店名'}</button><a href={naverSearch(place.address||place.ko)} target="_blank" rel="noreferrer" className="text-action">NAVER 地圖 <ArrowUpRight size={14}/></a></div></div>
+  const rows=audit.menu.length?audit.menu:audit.products;
+  const isMenu=place.category==='food'&&place.id!=='mangwon-market';
+  return <article className="place-card" data-place-id={place.id}>
+    <div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}><CardPhoto place={place} detail/></div>
+    <div className="store-photo-caption">{audit.photo.label}{audit.photo.sourceUrl&&<> · <a href={audit.photo.sourceUrl} target="_blank" rel="noreferrer">照片來源</a></>}</div>
+    <div className="place-card-body">
+      <div className="place-card-top"><span className="place-area">{place.area}</span>{place.note&&<span className="place-tag">{place.note}</span>}</div>
+      <h3>{place.name}</h3><p className="place-ko" lang="ko">{place.ko}</p>
+      <div className="place-address"><span>韓文地址 <DataGrade grade={audit.addressGrade}/></span><strong lang="ko">{place.address||'韓文地址尚未核實'}</strong></div>
+      <section className="store-detail-section"><h4>營業時間及公休日 <DataGrade grade={audit.schedule.grade}/></h4>
+        {audit.schedule.grade==='C'&&<p className="store-unverified">以下為未完成核實的參考；「尚未核實」不代表休息或全天營業。</p>}
+        <dl className="store-weekly-hours">{['星期一','星期二','星期三','星期四','星期五','星期六','星期日'].map((day,i)=><div key={day}><dt>{day}</dt><dd>{audit.schedule.days[i]}</dd></div>)}</dl>
+        <dl className="store-hour-notes"><div><dt>固定公休</dt><dd>{audit.schedule.closed}</dd></div><div><dt>午休</dt><dd>{audit.schedule.breakTime}</dd></div><div><dt>最後點餐</dt><dd>{audit.schedule.lastOrder}</dd></div></dl>
+        {audit.schedule.reference&&<details className="store-legacy"><summary>原收藏營業資訊（保留參考）</summary><p>{audit.schedule.reference}</p></details>}
+        <p className="store-source-note">{audit.schedule.notice}</p>
+      </section>
+      <section className="store-detail-section"><h4>店家介紹</h4><p className="place-desc">{place.description}</p></section>
+      <section className="store-detail-section"><h4>{isMenu?'菜單／메뉴':'商品與服務／상품·서비스'} <DataGrade grade={audit.menu.length?audit.menuGrade:'C'}/></h4>
+        <p className="store-source-note">{isMenu?audit.menuNote:'商品類別與代表品項分開核實；門市現貨、規格及促銷以現場為準。'}</p>
+        {rows.length?<BilingualItems items={rows}/>:<p className="price-note">{isMenu?'韓文原始菜單、中文翻譯及價格待確認':'商品名稱、類別及代表商品尚未核實；依現場標價'}</p>}
+        <p className="store-source-note">{isMenu?audit.priceDate:'代表性商品：尚未取得完整可靠分店清單。參考價：依現場標價。'}</p>
+      </section>
+      <section className="store-detail-section"><h4>推薦品項／추천 후보</h4>
+        {audit.recommendations.length?audit.recommendations.map((item,i)=><div className="store-recommendation" key={item.ko+'-'+i}><strong lang="ko">{item.ko}</strong><span>{item.name} · {item.price}</span><DataGrade grade={item.grade}/><p>{item.reason}</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">品項參考來源 <ExternalLink size={12}/></a>}</div>):<p className="store-unverified">推薦品項、理由及價格尚未取得可靠資料。</p>}
+        {place.mustOrder&&<details className="store-legacy"><summary>原收藏推薦（尚待逐項核實）</summary><p lang="ko">{place.mustOrderKo||'韓文推薦原文待確認'}</p><p>{place.mustOrder}</p></details>}
+      </section>
+      <section className="store-detail-section store-sources"><h4>資料來源及查證日期</h4><p className="store-source-note">A：官方資料確認；B：可靠公開資料交叉確認；C：尚未完成可靠核實。來源的等級僅適用於列明的支持範圍。</p>
+        <p>最近檢視：<time dateTime={audit.reviewedAt}>{audit.reviewedAt}</time><br/>部分 A／B 欄位最後查證：{audit.verifiedAt||'尚未取得可靠核實'}<br/>整店狀態：<DataGrade grade={audit.overallGrade}/></p>
+        <ul>{audit.sources.map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label} <ExternalLink size={12}/></a><DataGrade grade={source.grade}/><p>{source.scope}</p><small>檢視日 {source.reviewedAt}</small></li>)}</ul>
+        {!audit.sources.length&&<p className="store-unverified">可靠資料來源待補。</p>}
+        {audit.notes.map(note=><p className="store-unverified" key={note}>{note}</p>)}
+        <details className="store-pending"><summary>尚待查證 {audit.pending.length} 項</summary><ul>{audit.pending.map(field=><li key={field}>{field}</li>)}</ul></details>
+      </section>
+      {place.taxRefund&&<details className="place-storage"><summary>退稅資訊（原收藏參考，資格及當期規定待核實）</summary><p>{place.taxRefund}</p><p>韓文詢問：즉시 택스리펀 되나요?（可以現場即時退稅嗎？）</p></details>}
+      {place.storage&&<details className="place-storage"><summary>行李寄存舊價格（尚待核實）</summary><p>{place.storage}</p></details>}
+      <div className="place-actions"><button onClick={copy} className="text-action"><Copy size={14}/>{copied?'已複製':place.address?'複製韓文地址':'複製韓文店名'}</button><a href={naverSearch(place.address||place.ko)} target="_blank" rel="noreferrer" className="text-action">NAVER 地圖 <ArrowUpRight size={14}/></a></div>
+    </div>
   </article>;
 }
+
 function PlacesPage() {
   const [params,setParams]=useSearchParams();
   const [query,setQuery]=useState('');
@@ -331,7 +378,7 @@ function PhotosPage() {
 }
 
 function AdminPage() {
-  const exportData=()=>{const data={trip:{title:'Seoul 2026',start:'2026-12-21',end:'2026-12-25'},days:dayPlans,places};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='seoul-2026-travel-data.json';a.click();URL.revokeObjectURL(url);};
+  const exportData=()=>{const data={trip:{title:'Seoul 2026',start:'2026-12-21',end:'2026-12-25'},days:dayPlans,places,storeAudit};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='seoul-2026-travel-data.json';a.click();URL.revokeObjectURL(url);};
   return <><PageHeading eyebrow="OWNER WORKSPACE" title="管理後台" description="管理者統一維護旅行專案；同行者只讀取已發布內容。"/><section className="admin-status-card"><div className="admin-status-icon"><ShieldCheck size={22}/></div><div><h2>{isSupabaseConfigured?'Supabase 已設定':'尚未連接 Supabase'}</h2><p>{isSupabaseConfigured?'資料庫連線設定已提供；登入及權限流程仍需完成驗證。':'目前正式網站尚未設定 Supabase URL 與 anon key，因此新增、修改、刪除及跨裝置同步尚未啟用。'}</p></div><span className="status-pill">{isSupabaseConfigured?'待驗證':'待設定'}</span></section><div className="admin-actions"><button onClick={exportData}><Download size={16}/> 匯出目前旅行資料</button><button disabled><Camera size={16}/> 照片備份（待啟用）</button><button disabled><Copy size={16}/> 複製旅行專案（待啟用）</button></div><div className="security-note"><ShieldCheck size={17}/><p>同行者不需要登入；管理者登入與資料修改必須由 Supabase Auth 及資料表 RLS 控制。未完成後端設定前，這個版本先作為可瀏覽的網站預覽，不會假裝已具備多人同步管理功能。</p></div></>;
 }
 

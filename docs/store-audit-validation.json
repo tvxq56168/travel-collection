@@ -1,0 +1,173 @@
+{
+  "version": "全店家資料完整化 V1.0",
+  "reviewedAt": "2026-12-03",
+  "baseline": "1e75832",
+  "counts": {
+    "total": 56,
+    "standardized": 56,
+    "fullyVerified": 0,
+    "partiallyPending": 56,
+    "foodMenus": 31,
+    "officialHours": 12,
+    "crossCheckedHours": 1,
+    "hoursPending": 43,
+    "hoursNotDetermined": 15,
+    "menuPricePending": 30,
+    "menusWithUnknownPrice": 7,
+    "displayedPhotosLoaded": 53,
+    "withheldPhotos": 3,
+    "branchPhotoProvenancePending": 52
+  },
+  "missingPhotos": [
+    {
+      "id": "beidelli",
+      "name": "BEIDELLI",
+      "notes": [
+        "未取得東大門分店可靠資料；原有其他門市參考照片不作本分店照片顯示。"
+      ]
+    },
+    {
+      "id": "loe",
+      "name": "LOE",
+      "notes": [
+        "原有圖檔 HTTP 404；東大門分店與照片待補，不以其他分店照片替代。"
+      ]
+    },
+    {
+      "id": "hetras",
+      "name": "HETRAS",
+      "notes": [
+        "東大門分店未核實；原有其他門市參考照不作本分店實拍顯示。"
+      ]
+    }
+  ],
+  "missingHours": [
+    {
+      "id": "ace-mart-sinchon",
+      "name": "ACE Mart 新村"
+    },
+    {
+      "id": "daiso-sinchon",
+      "name": "DAISO 新村本店"
+    },
+    {
+      "id": "donjunam",
+      "name": "Donjunam"
+    },
+    {
+      "id": "hansabal",
+      "name": "一沙鉢居酒屋"
+    },
+    {
+      "id": "iga",
+      "name": "李家小章魚"
+    },
+    {
+      "id": "bbq-chicken",
+      "name": "BBQ 炸雞 弘大店"
+    },
+    {
+      "id": "yeonnam-jokbal",
+      "name": "延南豬腳 1987"
+    },
+    {
+      "id": "little-victory",
+      "name": "Little Victory"
+    },
+    {
+      "id": "koclo",
+      "name": "KO&CLO"
+    },
+    {
+      "id": "lowket",
+      "name": "LOWKET"
+    },
+    {
+      "id": "beidelli",
+      "name": "BEIDELLI"
+    },
+    {
+      "id": "loe",
+      "name": "LOE"
+    },
+    {
+      "id": "hetras",
+      "name": "HETRAS"
+    },
+    {
+      "id": "fact-alive",
+      "name": "FACT ALIVE"
+    },
+    {
+      "id": "lowket-seongsu",
+      "name": "LOWKET"
+    }
+  ],
+  "unknownMenuPrices": [
+    {
+      "id": "git-tteul",
+      "name": "GIT TTEUL｜깃뜰"
+    },
+    {
+      "id": "hansabal",
+      "name": "一沙鉢居酒屋"
+    },
+    {
+      "id": "iga",
+      "name": "李家小章魚"
+    },
+    {
+      "id": "yop",
+      "name": "獵奇年糕"
+    },
+    {
+      "id": "mandong",
+      "name": "萬東製菓"
+    },
+    {
+      "id": "butty",
+      "name": "BUTTY Sandwich House"
+    },
+    {
+      "id": "seongsu-jokbal",
+      "name": "聖水豬腳"
+    }
+  ],
+  "limits": [
+    "C 級參考不得視為當期已核實事實",
+    "所有店家仍有至少一項待核實欄位",
+    "現有照片可載入不等於已確認實際分店與使用權",
+    "餐飲公開單一來源售價保留 C 級及日期；無法核對的數字改為價格待確認",
+    "購物店代表商品及門市價格未核實時不填造 SKU，顯示依現場標價"
+  ],
+  "changes": [
+    "以單一 audit overlay 保存修正，56 筆原收藏物件完整保留",
+    "修正 Chimney 韓文店名、地址及將蛋三明治誤認蛋塔的資料",
+    "修正 GIT TTEUL、望遠烤肉餅道路地址及 KO&CLO、29CM 韓文名稱",
+    "逐店加入七日營業、午休、最後點餐、公休與臨休說明",
+    "餐飲雙語品項、份量及價格；非餐飲商品類別；推薦候選與理由狀態",
+    "來源等級與支持範圍、檢視日期與實際核實日期分開",
+    "停止顯示兩張其他分店照片及一個 404 圖片；失敗圖片顯示待補，不用其他店照片替代",
+    "管理資料匯出附帶完整 audit；保留既有導航、地址複製與行程"
+  ],
+  "protectedPhotos": "三張原始 JPEG 的尺寸、位元組數與 SHA-256 通過既有唯讀驗證器；未修改任何圖片檔案",
+  "checks": {
+    "contentInvariants": "PASS：原收藏物件、dayPlans、timelineItems、DayTwoRoute、ItineraryPage 與基準逐字一致",
+    "dataValidation": "PASS：56 IDs、韓文店名、七天時刻、雙語品項、來源範圍與 C 狀態",
+    "localBuild": "PASS：tsc --noEmit + vite build（package.json build 的兩個步驟）；本機未安裝 npm，pnpm 包裝指令受沙箱 symlink 限制，改用相同底層命令成功",
+    "buildWarning": "JS 約 516 kB，Vite 500 kB 提示，非建置失敗；未擅自拆分架構",
+    "desktop": "PASS：56/56 詳細頁；7 天；無頁面橫向溢出；53/53 顯示照片 decode 成功",
+    "mobile": "PASS：viewport override 390×844；56/56 詳細頁；無橫向溢出；三欄表格與照片正常；已重設 viewport",
+    "clipboard": "PASS：本機按鈕顯示已複製，剪貼簿內容與 E-Mart 韓文地址一致",
+    "deploy": "待提交與 GitHub Actions"
+  },
+  "files": [
+    "src/App.tsx",
+    "src/styles.css",
+    "src/data/storeAudit.ts",
+    "src/data/store-audit.json",
+    ".github/scripts/validate-store-audit.mjs",
+    "docs/store-audit-inventory.json",
+    "docs/store-audit-validation.json"
+  ]
+}

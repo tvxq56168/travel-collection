@@ -1,0 +1,2448 @@
+{
+  "baseline": "1e75832",
+  "scope": "App.tsx 唯一 places 集合；行程依 ID／地區引用，管理匯出引用同集合，照片收藏頁沒有額外店家資料；Supabase 未啟用。",
+  "total": 56,
+  "before": [
+    {
+      "id": "off-pharmacy",
+      "name": "OFF Pharmacy 弘大倉儲型藥局",
+      "ko": "오프약국",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "ace-mart-sinchon",
+      "name": "ACE Mart 新村",
+      "ko": "에이스마트",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": false,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": false,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "hours",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "recommendations",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "daiso-sinchon",
+      "name": "DAISO 新村本店",
+      "ko": "다이소 신촌본점",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": false,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": false,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "hours",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "recommendations",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "hoonhoon-hotteok",
+      "name": "勳勳糖餅",
+      "ko": "훈훈호떡",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": false,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "recommendations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "make-better-things",
+      "name": "Make Better Things 蛋塔",
+      "ko": "메이크베러띵스",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": false,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "recommendations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "wooyirak",
+      "name": "雨耳樂 望遠總店",
+      "ko": "우이락 망원본점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": false,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "recommendations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "oksudang",
+      "name": "玉粹堂",
+      "ko": "옥수당 망원시장점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": false,
+        "closed": true,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": false,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "hours",
+        "recommendations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "songine",
+      "name": "宋家小吃",
+      "ko": "송이네",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": false,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "recommendations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "mangwon-tteokgalbi",
+      "name": "望遠烤肉餅",
+      "ko": "망원떡갈비",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": false,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": false,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanAddress",
+        "recommendations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "moneybox-yeonnam",
+      "name": "MONEY BOX 延南洞店",
+      "ko": "머니박스 연남동지점",
+      "category": "service",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "gim-suk",
+      "name": "金熟成",
+      "ko": "김숙성 홍대점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "donjunam",
+      "name": "Donjunam",
+      "ko": "돈주는남자",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "git-tteul",
+      "name": "GIT TTEUL｜깃뜰",
+      "ko": "깃뜰 홍대본점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "bongsan",
+      "name": "鳳山精肉",
+      "ko": "봉산정육 홍대본점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "hansabal",
+      "name": "一沙鉢居酒屋",
+      "ko": "한사발포차 홍대점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "iga",
+      "name": "李家小章魚",
+      "ko": "이가네쭈꾸미 홍대본점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "yop",
+      "name": "獵奇年糕",
+      "ko": "동대문엽기떡볶이 홍대점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "bbq-chicken",
+      "name": "BBQ 炸雞 弘大店",
+      "ko": "BBQ치킨 홍대로데오점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "yeonnam-jokbal",
+      "name": "延南豬腳 1987",
+      "ko": "연남족발1987 연남점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "peace-yeonnam",
+      "name": "和平延南",
+      "ko": "평화연남",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "brothers-yeonnam",
+      "name": "兄弟特殊部位烤肉 延南店",
+      "ko": "형제특수부위 연남점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "mandong",
+      "name": "萬東製菓",
+      "ko": "만동제과 연남점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "little-victory",
+      "name": "Little Victory",
+      "ko": "리틀빅토리",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": false,
+        "closed": true,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "hours",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "gopchang",
+      "name": "善良烤腸",
+      "ko": "착한곱창",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": false,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "recommendations",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "sosin",
+      "name": "新村辣燉牛排骨",
+      "ko": "소신이쏘 신촌본점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "ugly-bakery",
+      "name": "Ugly Bakery",
+      "ko": "어글리베이커리",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "standard",
+      "name": "Standard Bread",
+      "ko": "스탠다드브레드 성수",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "onion",
+      "name": "Cafe Onion",
+      "ko": "어니언 성수",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "butty",
+      "name": "BUTTY Sandwich House",
+      "ko": "버티샌드위치하우스 성수점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "seongsu-jokbal",
+      "name": "聖水豬腳",
+      "ko": "성수족발",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "jojo",
+      "name": "JOJO 蛤蜊刀削麵",
+      "ko": "조조칼국수 성수점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "gongneung",
+      "name": "孔陵一隻雞",
+      "ko": "공릉닭한마리 동대문점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "brothers-gongdeok",
+      "name": "兄弟特殊部位烤肉 孔德店",
+      "ko": "형제특수부위 공덕점",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "mapo-samgyetang",
+      "name": "麻浦元祖人蔘雞湯",
+      "ko": "마포원조삼계탕",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": true,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "mangwon-market",
+      "name": "望遠市場",
+      "ko": "망원시장",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": false,
+        "closed": true,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "hours",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "loofon",
+      "name": "LOOFON",
+      "ko": "루프온 홍대점",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "koclo",
+      "name": "KO&CLO",
+      "ko": "KO&CLO",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": false,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanName",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "chimney",
+      "name": "Chimney Mansion",
+      "ko": "치미니맨션",
+      "category": "food",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": false,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": true,
+        "koreanItems": true,
+        "chineseItems": true,
+        "price": true,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanAddress",
+        "closed",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "lowket",
+      "name": "LOWKET",
+      "ko": "로우켓",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": false,
+        "hours": false,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanAddress",
+        "hours",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "beidelli",
+      "name": "BEIDELLI",
+      "ko": "베이델리",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": false,
+        "hours": false,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanAddress",
+        "hours",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "loe",
+      "name": "LOE",
+      "ko": "로에",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": false,
+        "hours": false,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanAddress",
+        "hours",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "hetras",
+      "name": "HETRAS",
+      "ko": "헤트라스",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": false,
+        "hours": false,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanAddress",
+        "hours",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "chaakan",
+      "name": "CHAAKAN｜착한구두",
+      "ko": "착한구두 성수 스페이스",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "fact-alive",
+      "name": "FACT ALIVE",
+      "ko": "팩트얼라이브",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": false,
+        "hours": false,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanAddress",
+        "hours",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "lowket-seongsu",
+      "name": "LOWKET",
+      "ko": "로우켓",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": false,
+        "hours": false,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanAddress",
+        "hours",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "beidelli-seongsu",
+      "name": "BEIDELLI",
+      "ko": "베이델리",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "home29cm",
+      "name": "29CM HOME",
+      "ko": "29CM HOME",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": false,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "koreanName",
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "musinsa-hd",
+      "name": "MUSINSA Store 弘大",
+      "ko": "무신사 스토어 홍대",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "musinsa-mega",
+      "name": "MUSINSA Mega Store",
+      "ko": "무신사 메가스토어 성수",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "musinsa-daelim",
+      "name": "MUSINSA Store 聖水",
+      "ko": "무신사 스토어 성수",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "olive-n",
+      "name": "Olive Young N 聖水旗艦店",
+      "ko": "올리브영 N 성수",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "nyunyu",
+      "name": "NYUNYU 聖水店",
+      "ko": "뉴뉴 성수",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "dundun",
+      "name": "dundun 東大門",
+      "ko": "던던 동대문",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "apm",
+      "name": "apM PLACE 本館",
+      "ko": "apM 플레이스",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "goto",
+      "name": "高速巴士地下街 GOTO MALL",
+      "ko": "고투몰",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": true,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": true,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "source",
+        "verifiedAt"
+      ]
+    },
+    {
+      "id": "emart",
+      "name": "E-Mart 新村店",
+      "ko": "이마트 신촌점",
+      "category": "shopping",
+      "fields": {
+        "name": true,
+        "koreanName": true,
+        "photo": true,
+        "koreanAddress": true,
+        "hours": true,
+        "closed": false,
+        "menuOrProducts": false,
+        "koreanItems": false,
+        "chineseItems": false,
+        "price": false,
+        "recommendations": false,
+        "source": false,
+        "verifiedAt": false
+      },
+      "missing": [
+        "closed",
+        "menuOrProducts",
+        "koreanItems",
+        "chineseItems",
+        "price",
+        "recommendations",
+        "source",
+        "verifiedAt"
+      ]
+    }
+  ],
+  "after": [
+    {
+      "id": "off-pharmacy",
+      "name": "OFF Pharmacy 弘大倉儲型藥局",
+      "ko": "오프약국",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "ace-mart-sinchon",
+      "name": "ACE Mart 新村",
+      "ko": "에이스마트",
+      "pending": [
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "未取得分店官方時刻表；不把原有地圖的 24 小時標記視為確認。"
+      ]
+    },
+    {
+      "id": "daiso-sinchon",
+      "name": "DAISO 新村本店",
+      "ko": "다이소 신촌본점",
+      "pending": [
+        "可靠實際分店照片",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "開門時間有 09:30、10:00 及原有 11:00 的不同紀錄，尚未核實。"
+      ]
+    },
+    {
+      "id": "hoonhoon-hotteok",
+      "name": "勳勳糖餅",
+      "ko": "훈훈호떡",
+      "pending": [
+        "可靠實際分店照片",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "make-better-things",
+      "name": "Make Better Things 蛋塔",
+      "ko": "메이크베러띵스",
+      "pending": [
+        "營業時間交叉／官方核實",
+        "午休時間",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "wooyirak",
+      "name": "雨耳樂 望遠總店",
+      "ko": "우이락 망원본점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "oksudang",
+      "name": "玉粹堂",
+      "ko": "옥수당 망원시장점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "原有辣炒雜菜可樂餅尚未從本次可讀菜單核對；保留於修改前盤點，不列為已確認菜單。"
+      ]
+    },
+    {
+      "id": "songine",
+      "name": "宋家小吃",
+      "ko": "송이네",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "mangwon-tteokgalbi",
+      "name": "望遠烤肉餅",
+      "ko": "망원떡갈비",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {
+        "address": "서울 마포구 포은로6길 25 1층"
+      },
+      "notes": []
+    },
+    {
+      "id": "moneybox-yeonnam",
+      "name": "MONEY BOX 延南洞店",
+      "ko": "머니박스 연남동지점",
+      "pending": [
+        "可靠實際分店照片",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "換匯官網未核對到行李寄存價格；原有每件 4 小時 ₩5,000 為舊參考，非本次確認。"
+      ]
+    },
+    {
+      "id": "gim-suk",
+      "name": "金熟成",
+      "ko": "김숙성 홍대점",
+      "pending": [
+        "午休時間",
+        "最後點餐"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "donjunam",
+      "name": "Donjunam",
+      "ko": "돈주는남자",
+      "pending": [
+        "可靠實際分店照片",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "git-tteul",
+      "name": "GIT TTEUL｜깃뜰",
+      "ko": "깃뜰 홍대본점",
+      "pending": [
+        "可靠實際分店照片",
+        "韓文原始菜單與當期價格核實"
+      ],
+      "corrections": {
+        "address": "서울특별시 마포구 잔다리로3안길 27"
+      },
+      "notes": []
+    },
+    {
+      "id": "bongsan",
+      "name": "鳳山精肉",
+      "ko": "봉산정육 홍대본점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "本次來源未提供舊資料中的肉品克數，因此不沿用未核實份量。"
+      ]
+    },
+    {
+      "id": "hansabal",
+      "name": "一沙鉢居酒屋",
+      "ko": "한사발포차 홍대점",
+      "pending": [
+        "可靠實際分店照片",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "公開頁只可讀到部分品項；其餘舊菜單及價格未完成交叉核實。"
+      ]
+    },
+    {
+      "id": "iga",
+      "name": "李家小章魚",
+      "ko": "이가네쭈꾸미 홍대본점",
+      "pending": [
+        "可靠實際分店照片",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "yop",
+      "name": "獵奇年糕",
+      "ko": "동대문엽기떡볶이 홍대점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "原有分店來源本次無法讀取；品牌菜單圖片不等同弘大分店實拍或當期價格。"
+      ]
+    },
+    {
+      "id": "bbq-chicken",
+      "name": "BBQ 炸雞 弘大店",
+      "ko": "BBQ치킨 홍대로데오점",
+      "pending": [
+        "可靠實際分店照片",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "yeonnam-jokbal",
+      "name": "延南豬腳 1987",
+      "ko": "연남족발1987 연남점",
+      "pending": [
+        "可靠實際分店照片",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "peace-yeonnam",
+      "name": "和平延南",
+      "ko": "평화연남",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "brothers-yeonnam",
+      "name": "兄弟特殊部位烤肉 延南店",
+      "ko": "형제특수부위 연남점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "mandong",
+      "name": "萬東製菓",
+      "ko": "만동제과 연남점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "little-victory",
+      "name": "Little Victory",
+      "ko": "리틀빅토리",
+      "pending": [
+        "可靠實際分店照片",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "gopchang",
+      "name": "善良烤腸",
+      "ko": "착한곱창",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "sosin",
+      "name": "新村辣燉牛排骨",
+      "ko": "소신이쏘 신촌본점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "ugly-bakery",
+      "name": "Ugly Bakery",
+      "ko": "어글리베이커리",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "standard",
+      "name": "Standard Bread",
+      "ko": "스탠다드브레드 성수",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "onion",
+      "name": "Cafe Onion",
+      "ko": "어니언 성수",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "butty",
+      "name": "BUTTY Sandwich House",
+      "ko": "버티샌드위치하우스 성수점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "seongsu-jokbal",
+      "name": "聖水豬腳",
+      "ko": "성수족발",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "jojo",
+      "name": "JOJO 蛤蜊刀削麵",
+      "ko": "조조칼국수 성수점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "gongneung",
+      "name": "孔陵一隻雞",
+      "ko": "공릉닭한마리 동대문점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "brothers-gongdeok",
+      "name": "兄弟特殊部位烤肉 孔德店",
+      "ko": "형제특수부위 공덕점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "mapo-samgyetang",
+      "name": "麻浦元祖人蔘雞湯",
+      "ko": "마포원조삼계탕",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "mangwon-market",
+      "name": "望遠市場",
+      "ko": "망원시장",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "市場不是單一餐廳；沒有統一菜單、統一價格或各攤共用公休日。"
+      ]
+    },
+    {
+      "id": "loofon",
+      "name": "LOOFON",
+      "ko": "루프온 홍대점",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "原有門市地址與公開觀光資料不同；本次不確認店址與時刻。品牌商品照不是分店實拍。"
+      ]
+    },
+    {
+      "id": "koclo",
+      "name": "KO&CLO",
+      "ko": "코앤클로 홍대",
+      "pending": [
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {
+        "ko": "코앤클로 홍대"
+      },
+      "notes": []
+    },
+    {
+      "id": "chimney",
+      "name": "Chimney Mansion",
+      "ko": "침니맨션",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "最後點餐",
+        "韓文原始菜單與當期價格核實",
+        "推薦理由"
+      ],
+      "corrections": {
+        "ko": "침니맨션",
+        "address": "서울특별시 마포구 잔다리로6길 14",
+        "description": "弘大煙囪麵包與咖啡店；原有蛋塔描述與本次可讀菜單不符，品項依當日供應。"
+      },
+      "notes": [
+        "舊資料把 에그에그 當成蛋塔；本次來源列馬斯卡彭、蛋、美乃滋，已更正餐點中文。"
+      ]
+    },
+    {
+      "id": "lowket",
+      "name": "LOWKET",
+      "ko": "로우켓",
+      "pending": [
+        "可靠實際分店照片",
+        "韓文地址",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "東大門分店身分、地址、時間及現貨均尚未核實；不得套用公司地址。"
+      ]
+    },
+    {
+      "id": "beidelli",
+      "name": "BEIDELLI",
+      "ko": "베이델리",
+      "pending": [
+        "可靠實際分店照片",
+        "韓文地址",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "未取得東大門分店可靠資料；原有其他門市參考照片不作本分店照片顯示。"
+      ]
+    },
+    {
+      "id": "loe",
+      "name": "LOE",
+      "ko": "로에",
+      "pending": [
+        "可靠實際分店照片",
+        "韓文地址",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "原有圖檔 HTTP 404；東大門分店與照片待補，不以其他分店照片替代。"
+      ]
+    },
+    {
+      "id": "hetras",
+      "name": "HETRAS",
+      "ko": "헤트라스",
+      "pending": [
+        "可靠實際分店照片",
+        "韓文地址",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "東大門分店未核實；原有其他門市參考照不作本分店實拍顯示。"
+      ]
+    },
+    {
+      "id": "chaakan",
+      "name": "CHAAKAN｜착한구두",
+      "ko": "착한구두 성수 스페이스",
+      "pending": [
+        "可靠實際分店照片",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "fact-alive",
+      "name": "FACT ALIVE",
+      "ko": "팩트얼라이브",
+      "pending": [
+        "可靠實際分店照片",
+        "韓文地址",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "歷史招募地址為 연무장13길 4-1；目前店址、樓層及營業時間仍待核實。"
+      ]
+    },
+    {
+      "id": "lowket-seongsu",
+      "name": "LOWKET",
+      "ko": "로우켓",
+      "pending": [
+        "可靠實際分店照片",
+        "韓文地址",
+        "週一至週日營業時間",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "beidelli-seongsu",
+      "name": "BEIDELLI",
+      "ko": "베이델리",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "home29cm",
+      "name": "29CM HOME",
+      "ko": "이구홈 성수",
+      "pending": [
+        "可靠實際分店照片",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {
+        "ko": "이구홈 성수"
+      },
+      "notes": []
+    },
+    {
+      "id": "musinsa-hd",
+      "name": "MUSINSA Store 弘大",
+      "ko": "무신사 스토어 홍대",
+      "pending": [
+        "可靠實際分店照片",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "musinsa-mega",
+      "name": "MUSINSA Mega Store",
+      "ko": "무신사 메가스토어 성수",
+      "pending": [
+        "可靠實際分店照片",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "musinsa-daelim",
+      "name": "MUSINSA Store 聖水",
+      "ko": "무신사 스토어 성수",
+      "pending": [
+        "可靠實際分店照片",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "olive-n",
+      "name": "Olive Young N 聖水旗艦店",
+      "ko": "올리브영 N 성수",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "固定公休日",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "nyunyu",
+      "name": "NYUNYU 聖水店",
+      "ko": "뉴뉴 성수",
+      "pending": [
+        "可靠實際分店照片",
+        "營業時間交叉／官方核實",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "分店為 연무장길89，不混用 성수이로93 或 연무장길14-2 的其他分店。"
+      ]
+    },
+    {
+      "id": "dundun",
+      "name": "dundun 東大門",
+      "ko": "던던 동대문",
+      "pending": [
+        "可靠實際分店照片",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": [
+        "一般商店 10:30–21:00；餐飲 11:00–21:00；咖啡／酒吧 10:30–23:00。不同櫃位可能另有異動。"
+      ]
+    },
+    {
+      "id": "apm",
+      "name": "apM PLACE 本館",
+      "ko": "apM 플레이스",
+      "pending": [
+        "可靠實際分店照片",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "goto",
+      "name": "高速巴士地下街 GOTO MALL",
+      "ko": "고투몰",
+      "pending": [
+        "可靠實際分店照片",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    },
+    {
+      "id": "emart",
+      "name": "E-Mart 新村店",
+      "ko": "이마트 신촌점",
+      "pending": [
+        "可靠實際分店照片",
+        "午休時間",
+        "代表商品、門市價格及推薦理由",
+        "推薦理由"
+      ],
+      "corrections": {},
+      "notes": []
+    }
+  ]
+}

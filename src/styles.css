@@ -542,6 +542,26 @@ body{font-size:16px}
 :is(.choice-photo,.place-image) img[src*="/images/make-better-things-tart.jpg"] { object-position: 50% 64%; }
 :is(.choice-photo,.place-image) img[src*="/images/make-better-things-store.jpg"] { object-position: 50% 40%; }
 
+/* Store profiles: bilingual data, field-level evidence and explicit unknowns. */
+.store-photo-caption{padding:8px 14px;font-size:12px;line-height:1.6;color:#677386;background:#f2f4f8;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.store-photo-caption a,.store-sources a,.store-recommendation a{color:#3c6088;text-decoration:underline;text-underline-offset:3px}
+.store-detail-section{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);min-width:0}
+.store-detail-section h4{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 12px;font-size:16px;line-height:1.6;color:#354157}
+.data-grade{display:inline-block;border:1px solid #cbd4df;border-radius:6px;padding:2px 6px;font-size:11px;line-height:1.5;font-weight:500;vertical-align:middle;background:#edf1f7;color:#52647d;margin-left:4px}
+.grade-A{color:#245d4a;background:#eaf4ef;border-color:#c5dfd3}.grade-C{color:#7c592e;background:#faf1e4;border-color:#e7d3b9}
+.store-weekly-hours,.store-hour-notes{margin:0;font-size:14px;line-height:1.7}
+.store-weekly-hours>div,.store-hour-notes>div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;padding:5px 0;border-bottom:1px solid #edf0f4}
+.store-weekly-hours dt,.store-hour-notes dt{color:#68748a}.store-weekly-hours dd,.store-hour-notes dd{margin:0;overflow-wrap:anywhere}
+.store-source-note,.store-unverified{font-size:13px;line-height:1.7;color:#68748a;margin:9px 0;overflow-wrap:anywhere}.store-unverified{color:#805f36;background:#faf5ec;border-radius:8px;padding:10px}
+.store-table-wrap{width:100%;overflow-x:auto}.store-data-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.6}
+.store-data-table th{font-weight:600;color:#55647a;background:#f1f3f7}.store-data-table th,.store-data-table td{padding:9px 6px;text-align:left;vertical-align:top;border-bottom:1px solid #e5e9ef;overflow-wrap:anywhere;word-break:normal}
+.store-data-table th:nth-child(1){width:34%}.store-data-table th:nth-child(2){width:39%}.store-data-table th:nth-child(3){width:27%}
+.store-recommendation{padding:12px 0;border-bottom:1px solid #edf0f4;font-size:14px;line-height:1.7}.store-recommendation>strong,.store-recommendation>span{display:block;overflow-wrap:anywhere}.store-recommendation p{font-size:13px;color:#68748a;margin:6px 0}.store-recommendation a{font-size:12px}
+.store-legacy,.store-pending{margin:12px 0;font-size:13px;line-height:1.7;color:#68748a}.store-legacy summary,.store-pending summary{cursor:pointer}.store-legacy p{margin:7px 0}.store-pending ul{padding-left:22px}
+.store-sources{font-size:13px;line-height:1.7}.store-sources>ul{padding-left:18px}.store-sources>ul>li{margin:12px 0;overflow-wrap:anywhere}.store-sources li p{margin:4px 0;color:#68748a}.store-sources small{color:#68748a}
+.photo-pending{width:100%;height:100%;min-height:80px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;padding:12px;box-sizing:border-box;color:#68748a;background:#edf0f5;text-align:center;font-size:14px}.photo-pending small{font-size:11px}
+@media(max-width:680px){.store-data-table{font-size:12px}.store-data-table th,.store-data-table td{padding:8px 4px}.store-weekly-hours>div,.store-hour-notes>div{grid-template-columns:72px minmax(0,1fr)}.store-detail-section h4{font-size:15px}.store-photo-caption{font-size:11px}.data-grade{font-size:10px}}
+
 
 /* Bilingual Korean/Chinese menu labels on every store detail card. */
 .menu-item-names{display:grid;gap:2px;min-width:0}

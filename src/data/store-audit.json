@@ -1,0 +1,5693 @@
+{
+  "off-pharmacy": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://ecimg.cafe24img.com/pg130b35333819004/differndeeper/web/upload/category/editor/2026/09/02/3e8022cd1048b0359ed1e5b78380e90a.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 10:00–22:30（含週末；臨時休息依店家公告）",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "감기약 · 파스 · 연고 · 피부 진정 케어",
+        "name": "感冒藥、痠痛貼布、外用藥膏、皮膚修護保養品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "감기약 · 파스 · 연고 · 피부 진정 케어",
+        "name": "感冒藥、痠痛貼布、外用藥膏、皮膚修護保養品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://pharmaping.net/pharmacy/서울-마포구-와우산로23길-오프약국",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://pharmaping.net/pharmacy/서울-마포구-와우산로23길-오프약국",
+        "label": "公開藥局時刻表",
+        "grade": "C",
+        "scope": "營業時間；未獲店家直接確認",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://platformdodam.com/pharmacies/26263",
+        "label": "公開藥局資料",
+        "grade": "C",
+        "scope": "地址、時間；可能共用原始資料",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "ace-mart-sinchon": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": true,
+      "label": "使用者已驗收原始 JPEG；檔案雜湊受保護",
+      "url": "/images/ace-mart-user.jpg",
+      "networkStatus": "本機原檔",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "地圖商家資料標示每日 24 小時；尚未找到店家官方營業時間公告，實際營業狀況請以現場為準。",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "딸기",
+        "name": "草莓",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "과일 · 채소",
+        "name": "水果、蔬菜",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "딸기",
+        "name": "草莓",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://bizno.net/article/4801501965",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "과일 · 채소",
+        "name": "水果、蔬菜",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://bizno.net/article/4801501965",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "未取得分店官方時刻表；不把原有地圖的 24 小時標記視為確認。"
+    ],
+    "sources": [
+      {
+        "url": "https://bizno.net/article/4801501965",
+        "label": "商家登記公開資料",
+        "grade": "C",
+        "scope": "店名及地址，不支持 24 小時營業",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "daiso-sinchon": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://tong.visitkorea.or.kr/cms/resource/33/4018433_image2_1.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "公開資料有 10:00–22:00 與 11:00–22:00 兩種紀錄，開門時間待確認",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "생활용품",
+        "name": "生活用品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "화장품 · 잡화",
+        "name": "美妝、雜貨",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "생활용품",
+        "name": "生活用品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=146026",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "화장품 · 잡화",
+        "name": "美妝、雜貨",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=146026",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "開門時間有 09:30、10:00 及原有 11:00 的不同紀錄，尚未核實。"
+    ],
+    "sources": [
+      {
+        "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=459&vcontsId=146026",
+        "label": "韓國觀光公社分店資料",
+        "grade": "C",
+        "scope": "地址、商品；時間 09:30–22:00 與其他來源衝突",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://dongnemart.com/daiso/신촌본점",
+        "label": "公開分店資料",
+        "grade": "C",
+        "scope": "10:00–22:00，與觀光資料不同",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "hoonhoon-hotteok": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://stat.ameba.jp/user_images/20250509/21/my-history2024/48/76/j/o1080081015590639208.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "公休",
+        "11:00–20:30",
+        "11:00–20:30",
+        "11:00–20:30",
+        "11:00–20:30",
+        "11:00–20:30",
+        "11:00–20:30"
+      ],
+      "grade": "B",
+      "closed": "每週一",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週二至週日 11:00–20:30；週一休息",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "옥수수호떡",
+        "name": "玉米糖餅",
+        "price": "₩1,500",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/훈훈호떡",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "오레오호떡",
+        "name": "OREO 糖餅",
+        "price": "₩2,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/훈훈호떡",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "씨앗호떡",
+        "name": "堅果種籽糖餅",
+        "price": "₩2,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/훈훈호떡",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "치즈닝호떡",
+        "name": "起司調味粉糖餅",
+        "price": "₩2,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/훈훈호떡",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/10/25 登錄資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "옥수수호떡",
+        "name": "玉米糖餅",
+        "price": "₩1,500",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/훈훈호떡",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "오레오호떡",
+        "name": "OREO 糖餅",
+        "price": "₩2,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/훈훈호떡",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://eatrank.co.kr/매장/훈훈호떡",
+        "label": "NAVER 登錄資料轉載（2026-10-25）",
+        "grade": "C",
+        "scope": "菜單、地址、時間",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=S6FebqC0lJ5i",
+        "label": "Diningcode 分店資料與食記",
+        "grade": "B",
+        "scope": "地址、時間、公休日交叉比對",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "make-better-things": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": true,
+      "label": "使用者已驗收原始 JPEG；檔案雜湊受保護",
+      "url": "/images/make-better-things-store.jpg",
+      "networkStatus": "本機原檔",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "公休",
+        "12:00–20:00",
+        "12:00–20:00",
+        "12:00–20:00",
+        "12:00–20:00",
+        "12:00–19:00",
+        "12:00–19:00"
+      ],
+      "grade": "C",
+      "closed": "每週一（單一來源參考）",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "週二至週五 19:30；週六、週日 18:30（單一來源參考）",
+      "reference": "週二至週五 12:00–20:00；週六日 12:00–19:00；週一休息",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "에그타르트",
+        "name": "原味蛋塔",
+        "price": "₩4,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=f2jVYd96rxOp",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "콘타르트",
+        "name": "玉米蛋塔",
+        "price": "₩4,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=f2jVYd96rxOp",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "초코에그타르트",
+        "name": "巧克力蛋塔",
+        "price": "₩4,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=f2jVYd96rxOp",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：公開店家資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "에그타르트",
+        "name": "原味蛋塔",
+        "price": "₩4,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=f2jVYd96rxOp",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "콘타르트",
+        "name": "玉米蛋塔",
+        "price": "₩4,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=f2jVYd96rxOp",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=f2jVYd96rxOp",
+        "label": "Diningcode 分店菜單及時刻表",
+        "grade": "C",
+        "scope": "單一公開來源；價格日期未公布",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "營業時間交叉／官方核實",
+      "午休時間",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "wooyirak": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://hmstory.net/wp-content/uploads/2025/10/uirak-02-1024x768.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 11:00–22:00；最後點餐 21:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "오리지널 고추튀김",
+        "name": "原味炸辣椒",
+        "price": "₩12,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/우이락-망원본점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "통모짜치즈 고추튀김",
+        "name": "整塊莫札瑞拉起司炸辣椒",
+        "price": "₩13,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/우이락-망원본점",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：公開菜單參考（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "오리지널 고추튀김",
+        "name": "原味炸辣椒",
+        "price": "₩12,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/우이락-망원본점",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "통모짜치즈 고추튀김",
+        "name": "整塊莫札瑞拉起司炸辣椒",
+        "price": "₩13,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/우이락-망원본점",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://eatrank.co.kr/매장/우이락-망원본점",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "oksudang": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d12zq4w4guyljn.cloudfront.net/20260210081356123_photo_c827c35316ad.webp",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "09:00–22:00",
+        "09:00–22:00",
+        "09:00–22:00",
+        "09:00–22:00",
+        "09:00–22:00",
+        "09:00–22:00",
+        "09:00–22:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "公開資料顯示 09:00–22:00，休息日待確認",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "대파 꽈배기",
+        "name": "大蔥麻花",
+        "price": "₩1,900",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0b9L0YPrP1EY",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "찹쌀 꽈배기",
+        "name": "糯米麻花",
+        "price": "₩1,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0b9L0YPrP1EY",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：公開食記參考（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "대파 꽈배기",
+        "name": "大蔥麻花",
+        "price": "₩1,900",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0b9L0YPrP1EY",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "찹쌀 꽈배기",
+        "name": "糯米麻花",
+        "price": "₩1,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0b9L0YPrP1EY",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "原有辣炒雜菜可樂餅尚未從本次可讀菜單核對；保留於修改前盤點，不列為已確認菜單。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=0b9L0YPrP1EY",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "songine": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://media.tel-co.net/uploads/mosa_Ti_QKFO_151948b64b.jpeg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–20:00",
+        "公休",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00"
+      ],
+      "grade": "C",
+      "closed": "每週二（單一來源參考）",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "11:00–20:00；每週二公休",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "떡볶이",
+        "name": "辣炒年糕",
+        "price": "₩5,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=8oNhmRu9VcS5",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "수제튀김(5개)",
+        "name": "手工綜合炸物（5 個）",
+        "price": "₩5,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=8oNhmRu9VcS5",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "알찬꼬마 김밥(4개)",
+        "name": "迷你紫菜飯捲（4 個）",
+        "price": "₩3,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=8oNhmRu9VcS5",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：公開菜單參考（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "떡볶이",
+        "name": "辣炒年糕",
+        "price": "₩5,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=8oNhmRu9VcS5",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "수제튀김(5개)",
+        "name": "手工綜合炸物（5 個）",
+        "price": "₩5,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=8oNhmRu9VcS5",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=8oNhmRu9VcS5",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "mangwon-tteokgalbi": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {
+      "address": "서울 마포구 포은로6길 25 1층"
+    },
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d12zq4w4guyljn.cloudfront.net/20260709122600_photo5_b5e2d48e2784.webp",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:00–20:00",
+        "10:00–20:00",
+        "公休",
+        "10:00–20:00",
+        "10:00–20:00",
+        "09:30–20:00",
+        "09:30–20:00"
+      ],
+      "grade": "C",
+      "closed": "每週三（單一來源參考）",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "公開食記顯示 10:00–20:00，週三休息；另有 09:30 開門資料",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "떡갈비2개",
+        "name": "烤肉餅（2 個）",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=iO25a4qZBq6v",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "떡갈비 4개",
+        "name": "烤肉餅（4 個）",
+        "price": "₩12,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=iO25a4qZBq6v",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：使用者提供照片及 2026 年食記（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "떡갈비2개",
+        "name": "烤肉餅（2 個）",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=iO25a4qZBq6v",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "떡갈비 4개",
+        "name": "烤肉餅（4 個）",
+        "price": "₩12,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=iO25a4qZBq6v",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=iO25a4qZBq6v",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "moneybox-yeonnam": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://dw42ybivffkam.cloudfront.net/s3-kowork-posting-images/1b2b5830-6483-47a8-b91e-775500f9ec1c.jpeg?format=auto&quality=100&width=640",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00"
+      ],
+      "grade": "A",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 09:00–21:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "환전",
+        "name": "外幣兌換",
+        "price": "依即時匯率",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "짐 보관",
+        "name": "行李寄存",
+        "price": "價格待確認",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "환전",
+        "name": "外幣兌換",
+        "price": "依即時匯率",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://m-box.com/branch/yeonnam",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "짐 보관",
+        "name": "行李寄存",
+        "price": "價格待確認",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://m-box.com/branch/yeonnam",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [
+      "換匯官網未核對到行李寄存價格；原有每件 4 小時 ₩5,000 為舊參考，非本次確認。"
+    ],
+    "sources": [
+      {
+        "url": "https://m-box.com/branch/yeonnam",
+        "label": "MONEY BOX 官方分店頁",
+        "grade": "A",
+        "scope": "分店及地址、換匯服務",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://mbox.inblog.io/hongdae-currency-exchange",
+        "label": "MONEY BOX 官方分店營業說明",
+        "grade": "A",
+        "scope": "延南洞店每日 09:00–21:00",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "gim-suk": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "A",
+      "confirmed": true,
+      "label": "官方網站所列本分店照片；拍攝日期未公布",
+      "url": "https://www.hongdae-restaurant.kr/food/aged-cuts-platter.webp?dpl=dpl_LU8kJVP651kDkobcsYnTFXgGhRdT",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": "https://www.hongdae-restaurant.kr/ko"
+    },
+    "schedule": {
+      "days": [
+        "12:00–翌日02:00",
+        "12:00–翌日02:00",
+        "12:00–翌日02:00",
+        "12:00–翌日02:00",
+        "12:00–翌日02:00",
+        "12:00–翌日02:00",
+        "12:00–翌日02:00"
+      ],
+      "grade": "A",
+      "closed": "全年無休；臨時異動依店家公告",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 12:00–翌日 02:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "김숙성 삼겹 (160g)",
+        "name": "熟成豬五花肉（160g）",
+        "price": "₩17,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "김숙성 특목살 (160g)",
+        "name": "熟成特選豬頸肉（160g；須以 2 份點餐）",
+        "price": "₩17,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "김숙성 가브리살 (150g)",
+        "name": "熟成豬背脊特殊部位（150g）",
+        "price": "₩19,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "김숙성 스페셜1",
+        "name": "熟成套餐 1（豬頸肉 2 份＋限定熟成肉 250g＋꼬들살 250g）",
+        "price": "₩79,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "김숙성 스페셜2",
+        "name": "熟成套餐 2（豬頸肉 2 份＋限定熟成肉 250g）",
+        "price": "₩56,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "한우++ 육회 비빔밥",
+        "name": "韓牛生牛肉拌飯",
+        "price": "₩15,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "名品김숙성 스페셜",
+        "name": "名品熟成套餐（牛肋眼蓋 200g、韓牛 200g、豬頸肉 320g、五花肉 160g 及配菜）",
+        "price": "₩188,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "A",
+    "menuNote": "本次核對官方菜單；價格／供應仍可能異動。",
+    "priceDate": "官方菜單檢視日 2026-12-03",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "김숙성 삼겹 (160g)",
+        "name": "熟成豬五花肉（160g）",
+        "price": "₩17,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "reason": "官方菜單將熟成五花肉與特選豬頸肉列為代表品項，可先比較兩種豬肉部位。"
+      },
+      {
+        "ko": "김숙성 특목살 (160g)",
+        "name": "熟成特選豬頸肉（160g；須以 2 份點餐）",
+        "price": "₩17,000",
+        "grade": "A",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "reason": "官方菜單將熟成五花肉與特選豬頸肉列為代表品項，可先比較兩種豬肉部位。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.hongdae-restaurant.kr/ko/menu",
+        "label": "店家官方韓文菜單",
+        "grade": "A",
+        "scope": "品項、份量、價格",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.hongdae-restaurant.kr/ko/visit",
+        "label": "店家官方到訪資訊",
+        "grade": "A",
+        "scope": "地址、每日時間、全年無休",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "午休時間",
+      "最後點餐"
+    ],
+    "overallGrade": "C"
+  },
+  "donjunam": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://stat.ameba.jp/user_images/20221028/15/asaco-travel/45/10/j/o1200090115194693438.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週一至週五 13:00–24:00；週六、週日 12:00–24:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "제주 연탄초벌 근고기(540g)",
+        "name": "濟州炭火初烤豬肉拼盤（540g）",
+        "price": "₩57,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "제주生오겹살(180g)",
+        "name": "濟州生五花肉（180g）",
+        "price": "₩19,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "제주生목살(180g)",
+        "name": "濟州生豬頸肉（180g）",
+        "price": "₩19,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "미나리 육회",
+        "name": "水芹菜生牛肉",
+        "price": "₩26,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 公開店家菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "제주 연탄초벌 근고기(540g)",
+        "name": "濟州炭火初烤豬肉拼盤（540g）",
+        "price": "₩57,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "제주生오겹살(180g)",
+        "name": "濟州生五花肉（180g）",
+        "price": "₩19,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "git-tteul": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {
+      "address": "서울특별시 마포구 잔다리로3안길 27"
+    },
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d2v80xjmx68n4w.cloudfront.net/members/portfolios/XQXTL1725949558.jpg?w=500",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "12:00–22:40",
+        "12:00–22:40",
+        "12:00–22:40",
+        "12:00–22:40",
+        "12:00–22:40",
+        "12:00–22:40",
+        "12:00–22:40"
+      ],
+      "grade": "A",
+      "closed": "無固定公休；國定假日及店務異動需確認",
+      "breakTime": "15:00–16:00",
+      "lastOrder": "21:40",
+      "reference": "每日 12:00–22:40；午休 15:00–16:00；最後點餐 21:40",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "이천돼지 모듬 (500g)",
+        "name": "利川豬肉拼盤（500g）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "originalTextChecked": false,
+        "referencePrice": "₩56,000"
+      },
+      {
+        "ko": "이천돼지 반모듬 (250g)",
+        "name": "利川豬肉半份拼盤（250g）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "originalTextChecked": false,
+        "referencePrice": "₩28,000"
+      },
+      {
+        "ko": "깃뜰살 (150g)",
+        "name": "깃뜰特選豬肉部位（150g）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "originalTextChecked": false,
+        "referencePrice": "₩19,000"
+      },
+      {
+        "ko": "숨결살 (150g)",
+        "name": "숨결特選豬肉部位（150g）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "originalTextChecked": false,
+        "referencePrice": "₩19,000"
+      },
+      {
+        "ko": "원조집 된장찌개",
+        "name": "招牌韓式大醬湯",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "originalTextChecked": false,
+        "referencePrice": "₩9,000"
+      },
+      {
+        "ko": "숭덩 고추장찌개",
+        "name": "辣椒醬燉湯",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "originalTextChecked": false,
+        "referencePrice": "₩10,000"
+      },
+      {
+        "ko": "계란찜",
+        "name": "韓式蒸蛋",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "originalTextChecked": false,
+        "referencePrice": "₩6,000"
+      },
+      {
+        "ko": "이천 쌀밥",
+        "name": "利川米白飯",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "originalTextChecked": false,
+        "referencePrice": "₩2,000"
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 店家公開資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "이천돼지 모듬 (500g)",
+        "name": "利川豬肉拼盤（500g）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "reason": "官方 FAQ 推薦先嘗試五花肉與豬頸肉拼盤，比較兩種部位；價格仍待核實。"
+      },
+      {
+        "ko": "이천돼지 반모듬 (250g)",
+        "name": "利川豬肉半份拼盤（250g）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-koreanbbq.com/ko",
+        "reason": "官方 FAQ 推薦先嘗試五花肉與豬頸肉拼盤，比較兩種部位；價格仍待核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.hongdae-koreanbbq.com/ko",
+        "label": "店家官方介紹",
+        "grade": "A",
+        "scope": "道路地址、豬肉料理介紹",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.hongdae-koreanbbq.com/ko/faq",
+        "label": "店家官方 FAQ",
+        "grade": "A",
+        "scope": "營業時間、休息、最後點餐及推薦理由；未確認價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "韓文原始菜單與當期價格核實"
+    ],
+    "overallGrade": "C"
+  },
+  "bongsan": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://ak-d.tripcdn.com/images/1mi4c224x97zkfqto6B32.jpg?proc=source%2Ftrip",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "12:00–23:00",
+        "12:00–23:00",
+        "12:00–23:00",
+        "12:00–23:00",
+        "12:00–23:00",
+        "12:00–23:00",
+        "12:00–23:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 12:00–23:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "미박삼겹 로스",
+        "name": "帶皮五花肉烤肉（份量待確認）",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "한우 특상우설",
+        "name": "特上韓牛牛舌（份量待確認）",
+        "price": "₩41,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "특상목살 로스",
+        "name": "特上豬頸肉烤肉（份量待確認）",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "흑돼지 양념갈비",
+        "name": "黑豬調味排骨（份量待確認）",
+        "price": "₩21,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "한우 채끝 로스",
+        "name": "韓牛紐約客部位烤肉（份量待確認）",
+        "price": "₩38,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "들기름고사리비빔밥",
+        "name": "紫蘇油蕨菜拌飯",
+        "price": "₩10,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026 年 10 月 7 日（NAVER Place 登錄資料）（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "미박삼겹 로스",
+        "name": "帶皮五花肉烤肉（份量待確認）",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "한우 특상우설",
+        "name": "特上韓牛牛舌（份量待確認）",
+        "price": "₩41,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "本次來源未提供舊資料中的肉品克數，因此不沿用未核實份量。"
+    ],
+    "sources": [
+      {
+        "url": "https://eatrank.co.kr/매장/봉산정육-홍대본점",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "hansabal": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://image.tabling.co.kr/production/menu/d2847cb0-e459-4af6-a9a3-ce5279480ee1.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週一至週四、週日 17:00–翌日 02:00；週五、週六 17:00–翌日 05:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "곱도리탕",
+        "name": "雞肉牛腸鍋",
+        "price": "₩37,900",
+        "grade": "C",
+        "sourceUrl": "https://jigeum.aru8.net/ko/p/256",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "닭볶음탕",
+        "name": "韓式辣燉雞",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://jigeum.aru8.net/ko/p/256",
+        "originalTextChecked": false,
+        "referencePrice": "₩33,000"
+      },
+      {
+        "ko": "로제닭볶음탕",
+        "name": "玫瑰奶油辣燉雞",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://jigeum.aru8.net/ko/p/256",
+        "originalTextChecked": false,
+        "referencePrice": "₩39,000"
+      },
+      {
+        "ko": "순살떡도리탕",
+        "name": "去骨雞肉年糕鍋",
+        "price": "₩29,000",
+        "grade": "C",
+        "sourceUrl": "https://jigeum.aru8.net/ko/p/256",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "계란달달토스트",
+        "name": "蛋香甜吐司",
+        "price": "₩12,000",
+        "grade": "C",
+        "sourceUrl": "https://jigeum.aru8.net/ko/p/256",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "계란만두",
+        "name": "韓式蛋餃",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://jigeum.aru8.net/ko/p/256",
+        "originalTextChecked": false,
+        "referencePrice": "₩11,000"
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/11/23 店家資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "곱도리탕",
+        "name": "雞肉牛腸鍋",
+        "price": "₩37,900",
+        "grade": "C",
+        "sourceUrl": "https://jigeum.aru8.net/ko/p/256",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "닭볶음탕",
+        "name": "韓式辣燉雞",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://jigeum.aru8.net/ko/p/256",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "公開頁只可讀到部分品項；其餘舊菜單及價格未完成交叉核實。"
+    ],
+    "sources": [
+      {
+        "url": "https://jigeum.aru8.net/ko/p/256",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "iga": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-31/e98a04be-4f14-4277-96ac-40cb0bffac04",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週一至週五 11:00–24:00；週六 11:00–翌日 01:00；週日 11:00–23:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "나만의 쭈꾸미 만들기",
+        "name": "DIY辣炒小章魚（基本款）",
+        "price": "₩12,900",
+        "grade": "C",
+        "sourceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "쭈꾸미 + 삼겹살",
+        "name": "辣炒小章魚＋豬五花",
+        "price": "₩15,900",
+        "grade": "C",
+        "sourceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "쭈꾸미 + 대창 + 양배추",
+        "name": "辣炒小章魚＋牛大腸＋高麗菜",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "originalTextChecked": false,
+        "referencePrice": "₩17,900"
+      },
+      {
+        "ko": "쭈꾸미 + 새우 + 분모자",
+        "name": "辣炒小章魚＋蝦＋寬粉",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "originalTextChecked": false,
+        "referencePrice": "₩19,500"
+      },
+      {
+        "ko": "쭈꾸미 + 새우 + 관자 + 꽃게",
+        "name": "辣炒小章魚＋蝦＋干貝＋螃蟹",
+        "price": "₩20,900",
+        "grade": "C",
+        "sourceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "볶음밥",
+        "name": "韓式炒飯",
+        "price": "₩3,000",
+        "grade": "C",
+        "sourceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/11/05 店家登錄菜單（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "나만의 쭈꾸미 만들기",
+        "name": "DIY辣炒小章魚（基本款）",
+        "price": "₩12,900",
+        "grade": "C",
+        "sourceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "쭈꾸미 + 삼겹살",
+        "name": "辣炒小章魚＋豬五花",
+        "price": "₩15,900",
+        "grade": "C",
+        "sourceUrl": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://place.tossplace.com/seoul/hongik-univ-station/%EC%9D%B4%EA%B0%80%EB%84%A4%EC%AD%88%EA%BE%B8%EB%AF%B8-%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90/",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "yop": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "品牌／商品參考照；實際分店照片尚待核實",
+      "url": "https://www.yupdduk.com/bod/config/menu/%EC%97%BD%EA%B8%B0%EB%A9%94%EB%89%B4_6_1_1_1_1_1_1_2_1_1_1_1_1_1_1_1_1_1_1_1_1.png",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:10–24:00",
+        "11:10–24:00",
+        "11:10–24:00",
+        "11:10–24:00",
+        "11:10–24:00",
+        "11:10–24:00",
+        "11:10–24:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 11:10–24:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "엽기떡볶이",
+        "name": "招牌辣炒年糕",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "originalTextChecked": false,
+        "referencePrice": "₩14,000"
+      },
+      {
+        "ko": "로제떡볶이",
+        "name": "玫瑰奶油辣炒年糕",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "originalTextChecked": false,
+        "referencePrice": "₩16,000"
+      },
+      {
+        "ko": "마라떡볶이",
+        "name": "麻辣辣炒年糕",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "originalTextChecked": false,
+        "referencePrice": "₩16,000"
+      },
+      {
+        "ko": "마라로제떡볶이",
+        "name": "麻辣玫瑰辣炒年糕",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "originalTextChecked": false,
+        "referencePrice": "₩18,000"
+      },
+      {
+        "ko": "실속세트",
+        "name": "實惠套餐",
+        "price": "₩17,500",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "베스트세트",
+        "name": "人氣套餐",
+        "price": "₩20,000",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "스페셜세트",
+        "name": "特別套餐",
+        "price": "₩25,000",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 分店營業資訊及公開菜單（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "엽기떡볶이",
+        "name": "招牌辣炒年糕",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "로제떡볶이",
+        "name": "玫瑰奶油辣炒年糕",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "原有分店來源本次無法讀取；品牌菜單圖片不等同弘大分店實拍或當期價格。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.daangn.com/kr/local-profile/%EB%8F%99%EB%8C%80%EB%AC%B8%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4-%ED%99%8D%EB%8C%80%EC%A0%90-xkas9rurd6sw/",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "bbq-chicken": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20200114062034_photo2_90b6d478811b.webp",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週一至週五 11:00–翌日 03:00；週六、週日 11:00–翌日 05:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "황금올리브치킨™",
+        "name": "黃金橄欖炸雞",
+        "price": "₩25,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=o6ajyRmxQXbp",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "[황.양.반] 황올 반+양념 반",
+        "name": "黃金橄欖半份＋韓式調味半份",
+        "price": "₩26,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=o6ajyRmxQXbp",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "황금올리브치킨 + 롱치즈스틱",
+        "name": "黃金橄欖炸雞＋長條起司條",
+        "price": "₩29,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=o6ajyRmxQXbp",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 分店公開菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "황금올리브치킨™",
+        "name": "黃金橄欖炸雞",
+        "price": "₩25,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=o6ajyRmxQXbp",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "[황.양.반] 황올 반+양념 반",
+        "name": "黃金橄欖半份＋韓式調味半份",
+        "price": "₩26,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=o6ajyRmxQXbp",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=o6ajyRmxQXbp",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "yeonnam-jokbal": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://megapx-assets.dcard.tw/images/91481909-ef4b-4024-87b2-165a600b2e28/640.jpeg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週一至週四 15:30–24:00；週五至週日 12:00–24:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "족발튀김 한상",
+        "name": "炸豬腳套餐",
+        "price": "₩49,000",
+        "grade": "C",
+        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "튀김 반반 A",
+        "name": "炸豬腳雙拼 A",
+        "price": "₩65,000",
+        "grade": "C",
+        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "튀김 반반 B",
+        "name": "炸豬腳雙拼 B",
+        "price": "₩65,000",
+        "grade": "C",
+        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "생굴김치",
+        "name": "生牡蠣泡菜",
+        "price": "₩15,000",
+        "grade": "C",
+        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "족발 한상",
+        "name": "傳統豬腳套餐",
+        "price": "₩42,000",
+        "grade": "C",
+        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/10/24 NAVER Place 登錄資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "족발튀김 한상",
+        "name": "炸豬腳套餐",
+        "price": "₩49,000",
+        "grade": "C",
+        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "튀김 반반 A",
+        "name": "炸豬腳雙拼 A",
+        "price": "₩65,000",
+        "grade": "C",
+        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "peace-yeonnam": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://www.esquirekorea.co.kr/resources_old/online/org_online_image/eq/663be032-e5f6-4705-9aa3-efde2d3c0c57.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:30–22:30",
+        "11:30–22:30",
+        "11:30–22:30",
+        "11:30–22:30",
+        "11:30–22:30",
+        "11:30–22:30",
+        "11:30–22:30"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "15:30–16:30（單一來源參考）",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 11:30–22:30；午休 15:30–16:30",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "낙곱새 전골(2人)",
+        "name": "章魚牛腸鮮蝦鍋（2 人份）",
+        "price": "₩36,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "낙차새 전골(2人)",
+        "name": "章魚薄切牛胸肉鮮蝦鍋（2 人份）",
+        "price": "₩36,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "곱도리탕 (2人)",
+        "name": "雞肉牛腸鍋（2 人份）",
+        "price": "₩36,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "낙곱새곱창(2人)",
+        "name": "章魚牛腸鮮蝦綜合鍋（2 人份）",
+        "price": "₩36,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "소곱창전골(2人)",
+        "name": "牛腸火鍋（2 人份）",
+        "price": "₩36,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/10/13 NAVER Place 登錄資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "낙곱새 전골(2人)",
+        "name": "章魚牛腸鮮蝦鍋（2 人份）",
+        "price": "₩36,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "낙차새 전골(2人)",
+        "name": "章魚薄切牛胸肉鮮蝦鍋（2 人份）",
+        "price": "₩36,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://eatrank.co.kr/매장/평화연남",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "brothers-yeonnam": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://seoul.hololog.dev/_next/image?q=75&url=https%3A%2F%2Fpostfiles.pstatic.net%2FMjAyNTA4MTVfNzgg%2FMDAxNzU1MjM1MDU4NDUx.MyX18xc2tUrPu8UccHYZVl6vObRJoqoPMkRJnJ9LA18g.plwyP_BIadqKhTA936lb7W71ylxsEcUmQsYXdM3bR9Ag.JPEG%2FKakaoTalk_20250815_132041966_02.jpg%3Ftype%3Dw966&w=3840",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 15:00–翌日 01:00；最後點餐 00:30",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "돼지한판(가브리,항정,갈매기,꼬들살)",
+        "name": "豬肉四部位拼盤（份量待確認）",
+        "price": "₩52,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-연남점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "소한판(치마,안창,갈비살)",
+        "name": "牛肉三部位拼盤（份量待確認）",
+        "price": "₩85,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-연남점",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/10/13 NAVER Place 登錄資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "돼지한판(가브리,항정,갈매기,꼬들살)",
+        "name": "豬肉四部位拼盤（份量待確認）",
+        "price": "₩52,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-연남점",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "소한판(치마,안창,갈비살)",
+        "name": "牛肉三部位拼盤（份量待確認）",
+        "price": "₩85,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-연남점",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://eatrank.co.kr/매장/형제특수부위-연남점",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "mandong": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://a.ksd-i.com/a/2018-02-05/102453-580508.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–21:00",
+        "11:00–21:00",
+        "11:00–21:00",
+        "11:00–21:00",
+        "11:00–21:00",
+        "11:00–21:00",
+        "11:00–21:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 11:00–21:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "마늘바게트",
+        "name": "蒜香法棍",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "originalTextChecked": false,
+        "referencePrice": "₩7,000"
+      },
+      {
+        "ko": "어니언베이글",
+        "name": "洋蔥貝果",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "originalTextChecked": false,
+        "referencePrice": "₩5,500"
+      },
+      {
+        "ko": "바질토마토",
+        "name": "羅勒番茄麵包",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "originalTextChecked": false,
+        "referencePrice": "₩6,200"
+      },
+      {
+        "ko": "소금소보로",
+        "name": "鹽味酥菠蘿",
+        "price": "₩3,600",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "밤식빵",
+        "name": "栗子吐司",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "originalTextChecked": false,
+        "referencePrice": "₩4,900"
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 公開菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "마늘바게트",
+        "name": "蒜香法棍",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "어니언베이글",
+        "name": "洋蔥貝果",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "little-victory": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20250131221136_menu1_5cd2893873a2.webp",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "13:00–20:00；公休日資料在不同平台有差異，出發前請確認店家 Instagram",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "마들렌",
+        "name": "瑪德蓮",
+        "price": "₩3,800",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "까눌레",
+        "name": "可麗露",
+        "price": "₩3,300",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "마카롱",
+        "name": "馬卡龍",
+        "price": "₩3,200",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "휘낭시에",
+        "name": "費南雪",
+        "price": "₩3,200",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "티그레",
+        "name": "蒂格雷巧克力蛋糕",
+        "price": "₩3,600",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 Tabling 公開菜單；公休日需再確認（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "마들렌",
+        "name": "瑪德蓮",
+        "price": "₩3,800",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "까눌레",
+        "name": "可麗露",
+        "price": "₩3,300",
+        "grade": "C",
+        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "gopchang": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://search.pstatic.net/common/?src=https%3A%2F%2Fldb-phinf.pstatic.net%2F20211219_175%2F1639894429642yDSTd_JPEG%2F1D8A395D-98F3-4372-AEBB-2AC92F0A765B.jpeg&type=f1200_800",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "16:00–翌日01:00",
+        "16:00–翌日01:00",
+        "16:00–翌日01:00",
+        "16:00–翌日01:00",
+        "16:00–翌日01:00",
+        "16:00–翌日01:00",
+        "公休"
+      ],
+      "grade": "C",
+      "closed": "每週日（單一來源參考）",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週一至週六 16:00–翌日 01:00；週日公休",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "특모듬구이",
+        "name": "特選綜合烤腸（份量待確認）",
+        "price": "₩15,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "모듬구이",
+        "name": "綜合烤腸（份量待確認）",
+        "price": "₩9,900",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "대창구이",
+        "name": "烤牛大腸（份量待確認）",
+        "price": "₩9,900",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "곱창구이",
+        "name": "烤牛小腸（份量待確認）",
+        "price": "₩13,900",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "염통구이",
+        "name": "烤牛心（份量待確認）",
+        "price": "₩8,900",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "돌판볶음밥",
+        "name": "石板炒飯",
+        "price": "₩2,900",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026 年 10 月 21 日（NAVER Place 登錄資料）（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "특모듬구이",
+        "name": "特選綜合烤腸（份量待確認）",
+        "price": "₩15,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "모듬구이",
+        "name": "綜合烤腸（份量待確認）",
+        "price": "₩9,900",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://eatrank.co.kr/매장/착한곱창",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "sosin": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d2m29rwiahucy3.cloudfront.net/images/store/S200701_1594114772641/1594115093607_1.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "12:00–22:00",
+        "12:00–22:00",
+        "12:00–22:00",
+        "12:00–22:00",
+        "12:00–22:00",
+        "12:00–22:00",
+        "12:00–22:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 12:00–22:00；午休 15:00–17:00；最後點餐 21:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "매운소갈비찜 1인분",
+        "name": "辣燉牛排骨（1 人份）",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "크림소갈비찜 1인분",
+        "name": "奶油辣燉牛排骨（1 人份）",
+        "price": "₩17,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "평일점심 매운소갈비찜",
+        "name": "平日午餐辣燉牛排骨（時段及最低份數待確認）",
+        "price": "₩11,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "볶음밥",
+        "name": "炒飯",
+        "price": "₩2,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "치즈볶음밥",
+        "name": "起司炒飯",
+        "price": "₩4,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026 年 12 月 2 日查詢（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "매운소갈비찜 1인분",
+        "name": "辣燉牛排骨（1 人份）",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "크림소갈비찜 1인분",
+        "name": "奶油辣燉牛排骨（1 人份）",
+        "price": "₩17,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "ugly-bakery": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d12zq4w4guyljn.cloudfront.net/20261102103036_photo1_16a9d6070c43.webp",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "公休",
+        "公休",
+        "12:00–20:00",
+        "12:00–20:00",
+        "12:00–20:00",
+        "12:00–20:00",
+        "12:00–20:00"
+      ],
+      "grade": "C",
+      "closed": "每週一、週二（單一公開來源參考）",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週三至週日 12:00–20:00；週一、週二公休",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "말차 맘모스",
+        "name": "抹茶巨型麵包",
+        "price": "₩7,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yWPrwPjCg3zB",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "뽀또 맘모스",
+        "name": "뽀또 起司餅乾風味巨型麵包",
+        "price": "₩8,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yWPrwPjCg3zB",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "감동의 대파빵",
+        "name": "大蔥麵包",
+        "price": "₩7,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yWPrwPjCg3zB",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "얼그레이 크림빵",
+        "name": "伯爵奶油麵包",
+        "price": "₩4,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yWPrwPjCg3zB",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 查詢；每日品項、價格及庫存可能調整（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "말차 맘모스",
+        "name": "抹茶巨型麵包",
+        "price": "₩7,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yWPrwPjCg3zB",
+        "reason": "公開菜單列明抹茶麵包有抹茶卡士達與紅豆餡，大蔥麵包有羅勒、蒜味奶油乳酪與大蔥；可依餡料偏好比較。"
+      },
+      {
+        "ko": "뽀또 맘모스",
+        "name": "뽀또 起司餅乾風味巨型麵包",
+        "price": "₩8,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yWPrwPjCg3zB",
+        "reason": "公開菜單列明抹茶麵包有抹茶卡士達與紅豆餡，大蔥麵包有羅勒、蒜味奶油乳酪與大蔥；可依餡料偏好比較。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=yWPrwPjCg3zB",
+        "label": "Diningcode 店家資料",
+        "grade": "C",
+        "scope": "地址、時間、公休日及菜單",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實"
+    ],
+    "overallGrade": "C"
+  },
+  "standard": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://ak-d.tripcdn.com/images/1mi05224x91lj5zhpDD3F.jpg?proc=source%2Ftrip",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00",
+        "09:00–21:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 09:00–21:00；最後點餐 20:30",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "티슈식빵",
+        "name": "紙巾吐司",
+        "price": "₩7,900",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=NxVjggYF16WC",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "크림브륄레 프렌치 토스트",
+        "name": "焦糖布蕾法式吐司",
+        "price": "₩14,900",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=NxVjggYF16WC",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "솔티드버터 생 식빵 (half)",
+        "name": "鹽味奶油生吐司（半條）",
+        "price": "₩5,800",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=NxVjggYF16WC",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 公開菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "티슈식빵",
+        "name": "紙巾吐司",
+        "price": "₩7,900",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=NxVjggYF16WC",
+        "reason": "公開菜單說明紙巾吐司可一層層剝開，法式吐司以熱鐵鍋上桌，可依喜好的口感選擇；屬單一來源參考。"
+      },
+      {
+        "ko": "크림브륄레 프렌치 토스트",
+        "name": "焦糖布蕾法式吐司",
+        "price": "₩14,900",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=NxVjggYF16WC",
+        "reason": "公開菜單說明紙巾吐司可一層層剝開，法式吐司以熱鐵鍋上桌，可依喜好的口感選擇；屬單一來源參考。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=NxVjggYF16WC",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實"
+    ],
+    "overallGrade": "C"
+  },
+  "onion": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://www.hanchao.com/varimg/photogallery/Article_Photo/10959/big_198885.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "08:00–22:00",
+        "08:00–22:00",
+        "08:00–22:00",
+        "08:00–22:00",
+        "08:00–22:00",
+        "08:00–22:00",
+        "08:00–22:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 08:00–22:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "에스프레소(Espresso)",
+        "name": "濃縮咖啡",
+        "price": "₩5,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "아메리카노(Americano)",
+        "name": "美式咖啡",
+        "price": "₩5,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "카페라떼(Cafe latte)",
+        "name": "拿鐵",
+        "price": "₩6,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "팡도르",
+        "name": "Pandoro 義式甜麵包",
+        "price": "₩6,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "앙버터",
+        "name": "紅豆奶油麵包",
+        "price": "₩5,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "소금빵",
+        "name": "鹽麵包",
+        "price": "₩3,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "딸기바라기",
+        "name": "草莓甜點",
+        "price": "₩5,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 公開菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "에스프레소(Espresso)",
+        "name": "濃縮咖啡",
+        "price": "₩5,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "아메리카노(Americano)",
+        "name": "美式咖啡",
+        "price": "₩5,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=gwMOA9twBJDG",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "butty": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://comm.konest.com/image/board/202505/767cf054f584e6401a23acbca8d3aa9d.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "09:00–19:00",
+        "09:00–19:00",
+        "09:00–19:00",
+        "09:00–19:00",
+        "09:00–19:00",
+        "09:00–19:00",
+        "09:00–19:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 09:00–19:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "버티 샌드위치",
+        "name": "BUTTY 招牌三明治",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "originalTextChecked": false,
+        "referencePrice": "₩12,000"
+      },
+      {
+        "ko": "머쉬룸 멜트 파니니",
+        "name": "蘑菇起司熱壓帕尼尼",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "originalTextChecked": false,
+        "referencePrice": "₩16,000"
+      },
+      {
+        "ko": "그린어니언 후무스",
+        "name": "青蔥鷹嘴豆泥",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "originalTextChecked": false,
+        "referencePrice": "₩7,500"
+      },
+      {
+        "ko": "올리브 치즈",
+        "name": "橄欖起司",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "originalTextChecked": false,
+        "referencePrice": "₩8,500"
+      },
+      {
+        "ko": "포테이토 치즈",
+        "name": "馬鈴薯起司",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "originalTextChecked": false,
+        "referencePrice": "₩8,000"
+      },
+      {
+        "ko": "에그마요 샌드위치",
+        "name": "蛋沙拉美乃滋三明治",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "originalTextChecked": false,
+        "referencePrice": "₩13,500"
+      },
+      {
+        "ko": "잠봉 샌드위치",
+        "name": "法式火腿三明治",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "originalTextChecked": false,
+        "referencePrice": "₩13,000"
+      },
+      {
+        "ko": "그린 치킨 샌드위치",
+        "name": "青醬雞肉三明治",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "originalTextChecked": false,
+        "referencePrice": "₩14,000"
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/07/11 公開菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "버티 샌드위치",
+        "name": "BUTTY 招牌三明治",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "머쉬룸 멜트 파니니",
+        "name": "蘑菇起司熱壓帕尼尼",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://dinner.ambitstock.com/dinner/seongsu/restaurant/%EB%B2%84%ED%8B%B0%EC%83%8C%EB%93%9C%EC%9C%84%EC%B9%98%ED%95%98%EC%9A%B0%EC%8A%A4%20%EC%84%B1%EC%88%98%EC%A0%90",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "seongsu-jokbal": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://www.konest.com/varimg/restaurant/36778/basic.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "12:00–21:40",
+        "12:00–21:40",
+        "12:00–21:40",
+        "12:00–21:40",
+        "12:00–21:40",
+        "12:00–21:40",
+        "12:00–21:40"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 12:00–21:40；午休 15:00–17:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "족발 (중)",
+        "name": "豬腳（中）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://korean.visitseoul.net/attractions/Seongsu-Jokbal/KOPv7s8vc",
+        "originalTextChecked": false,
+        "referencePrice": "₩45,000"
+      },
+      {
+        "ko": "족발 (대)",
+        "name": "豬腳（大）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://korean.visitseoul.net/attractions/Seongsu-Jokbal/KOPv7s8vc",
+        "originalTextChecked": false,
+        "referencePrice": "₩50,000"
+      },
+      {
+        "ko": "족발 (특대)",
+        "name": "豬腳（特大）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://korean.visitseoul.net/attractions/Seongsu-Jokbal/KOPv7s8vc",
+        "originalTextChecked": false,
+        "referencePrice": "₩55,000"
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/10/23 首爾觀光官方資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "족발 (중)",
+        "name": "豬腳（中）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://korean.visitseoul.net/attractions/Seongsu-Jokbal/KOPv7s8vc",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "족발 (대)",
+        "name": "豬腳（大）",
+        "price": "價格待確認",
+        "grade": "C",
+        "sourceUrl": "https://korean.visitseoul.net/attractions/Seongsu-Jokbal/KOPv7s8vc",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://korean.visitseoul.net/attractions/Seongsu-Jokbal/KOPv7s8vc",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "jojo": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20240517113503722_photo_803f03a43d34.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:00–21:30",
+        "10:00–21:30",
+        "10:00–21:30",
+        "10:00–21:30",
+        "10:00–21:30",
+        "10:00–21:30",
+        "10:00–21:30"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 10:00–21:30；最後點餐 21:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "동죽칼국수",
+        "name": "蛤蜊刀切麵（동죽）",
+        "price": "₩10,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=OjtQ8aqqQCRR",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "낙지해물파전",
+        "name": "章魚海鮮煎餅",
+        "price": "₩15,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=OjtQ8aqqQCRR",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "물총조개탕",
+        "name": "蛤蜊湯（동죽）",
+        "price": "₩12,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=OjtQ8aqqQCRR",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 公開菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "동죽칼국수",
+        "name": "蛤蜊刀切麵（동죽）",
+        "price": "₩10,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=OjtQ8aqqQCRR",
+        "reason": "公開菜單列明刀切麵使用蛤蜊、蔬菜及生麵，海鮮蔥餅含章魚、魷魚與蝦，可依用餐人數比較；屬單一來源參考。"
+      },
+      {
+        "ko": "낙지해물파전",
+        "name": "章魚海鮮煎餅",
+        "price": "₩15,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=OjtQ8aqqQCRR",
+        "reason": "公開菜單列明刀切麵使用蛤蜊、蔬菜及生麵，海鮮蔥餅含章魚、魷魚與蝦，可依用餐人數比較；屬單一來源參考。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=OjtQ8aqqQCRR",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實"
+    ],
+    "overallGrade": "C"
+  },
+  "gongneung": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://www.hanchao.com/varimg/photogallery/Article_Photo/10612/big_323933.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:30–22:30",
+        "10:30–22:30",
+        "10:30–22:30",
+        "10:30–22:30",
+        "10:30–22:30",
+        "10:30–22:30",
+        "10:30–22:30"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 10:30–22:30；最後點餐 21:30",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "닭한마리",
+        "name": "雞一隻（份量及適合人數待店家確認）",
+        "price": "₩33,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "닭한마리반",
+        "name": "雞一隻半（適合人數待確認）",
+        "price": "₩49,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "닭두마리",
+        "name": "雞兩隻（適合人數待確認）",
+        "price": "₩66,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "추가반마리",
+        "name": "追加半隻雞",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/10/25 NAVER Place 登錄資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "닭한마리",
+        "name": "雞一隻（份量及適合人數待店家確認）",
+        "price": "₩33,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "닭한마리반",
+        "name": "雞一隻半（適合人數待確認）",
+        "price": "₩49,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "brothers-gongdeok": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://d12zq4w4guyljn.cloudfront.net/750_750_20260212105816004_photo_fa9e10bbe65d.webp",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00",
+        "15:00–翌日 01:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 15:00–翌日 01:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "돼지한판",
+        "name": "豬肉拼盤（份量待確認）",
+        "price": "₩56,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-공덕점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "꼬들살",
+        "name": "彈牙豬肉特殊部位（份量待確認）",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-공덕점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "가브리살",
+        "name": "豬背脊特殊部位（份量待確認）",
+        "price": "₩18,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-공덕점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "항정살",
+        "name": "松阪豬頸肉（份量待確認）",
+        "price": "₩19,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-공덕점",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "소한판",
+        "name": "牛肉拼盤（份量待確認）",
+        "price": "₩89,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-공덕점",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/10/07 NAVER Place 登錄資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "돼지한판",
+        "name": "豬肉拼盤（份量待確認）",
+        "price": "₩56,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-공덕점",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "꼬들살",
+        "name": "彈牙豬肉特殊部位（份量待確認）",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-공덕점",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://eatrank.co.kr/매장/형제특수부위-공덕점",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "mapo-samgyetang": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://comm.konest.com/image/board/202505/bb052b911ec0a8b3931f7757f04d6ac2.jpeg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 11:00–23:00；最後點餐 22:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "삼계탕",
+        "name": "原味人蔘雞湯",
+        "price": "₩20,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "약삼계탕",
+        "name": "藥膳人蔘雞湯",
+        "price": "₩24,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "얼큰삼계탕",
+        "name": "香辣人蔘雞湯",
+        "price": "₩26,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "오골계탕",
+        "name": "烏骨雞湯",
+        "price": "₩26,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "옻닭",
+        "name": "漆樹雞湯",
+        "price": "₩24,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "옻오골계탕",
+        "name": "漆樹烏骨雞湯",
+        "price": "₩28,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "해물파전",
+        "name": "海鮮煎餅",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "감자전",
+        "name": "馬鈴薯煎餅",
+        "price": "₩17,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "인삼파전",
+        "name": "人蔘蔥煎餅",
+        "price": "₩24,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 公開菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "삼계탕",
+        "name": "原味人蔘雞湯",
+        "price": "₩20,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "reason": "公開菜單將原味雞湯描述為清淡湯底、藥膳雞湯含多種傳統原料，可依口味與食材限制比較；不是醫療效果建議。"
+      },
+      {
+        "ko": "약삼계탕",
+        "name": "藥膳人蔘雞湯",
+        "price": "₩24,000",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "reason": "公開菜單將原味雞湯描述為清淡湯底、藥膳雞湯含多種傳統原料，可依口味與食材限制比較；不是醫療效果建議。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=n82PKwmWvxLf",
+        "label": "原收藏所列菜單／分店來源",
+        "grade": "C",
+        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實"
+    ],
+    "overallGrade": "C"
+  },
+  "mangwon-market": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://hmstory.net/wp-content/uploads/2025/10/uirak-01-1024x768.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:00–21:00",
+        "10:00–21:00",
+        "10:00–21:00",
+        "10:00–21:00",
+        "10:00–21:00",
+        "10:00–21:00",
+        "10:00–21:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "每日 10:00–21:00（各攤營業時間及公休日不同）",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "시장 먹거리 · 식료품",
+        "name": "市場小吃、食材",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "시장 먹거리 · 식료품",
+        "name": "市場小吃、食材",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://stage-kr.visitseoul.net/shopping/망원시장/KOP037950",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "市場不是單一餐廳；沒有統一菜單、統一價格或各攤共用公休日。"
+    ],
+    "sources": [
+      {
+        "url": "https://stage-kr.visitseoul.net/shopping/망원시장/KOP037950",
+        "label": "首爾觀光市場介紹",
+        "grade": "C",
+        "scope": "市場介紹；各攤時間及價格不同",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://mediahub.seoul.go.kr/archives/2001553",
+        "label": "首爾市市民文章（2021）",
+        "grade": "C",
+        "scope": "市場時間僅歷史參考，不能當各攤時間",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "loofon": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "品牌／商品參考照；實際分店照片尚待核實",
+      "url": "https://ecimg.cafe24img.com/pg1923b34690695085/loof00/web/product/big/lw2/P00000VG.webp",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 11:00–23:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "데님 팬츠",
+        "name": "牛仔褲",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "니트 · 가디건",
+        "name": "針織衫、開襟衫",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "데님 팬츠",
+        "name": "牛仔褲",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://www.loof.kr/",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "니트 · 가디건",
+        "name": "針織衫、開襟衫",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://www.loof.kr/",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "原有門市地址與公開觀光資料不同；本次不確認店址與時刻。品牌商品照不是分店實拍。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.loof.kr/",
+        "label": "LOOFON 官方商品頁",
+        "grade": "A",
+        "scope": "品牌商品，非門市現貨或門市價格",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "koclo": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {
+      "ko": "코앤클로 홍대"
+    },
+    "photo": {
+      "show": true,
+      "grade": "A",
+      "confirmed": true,
+      "label": "官方網站所列本分店照片；拍攝日期未公布",
+      "url": "https://www.koandclo.com/img/hongdae.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": "https://www.koandclo.com/"
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "週日至週四 11:00–23:00；週五、週六 11:00–24:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "데일리룩 · Y2K 의류",
+        "name": "日常穿搭、Y2K 服飾",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "데일리룩 · Y2K 의류",
+        "name": "日常穿搭、Y2K 服飾",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://www.koandclo.com/",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.koandclo.com/",
+        "label": "品牌官方門市及商品類別",
+        "grade": "A",
+        "scope": "弘大地址、Daily/Y2K 商品；未提供各日營業時間",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.corner.inc/place/pPjDGhNev3EC?listId=1d1de8b6-8466-4bd6-a701-07abf5ee48ac",
+        "label": "公開分店資料",
+        "grade": "C",
+        "scope": "韓文寫法及單日時刻，不足以確認整週",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "chimney": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {
+      "ko": "침니맨션",
+      "address": "서울특별시 마포구 잔다리로6길 14",
+      "description": "弘大煙囪麵包與咖啡店；原有蛋塔描述與本次可讀菜單不符，品項依當日供應。"
+    },
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://cdn.datepop.co.kr/image/seoul/mapo/15783_spot_thumbnail_1729820780.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "10:00–21:00",
+        "10:00–21:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "最後點餐尚未核實",
+      "reference": "週一至週五 11:00–20:00；週六、週日 10:00–21:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [
+      {
+        "ko": "에그에그(Egg Egg)",
+        "name": "蛋沙拉馬斯卡彭麵包",
+        "price": "₩4,800",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "초콜릿 맨션(C.M)",
+        "name": "巧克力奶油榛果甜點",
+        "price": "₩4,700",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "토마토바질필드(T.B)",
+        "name": "番茄羅勒奶油乳酪麵包",
+        "price": "₩4,700",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "커스터드침니(C.C)",
+        "name": "卡士達煙囪麵包",
+        "price": "₩4,500",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "originalTextChecked": true
+      }
+    ],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：2026/12/03 公開菜單資料（不等同本次確認售價）",
+    "products": [],
+    "recommendations": [
+      {
+        "ko": "에그에그(Egg Egg)",
+        "name": "蛋沙拉馬斯卡彭麵包",
+        "price": "₩4,800",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      },
+      {
+        "ko": "초콜릿 맨션(C.M)",
+        "name": "巧克力奶油榛果甜點",
+        "price": "₩4,700",
+        "grade": "C",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "舊資料把 에그에그 當成蛋塔；本次來源列馬斯卡彭、蛋、美乃滋，已更正餐點中文。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "label": "Diningcode 分店菜單及時刻表",
+        "grade": "C",
+        "scope": "韓文店名、地址、菜單與時間",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "最後點餐",
+      "韓文原始菜單與當期價格核實",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "lowket": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "品牌／商品參考照；實際分店照片尚待核實",
+      "url": "https://ecimg.cafe24img.com/pg1954b65808367030/lowket/web/product/big/20261111/54d832291f9d8b8adf5f3ff8b480e984.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "東大門分店營業時間尚未核實；目前查到的 LOWKET 品牌資料主要位於聖水，請先確認分店",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "아우터 · 니트 · 팬츠",
+        "name": "外套、針織上衣、長褲",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "아우터 · 니트 · 팬츠",
+        "name": "外套、針織上衣、長褲",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://www.lowket.co.kr/shopinfo/company.html",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "東大門分店身分、地址、時間及現貨均尚未核實；不得套用公司地址。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.lowket.co.kr/shopinfo/company.html",
+        "label": "LOWKET 官方品牌資料",
+        "grade": "C",
+        "scope": "僅公司地址，不足以證明東大門實體分店",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "韓文地址",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "beidelli": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": false,
+      "grade": "C",
+      "confirmed": false,
+      "label": "實際分店照片待補；原有網址失效或為其他門市，未冒充本店",
+      "url": "https://comm.konest.com/image/board/202509/6c40f2b7f7c03be7a2760d6bfc4ce99e.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "東大門分店營業時間尚未核實；目前可查到的品牌門市資料位於聖水，請先確認分店",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "니트 · 가디건 · 아우터",
+        "name": "針織衫、開襟衫、外套",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "니트 · 가디건 · 아우터",
+        "name": "針織衫、開襟衫、外套",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://www.ktnews.com/news/articleView.html?idxno=146962",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "未取得東大門分店可靠資料；原有其他門市參考照片不作本分店照片顯示。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ktnews.com/news/articleView.html?idxno=146962",
+        "label": "韓國纖維新聞品牌門市報導",
+        "grade": "C",
+        "scope": "報導聖水門市，不能當東大門分店證據",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "韓文地址",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "loe": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": false,
+      "grade": "C",
+      "confirmed": false,
+      "label": "實際分店照片待補；原有網址失效或為其他門市，未冒充本店",
+      "url": "https://m.loe-cosmetics.com/web/upload/NNEditor/20240502/EBA19CEC9790EC97B0EB82AEB_EC8AA4ED86A0EC96B42_s.jpg",
+      "networkStatus": "失效／待確認",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "東大門分店營業時間尚未核實；目前未找到可靠的東大門分店公告",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "향수 · 핸드크림 · 디퓨저",
+        "name": "香水、護手霜、擴香",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "향수 · 핸드크림 · 디퓨저",
+        "name": "香水、護手霜、擴香",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://loe-cosmetics.com/board/faq/list.html?board_no=3",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "原有圖檔 HTTP 404；東大門分店與照片待補，不以其他分店照片替代。"
+    ],
+    "sources": [
+      {
+        "url": "https://loe-cosmetics.com/board/faq/list.html?board_no=3",
+        "label": "LOE 官方門市 FAQ",
+        "grade": "C",
+        "scope": "未取得東大門分店確認；原圖片 HTTP 404",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "韓文地址",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "hetras": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": false,
+      "grade": "C",
+      "confirmed": false,
+      "label": "實際分店照片待補；原有網址失效或為其他門市，未冒充本店",
+      "url": "https://www.hanchao.com/varimg/photogallery/Article_Photo/20602/big_383515.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "東大門分店營業時間尚未核實；目前未找到可靠的東大門分店公告",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "디퓨저 · 퍼퓸 · 핸드크림",
+        "name": "擴香、香水、護手霜",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "디퓨저 · 퍼퓸 · 핸드크림",
+        "name": "擴香、香水、護手霜",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://m.hetras.co.kr/location?board_no=1002",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "東大門分店未核實；原有其他門市參考照不作本分店實拍顯示。"
+    ],
+    "sources": [
+      {
+        "url": "https://m.hetras.co.kr/location?board_no=1002",
+        "label": "HETRAS 官方門市列表",
+        "grade": "C",
+        "scope": "未找到可確認的東大門分店，不套用弘大或聖水地址時間",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "韓文地址",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "chaakan": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://ak-d.tripcdn.com/images/1mi672234d3yxzitt030A.jpg?proc=source%2Ftrip",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00"
+      ],
+      "grade": "A",
+      "closed": "全年無休；臨時異動依公告",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 11:00–22:00；全年無休",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "플랫슈즈 · 로퍼 · 앵클부츠",
+        "name": "平底鞋、樂福鞋、短靴",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "플랫슈즈 · 로퍼 · 앵클부츠",
+        "name": "平底鞋、樂福鞋、短靴",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://m.chaakan.co.kr/storeMap/storemap.html",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://m.chaakan.co.kr/storeMap/storemap.html",
+        "label": "CHAAKAN 官方聖水店資訊",
+        "grade": "A",
+        "scope": "地址、週一至週日 11:00–22:00、全年無休",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "fact-alive": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://www.ktnews.com/news/photo/202501/136858_107799_1510.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "營業時間尚未取得可靠公開資料；請以店家當日公告為準",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "디자이너 셀렉션 · 스트리트웨어 · 액세서리",
+        "name": "設計師選品、街頭服飾、配件",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "디자이너 셀렉션 · 스트리트웨어 · 액세서리",
+        "name": "設計師選品、街頭服飾、配件",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://www.shopma.net/job/shop10_read.asp?class=03&id=2142514",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "歷史招募地址為 연무장13길 4-1；目前店址、樓層及營業時間仍待核實。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.shopma.net/job/shop10_read.asp?class=03&id=2142514",
+        "label": "歷史分店招募資訊（2024）",
+        "grade": "C",
+        "scope": "地址與商品類別；不能把員工班表當營業時間",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "韓文地址",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "lowket-seongsu": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "品牌／商品參考照；實際分店照片尚待核實",
+      "url": "https://ecimg.cafe24img.com/pg1954b65808367030/lowket/web/product/big/20261111/54d832291f9d8b8adf5f3ff8b480e984.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實",
+        "尚未核實"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "聖水店營業時間尚未取得可靠公開資料；請以店家當日公告為準",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "아우터 · 니트 · 팬츠",
+        "name": "外套、針織上衣、長褲",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "아우터 · 니트 · 팬츠",
+        "name": "外套、針織上衣、長褲",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://www.lowket.co.kr/shopinfo/company.html",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.lowket.co.kr/shopinfo/company.html",
+        "label": "LOWKET 官方品牌資料",
+        "grade": "C",
+        "scope": "僅公司地址，不足以證明聖水實體門市",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "韓文地址",
+      "週一至週日營業時間",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "beidelli-seongsu": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://comm.konest.com/image/board/202509/6c40f2b7f7c03be7a2760d6bfc4ce99e.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00",
+        "11:00–20:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 11:00–20:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "니트 · 가디건 · 아우터",
+        "name": "針織衫、開襟衫、外套",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "니트 · 가디건 · 아우터",
+        "name": "針織衫、開襟衫、外套",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://www.ktnews.com/news/articleView.html?idxno=146962",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.ktnews.com/news/articleView.html?idxno=146962",
+        "label": "韓國纖維新聞分店報導",
+        "grade": "C",
+        "scope": "聖水擴店；時間及地址仍需官方核對",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.albamon.com/jobs/detail/120347627",
+        "label": "品牌招募門市地址",
+        "grade": "C",
+        "scope": "地址為 연무장길 103；員工工時不是營業時間",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "home29cm": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {
+      "ko": "이구홈 성수"
+    },
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://framerusercontent.com/images/2M340kxVbBY5Mr4Sn9lrdvGHM.jpg?scale-down-to=1024",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00"
+      ],
+      "grade": "A",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 11:00–22:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "테이블웨어",
+        "name": "餐具",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "홈 패브릭 · 생활용품",
+        "name": "居家織品、生活用品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "테이블웨어",
+        "name": "餐具",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "홈 패브릭 · 생활용품",
+        "name": "居家織品、生活用品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "label": "MUSINSA 官方門市活動資料（2026-10）",
+        "grade": "A",
+        "scope": "이구홈 성수 地址與時間；活動可能有期間性",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://heypop.kr/place/130782/",
+        "label": "Heypop 分店空間介紹",
+        "grade": "B",
+        "scope": "地址、11:00–22:00 交叉比對",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "musinsa-hd": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://image.fnnews.com/resource/media/image/2023/11/16/202311160831213301_l.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00"
+      ],
+      "grade": "A",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 11:00–23:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "스트리트웨어 · 스니커즈 · 데일리룩",
+        "name": "韓系街頭服飾、球鞋、日常穿搭",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "스트리트웨어 · 스니커즈 · 데일리룩",
+        "name": "韓系街頭服飾、球鞋、日常穿搭",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "label": "MUSINSA 官方門市活動資料（2026-10）",
+        "grade": "A",
+        "scope": "양화로164、11:00–23:00；非其他弘大門市",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "musinsa-mega": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://t1.daumcdn.net/news/202604/25/552795-r1dG8V7/20260425081507410gzel.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00"
+      ],
+      "grade": "A",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 11:00–22:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "스니커즈 · 스트리트웨어 · 라이프스타일",
+        "name": "球鞋、街頭服飾、生活風格品牌",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "스니커즈 · 스트리트웨어 · 라이프스타일",
+        "name": "球鞋、街頭服飾、生活風格品牌",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "label": "MUSINSA 官方門市活動資料（2026-10）",
+        "grade": "A",
+        "scope": "성수이로62、11:00–22:00；非活動攤位時刻",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "musinsa-daelim": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "品牌／商品參考照；實際分店照片尚待核實",
+      "url": "https://static.msscdn.net/global/static/promotion/MSSshowcase/assets/kv_mb.png",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00",
+        "11:00–22:00"
+      ],
+      "grade": "A",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 11:00–22:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "K-패션 · 스니커즈 · 브랜드 팝업",
+        "name": "韓系服飾、球鞋、品牌快閃",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "K-패션 · 스니커즈 · 브랜드 팝업",
+        "name": "韓系服飾、球鞋、品牌快閃",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.musinsa.com/content/1549981752384537310?contentCategoryCode=019002",
+        "label": "MUSINSA 官方分店資料（2026-10）",
+        "grade": "A",
+        "scope": "성수이로74、11:00–22:00",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "olive-n": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://img.khan.co.kr/news/2024/11/21/news-p.v1.20241121.f8c8792d7b134db7b90fd354c4beff06.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00"
+      ],
+      "grade": "C",
+      "closed": "固定公休日尚未核實",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 10:00–22:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "스킨케어 · 메이크업",
+        "name": "保養、彩妝",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "건강식품",
+        "name": "健康食品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "스킨케어 · 메이크업",
+        "name": "保養、彩妝",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://m.oliveyoung.co.kr/m/mtn/store/information/DE25",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "건강식품",
+        "name": "健康食品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://m.oliveyoung.co.kr/m/mtn/store/information/DE25",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://m.oliveyoung.co.kr/m/mtn/store/information/DE25",
+        "label": "Olive Young 官方分店頁",
+        "grade": "A",
+        "scope": "地址、服務；可讀頁只顯示單日時段",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://foxcg.com/oliveyoung-stores-seoul/",
+        "label": "分店時刻表轉載",
+        "grade": "C",
+        "scope": "整週時間仍需官方即時頁確認",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "固定公休日",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "nyunyu": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": null,
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://media.triple.guide/triple-cms/c_limit%2Cf_auto%2Ch_2048%2Cw_2048/87956afb-581d-4071-a4ce-87a9e3d1c437.jpeg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:00–22:45",
+        "10:00–22:45",
+        "10:00–22:45",
+        "10:00–22:45",
+        "10:00–22:45",
+        "10:00–22:45",
+        "10:00–22:45"
+      ],
+      "grade": "C",
+      "closed": "公開資料稱全年無休，尚待原始官方貼文確認",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 10:00–23:00",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "귀걸이 · 목걸이 · 모자 · 헤어 액세서리",
+        "name": "耳環、項鍊、帽子、髮飾",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "귀걸이 · 목걸이 · 모자 · 헤어 액세서리",
+        "name": "耳環、項鍊、帽子、髮飾",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "代表商品尚未取得可靠分店資料",
+        "sourceUrl": "https://imginn.com/p/DcBJcXaE_j-/",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "分店為 연무장길89，不混用 성수이로93 或 연무장길14-2 的其他分店。"
+    ],
+    "sources": [
+      {
+        "url": "https://imginn.com/p/DcBJcXaE_j-/",
+        "label": "官方 Instagram 貼文鏡像",
+        "grade": "C",
+        "scope": "分店時刻與全年無休；尚未直接核對原貼文",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://breezekorea.com/ko/seongsu-guide-ko/",
+        "label": "分店公開介紹",
+        "grade": "C",
+        "scope": "相同時間可能轉載同一貼文，未升級 B",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "營業時間交叉／官方核實",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "dundun": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://img.etoday.co.kr/pto_db/2024/09/20240928124615_2082749_1200_675.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:30–21:00",
+        "10:30–21:00",
+        "10:30–21:00",
+        "10:30–21:00",
+        "10:30–21:00",
+        "10:30–21:00",
+        "10:30–21:00"
+      ],
+      "grade": "A",
+      "closed": "春節及中秋節當日公休",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "一般商店 10:30–21:00；餐飲 11:00–21:00；咖啡／酒吧 10:30–23:00；春節及中秋當日公休",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "의류 · 신발",
+        "name": "服飾、鞋款",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "다이소 · 생활용품",
+        "name": "Daiso、生活用品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "의류 · 신발",
+        "name": "服飾、鞋款",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://dundun-ddm.com/",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "다이소 · 생활용품",
+        "name": "Daiso、生活用品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://dundun-ddm.com/",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "C",
+    "notes": [
+      "一般商店 10:30–21:00；餐飲 11:00–21:00；咖啡／酒吧 10:30–23:00。不同櫃位可能另有異動。"
+    ],
+    "sources": [
+      {
+        "url": "https://dundun-ddm.com/",
+        "label": "dundun 東大門官方網站",
+        "grade": "A",
+        "scope": "時間、樓層商品類別、春節中秋當日休息",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "apm": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://image.ajunews.com/content/image/2026/05/08/20260508083431701683.png",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "20:00–翌日05:00",
+        "20:00–翌日05:00",
+        "20:00–翌日05:00",
+        "20:00–翌日05:00",
+        "公休",
+        "公休",
+        "20:00–翌日05:00"
+      ],
+      "grade": "A",
+      "closed": "週五、週六；農曆新年及暑假另行公告",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "週日 20:00–週一 05:00；週一至週四 20:00–翌日 05:00；週五、週六休息",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "여성 의류",
+        "name": "女性服飾",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "액세서리 · 신발 · 가방",
+        "name": "飾品、鞋款、包包",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "여성 의류",
+        "name": "女性服飾",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://www.apmstyle.com/en/faq/",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "액세서리 · 신발 · 가방",
+        "name": "飾品、鞋款、包包",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://www.apmstyle.com/en/faq/",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://www.apmstyle.com/en/faq/",
+        "label": "apM 集團官方 FAQ",
+        "grade": "A",
+        "scope": "apM Place 地址、夜間時間、公休日、樓層商品",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "goto": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://photo.paine0602.com/2022/08/goto-mall-21.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00"
+      ],
+      "grade": "A",
+      "closed": "春節及中秋節當日休息；各店另行公告",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "每日 10:00–22:00；春節及中秋當日休息",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "의류 · 액세서리",
+        "name": "服飾、飾品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      },
+      {
+        "ko": "생활용품 · 꽃",
+        "name": "生活用品、花卉",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "의류 · 액세서리",
+        "name": "服飾、飾品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://sisul.or.kr/open_content/undershop/undershop/undershopDetail.do?menu_div=euljiro&page_div=01&shop_seq=32",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      },
+      {
+        "ko": "생활용품 · 꽃",
+        "name": "生活用品、花卉",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://sisul.or.kr/open_content/undershop/undershop/undershopDetail.do?menu_div=euljiro&page_div=01&shop_seq=32",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://sisul.or.kr/open_content/undershop/undershop/undershopDetail.do?menu_div=euljiro&page_div=01&shop_seq=32",
+        "label": "首爾設施公團地下街資料",
+        "grade": "A",
+        "scope": "管理機關公布地址、10:00–22:00、業種",
+        "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://korean.visitseoul.net/area/고투몰/KOP029546",
+        "label": "首爾官方觀光資訊",
+        "grade": "A",
+        "scope": "時間、春節及中秋當日休息",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  },
+  "emart": {
+    "reviewedAt": "2026-12-03",
+    "verifiedAt": "2026-12-03",
+    "corrections": {},
+    "photo": {
+      "show": true,
+      "grade": "C",
+      "confirmed": false,
+      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "url": "https://static.inews24.com/v1/032248ee300a3d.jpg",
+      "networkStatus": "HTTP 200 圖片回應",
+      "sourceUrl": ""
+    },
+    "schedule": {
+      "days": [
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30",
+        "10:00–22:30"
+      ],
+      "grade": "A",
+      "closed": "官方頁公布 2026/12/13、12/27、2027/1/10、1/24 休店；其他月份另查公告",
+      "breakTime": "午休時間尚未核實",
+      "lastOrder": "不適用（非餐飲店）",
+      "reference": "10:00–22:30",
+      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+    },
+    "menu": [],
+    "menuGrade": "C",
+    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
+    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "products": [
+      {
+        "ko": "과자 · 라면 · 식료품",
+        "name": "零食、泡麵、食品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實"
+      }
+    ],
+    "recommendations": [
+      {
+        "ko": "과자 · 라면 · 식료품",
+        "name": "零食、泡麵、食品",
+        "price": "依現場標價",
+        "grade": "C",
+        "representative": "實際品牌／規格與庫存尚未核實",
+        "sourceUrl": "https://emartapp.emart.com/branch/view.do?id=1139",
+        "reason": "原收藏／來源所列商品類別，適合到店比較；具體推薦商品與理由尚未核實。"
+      }
+    ],
+    "addressGrade": "A",
+    "notes": [],
+    "sources": [
+      {
+        "url": "https://emartapp.emart.com/branch/view.do?id=1139",
+        "label": "E-Mart 官方新村分店頁",
+        "grade": "A",
+        "scope": "地址、時間與具體休店日",
+        "reviewedAt": "2026-12-03"
+      }
+    ],
+    "pending": [
+      "可靠實際分店照片",
+      "午休時間",
+      "代表商品、門市價格及推薦理由",
+      "推薦理由"
+    ],
+    "overallGrade": "C"
+  }
+}
