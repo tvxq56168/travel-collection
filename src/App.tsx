@@ -21,7 +21,7 @@ type Place = {
 const places: Place[] = [
   {id:'off-pharmacy',area:'弘大',category:'shopping',name:'OFF Pharmacy 弘大倉儲型藥局',ko:'오프약국',description:'倉儲型藥局，販售外用藥膏、保健食品、眼藥水及皮膚修護產品。據使用者提供的貼文有中文服務。弘大入口站 9 號出口，往 POP MART 方向後右轉進巷。電話：02-336-8661。',address:'서울특별시 마포구 와우산로23길 41 1층 101호',hours:'每日 10:00–22:30（含週末；臨時休息依店家公告）',note:'可退稅・親自到訪確認',taxRefund:'使用者曾親自到訪並確認可退稅；適用商品、最低消費及辦理方式以現場為準。'},
 
-{"id":"ace-mart-sinchon","itineraryImage":"/images/ace-mart-user.jpg","storeImage":"/images/ace-mart-user.jpg","area":"新村","category":"shopping","name":"ACE Mart 新村","ko":"에이스마트","description":"水果、生鮮蔬菜採買。新村站 8 號出口約 218 公尺（依提供的貼文）。貼文草莓曾售 ₩2,980／盒，實際價格依當日標價。","address":"서울 마포구 신촌로16길 24","hours":"營業時間尚未核實","note":"水果・草莓"},
+{"id":"ace-mart-sinchon","itineraryImage":"/images/ace-mart-user.jpg","storeImage":"/images/ace-mart-user.jpg","area":"新村","category":"shopping","name":"ACE Mart 新村","ko":"에이스마트","description":"水果、生鮮蔬菜採買。新村站 8 號出口約 218 公尺（依提供的貼文）。貼文草莓曾售 ₩2,980／盒，實際價格依當日標價。","address":"서울 마포구 신촌로16길 24","hours":"地圖商家資料標示每日 24 小時；尚未找到店家官方營業時間公告，實際營業狀況請以現場為準。","note":"水果・草莓；營業時間未經店家官方確認"},
 {"id":"daiso-sinchon","itineraryImage":"https://tong.visitkorea.or.kr/cms/resource/33/4018433_image2_1.jpg","storeImage":"https://tong.visitkorea.or.kr/cms/resource/33/4018433_image2_1.jpg","area":"新村","category":"shopping","name":"DAISO 新村本店","ko":"다이소 신촌본점","description":"生活用品、美妝小物、旅行用品。依截圖暫列新村本店。","address":"서울 마포구 신촌로 90","hours":"公開資料有 10:00–22:00 與 11:00–22:00 兩種紀錄，開門時間待確認"},
 
 {"id":"hoonhoon-hotteok","itineraryImage":"https://d12zq4w4guyljn.cloudfront.net/750_750_20260308100914_photo1_f43744adbe5c.webp","storeImage":"https://stat.ameba.jp/user_images/20250509/21/my-history2024/48/76/j/o1080081015590639208.jpg","name":"勳勳糖餅","ko":"훈훈호떡","description":"現炸韓式糖餅，推薦鹹甜起司粉口味。","mustOrder":"起司粉糖餅、玉米糖餅","address":"서울 마포구 포은로6길 25 지하1층","hours":"週二至週日 11:00–20:30；週一休息","menu":[{"name":"玉米糖餅","price":"₩1,500"},{"name":"OREO 糖餅","price":"₩2,000"},{"name":"堅果糖餅","price":"₩2,000"}],"menuSource":"https://eatrank.co.kr/매장/훈훈호떡","menuUpdated":"2026/10/25 登錄資料","area":"望遠市場","category":"food"},
@@ -57,7 +57,7 @@ const places: Place[] = [
   {id:'gongneung',area:'東大門',category:'food',name:'孔陵一隻雞',ko:'공릉닭한마리 동대문',description:'東大門優先；新村分店為備案。',mustOrder:'一隻雞湯、刀削麵'},
   {id:'brothers-gongdeok',area:'孔德',category:'food',name:'兄弟特殊部位烤肉 孔德店',ko:'형제특수부위 공덕점',description:'特殊部位烤肉；與延南店同品牌。',mustOrder:'豬肉特殊部位、松阪豬'},
   {id:'mapo-samgyetang',area:'孔德',category:'food',name:'麻浦元祖人蔘雞湯',ko:'마포원조삼계탕',description:'傳統人蔘雞湯。',mustOrder:'原味人蔘雞湯'},
-  {id:'mangwon-market',itineraryImage:'https://img.khan.co.kr/news/2024/11/09/l_2024110801000099100021194.jpg',storeImage:'https://hmstory.net/wp-content/uploads/2025/10/uirak-01-1024x768.jpg',area:'望遠市場',category:'food',name:'望遠市場',ko:'망원시장',description:'傳統市場與各式小吃；各攤營業時間不同。',mustOrder:'當天自由逛吃'},
+  {id:'mangwon-market',itineraryImage:'https://img.khan.co.kr/news/2024/11/09/l_2024110801000099100021194.jpg',storeImage:'https://hmstory.net/wp-content/uploads/2025/10/uirak-01-1024x768.jpg',area:'望遠市場',category:'food',name:'望遠市場',ko:'망원시장',description:'傳統市場與各式小吃；市場整體參考營業時間為每日 10:00–21:00，但各攤位營業時間及公休日不同。',mustOrder:'當天自由逛吃',address:'서울특별시 마포구 포은로6길 27',hours:'每日 10:00–21:00（各攤營業時間及公休日不同）'},
   {id:'loofon',area:'弘大',category:'shopping',name:'LOOFON',ko:'LOOFON',description:'弘大女裝購物收藏。'},
   {id:'koclo',area:'弘大',category:'shopping',name:'KO&CLO',ko:'KO&CLO',description:'弘大服飾購物收藏。'},
   {id:'chimney',area:'弘大',category:'shopping',name:'Chimney Mansion',ko:'치미니맨션',description:'已收藏店家；到店後依現場商品挑選。'},
