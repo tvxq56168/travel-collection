@@ -3,17 +3,21 @@ import { join } from 'node:path';
 
 const payloadDirectory = '.github/image-payloads';
 const payload = readdirSync(payloadDirectory)
-  .filter((name) => /^payload-\\d{2}\\.txt$/.test(name))
+  .filter((name) => {
+    if (!name.startsWith('payload-') || !name.endsWith('.txt')) return false;
+    const number = name.slice(8, -4);
+    return number.length === 2 && number[0] >= '0' && number[0] <= '9' && number[1] >= '0' && number[1] <= '9';
+  })
   .sort()
   .map((name) => readFileSync(join(payloadDirectory, name), 'utf8'))
   .join('');
 
 function imagePayload(label) {
-  const marker = `${label}\\n`;
+  const marker = label + '\n';
   const markerIndex = payload.indexOf(marker);
-  if (markerIndex < 0) throw new Error(`Missing ${label} image payload`);
+  if (markerIndex < 0) throw new Error('Missing ' + label + ' image payload');
   const start = markerIndex + marker.length;
-  const end = payload.indexOf('\\n', start);
+  const end = payload.indexOf('\n', start);
   const encoded = payload.slice(start, end < 0 ? undefined : end).trim();
   const bytes = Buffer.from(encoded, 'base64');
   return { bytes, ...imageInfo(bytes, label) };
@@ -58,7 +62,7 @@ function imageInfo(bytes, label) {
       offset += segmentLength;
     }
 
-    if (!width || !height) throw new Error(`Could not read JPEG dimensions for ${label}`);
+    if (!width || !height) throw new Error('Could not read JPEG dimensions for ' + label);
     return { extension: 'jpg', width, height };
   }
 
@@ -82,11 +86,11 @@ function imageInfo(bytes, label) {
       height = bytes.readUInt16LE(28) & 0x3fff;
     }
 
-    if (!width || !height) throw new Error(`Could not read WebP dimensions for ${label}`);
+    if (!width || !height) throw new Error('Could not read WebP dimensions for ' + label);
     return { extension: 'webp', width, height };
   }
 
-  throw new Error(`Unsupported image format for ${label}; preserve and upload the original JPEG, PNG, or WebP file.`);
+  throw new Error('Unsupported image format for ' + label + '; preserve and upload the original JPEG, PNG, or WebP file.');
 }
 
 const imageDefinitions = [
@@ -100,23 +104,23 @@ let app = readFileSync(appPath, 'utf8');
 
 for (const definition of imageDefinitions) {
   const { bytes, extension, width, height } = imagePayload(definition.label);
-  const fileName = `${definition.baseName}.${extension}`;
+  const fileName = definition.baseName + '.' + extension;
   const imagePath = join('public/images', fileName);
 
   for (const oldExtension of ['webp', 'jpg', 'jpeg', 'png']) {
     if (oldExtension === extension) continue;
-    const oldPath = join('public/images', `${definition.baseName}.${oldExtension}`);
+    const oldPath = join('public/images', definition.baseName + '.' + oldExtension);
     if (existsSync(oldPath)) unlinkSync(oldPath);
-    app = app.replaceAll(`${definition.baseName}.${oldExtension}`, fileName);
+    app = app.replaceAll(definition.baseName + '.' + oldExtension, fileName);
   }
 
   writeFileSync(imagePath, bytes);
 
   const longestEdge = Math.max(width, height);
   if (longestEdge < 1000) {
-    console.warn(`[LOW RESOLUTION] ${fileName}: ${width}x${height}. Replace this payload with the original photo; the website will not upscale it.`);
+    console.warn('[LOW RESOLUTION] ' + fileName + ': ' + width + 'x' + height + '. Replace this payload with the original photo; the website will not upscale it.');
   } else {
-    console.log(`[PHOTO OK] ${fileName}: ${width}x${height}, original bytes preserved.`);
+    console.log('[PHOTO OK] ' + fileName + ': ' + width + 'x' + height + ', original bytes preserved.');
   }
 }
 
