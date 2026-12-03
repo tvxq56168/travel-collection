@@ -541,3 +541,12 @@ body{font-size:16px}
 :is(.choice-photo,.place-image) img[src*="/images/ace-mart-user.jpg"] { object-position: 50% 82%; }
 :is(.choice-photo,.place-image) img[src*="/images/make-better-things-tart.jpg"] { object-position: 50% 64%; }
 :is(.choice-photo,.place-image) img[src*="/images/make-better-things-store.jpg"] { object-position: 50% 40%; }
+
+
+/* Bilingual Korean/Chinese menu labels on every store detail card. */
+.menu-item-names{display:grid;gap:2px;min-width:0}
+.menu-item-ko{font-size:11px;font-weight:600;color:#24242a;line-height:1.45}
+.menu-item-zh{font-size:10px;color:#62626c;line-height:1.45}
+.menu-item-price{white-space:nowrap;align-self:center}
+.must-order-ko{font-size:10px;font-weight:600;color:#777780;line-height:1.5}
+.place-hours-missing{color:#9a7546}
