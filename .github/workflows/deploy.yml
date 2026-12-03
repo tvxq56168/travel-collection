@@ -26,7 +26,7 @@ jobs:
           node-version: 22
       - name: Install dependencies
         run: npm install
-      - name: Restore uploaded itinerary photos
+      - name: Verify original JPEG photos (dimensions and SHA-256)
         run: node .github/scripts/restore-itinerary-images.mjs
       - name: Build
         run: npm run build

@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 
 function imageInfo(bytes, label) {
   const ascii = (start, end) => bytes.subarray(start, end).toString('ascii');
@@ -72,9 +73,9 @@ function imageInfo(bytes, label) {
 }
 
 const imageDefinitions = [
-  { label: 'Make Better Things tart', fileName: 'make-better-things-tart.webp' },
-  { label: 'Make Better Things storefront', fileName: 'make-better-things-store.webp' },
-  { label: 'ACE Mart strawberry', fileName: 'ace-mart-user.webp' },
+  { label: 'Make Better Things tart', fileName: 'make-better-things-tart.jpg', width: 1920, height: 2560, sha256: '8d04e0edcfa1ae28f79bec06d956fe9f313976e5b3311480707d08f13b61ad5b' },
+  { label: 'Make Better Things storefront', fileName: 'make-better-things-store.jpg', width: 1440, height: 1920, sha256: '75f13853c61b37cb1ee61ba346f38f8c0dc1eafd0f437f36ead0d3e050516974' },
+  { label: 'ACE Mart strawberry', fileName: 'ace-mart-user.jpg', width: 4284, height: 5712, sha256: '2e442d6a7acf838605d4782c93f141901b0a88c0ce273d7b060ede61aac1afff' },
 ];
 
 for (const definition of imageDefinitions) {
@@ -85,16 +86,15 @@ for (const definition of imageDefinitions) {
 
   const bytes = readFileSync(imagePath);
   const { extension, width, height } = imageInfo(bytes, definition.label);
-  if (definition.fileName.endsWith('.webp') && extension !== 'webp') {
+  if (extension !== 'jpg') {
     throw new Error('Unexpected file format for ' + definition.fileName + ': detected ' + extension);
   }
 
-  const longestEdge = Math.max(width, height);
-  if (longestEdge < 1000) {
-    console.warn('[LOW RESOLUTION] ' + definition.fileName + ': ' + width + 'x' + height + '. Replace this file with the original photo before final image approval.');
-  } else {
-    console.log('[PHOTO OK] ' + definition.fileName + ': ' + width + 'x' + height + ', existing file left untouched.');
+  const sha256 = createHash('sha256').update(bytes).digest('hex');
+  if (width !== definition.width || height !== definition.height || sha256 !== definition.sha256) {
+    throw new Error('Original photo dimensions or SHA-256 mismatch: ' + definition.fileName);
   }
+  console.log('[PHOTO OK] ' + definition.fileName + ': ' + width + 'x' + height + ', ' + bytes.length + ' bytes, SHA-256 ' + sha256 + ', existing file left untouched.');
 }
 
 console.log('Photo validation complete. No images were resized, re-encoded, converted, or overwritten.');
