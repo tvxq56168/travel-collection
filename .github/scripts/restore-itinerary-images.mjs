@@ -1,27 +1,5 @@
-import { existsSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-
-const payloadDirectory = '.github/image-payloads';
-const payload = readdirSync(payloadDirectory)
-  .filter((name) => {
-    if (!name.startsWith('payload-') || !name.endsWith('.txt')) return false;
-    const number = name.slice(8, -4);
-    return number.length === 2 && number[0] >= '0' && number[0] <= '9' && number[1] >= '0' && number[1] <= '9';
-  })
-  .sort()
-  .map((name) => readFileSync(join(payloadDirectory, name), 'utf8'))
-  .join('');
-
-function imagePayload(label) {
-  const marker = label + '\n';
-  const markerIndex = payload.indexOf(marker);
-  if (markerIndex < 0) throw new Error('Missing ' + label + ' image payload');
-  const start = markerIndex + marker.length;
-  const end = payload.indexOf('\n', start);
-  const encoded = payload.slice(start, end < 0 ? undefined : end).trim();
-  const bytes = Buffer.from(encoded, 'base64');
-  return { bytes, ...imageInfo(bytes, label) };
-}
 
 function imageInfo(bytes, label) {
   const ascii = (start, end) => bytes.subarray(start, end).toString('ascii');
@@ -90,39 +68,33 @@ function imageInfo(bytes, label) {
     return { extension: 'webp', width, height };
   }
 
-  throw new Error('Unsupported image format for ' + label + '; preserve and upload the original JPEG, PNG, or WebP file.');
+  throw new Error('Unsupported image format for ' + label + '. Keep the original JPEG, PNG, or WebP file.');
 }
 
 const imageDefinitions = [
-  { label: 'TART', baseName: 'make-better-things-tart' },
-  { label: 'STORE', baseName: 'make-better-things-store' },
-  { label: 'STRAWBERRY', baseName: 'ace-mart-user' },
+  { label: 'Make Better Things tart', fileName: 'make-better-things-tart.webp' },
+  { label: 'Make Better Things storefront', fileName: 'make-better-things-store.webp' },
+  { label: 'ACE Mart strawberry', fileName: 'ace-mart-user.webp' },
 ];
 
-const appPath = 'src/App.tsx';
-let app = readFileSync(appPath, 'utf8');
-
 for (const definition of imageDefinitions) {
-  const { bytes, extension, width, height } = imagePayload(definition.label);
-  const fileName = definition.baseName + '.' + extension;
-  const imagePath = join('public/images', fileName);
-
-  for (const oldExtension of ['webp', 'jpg', 'jpeg', 'png']) {
-    if (oldExtension === extension) continue;
-    const oldPath = join('public/images', definition.baseName + '.' + oldExtension);
-    if (existsSync(oldPath)) unlinkSync(oldPath);
-    app = app.replaceAll(definition.baseName + '.' + oldExtension, fileName);
+  const imagePath = join('public/images', definition.fileName);
+  if (!existsSync(imagePath)) {
+    throw new Error('Missing required original photo: ' + imagePath);
   }
 
-  writeFileSync(imagePath, bytes);
+  const bytes = readFileSync(imagePath);
+  const { extension, width, height } = imageInfo(bytes, definition.label);
+  if (definition.fileName.endsWith('.webp') && extension !== 'webp') {
+    throw new Error('Unexpected file format for ' + definition.fileName + ': detected ' + extension);
+  }
 
   const longestEdge = Math.max(width, height);
   if (longestEdge < 1000) {
-    console.warn('[LOW RESOLUTION] ' + fileName + ': ' + width + 'x' + height + '. Replace this payload with the original photo; the website will not upscale it.');
+    console.warn('[LOW RESOLUTION] ' + definition.fileName + ': ' + width + 'x' + height + '. Replace this file with the original photo before final image approval.');
   } else {
-    console.log('[PHOTO OK] ' + fileName + ': ' + width + 'x' + height + ', original bytes preserved.');
+    console.log('[PHOTO OK] ' + definition.fileName + ': ' + width + 'x' + height + ', existing file left untouched.');
   }
 }
 
-writeFileSync(appPath, app);
-console.log('Restored the three photo payloads without re-encoding or changing their file format.');
+console.log('Photo validation complete. No images were resized, re-encoded, converted, or overwritten.');
