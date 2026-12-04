@@ -570,3 +570,8 @@ body{font-size:16px}
 .menu-item-price{white-space:nowrap;align-self:center}
 .must-order-ko{font-size:10px;font-weight:600;color:#777780;line-height:1.5}
 .place-hours-missing{color:#9a7546}
+
+/* Original climate-card kiosk JPEG: show the entire photo without cropping. */
+.kiosk-photo{margin:16px 0 0;border:1px dashed #c6d4ce;border-radius:13px;background:#f5f8f6;overflow:hidden}
+.kiosk-photo img{display:block;width:100%;max-width:1206px;height:auto;object-fit:contain;margin:0 auto}
+.kiosk-photo figcaption{text-align:center;font-size:11px;color:#62626c;padding:8px}
