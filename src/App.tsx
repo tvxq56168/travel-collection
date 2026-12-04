@@ -86,7 +86,7 @@ const places: Place[] = placeRecords.map(place => ({ ...place, ...storeAudit[pla
 
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
 const dayPlans = [
-  {date:'12/21',weekday:'一',title:'抵達首爾・新村',areas:['新村','弘大'],summary:'仁川機場 → 弘大入口站 → 住宿寄放行李 → MONEY BOX 換匯 → 新村商圈 → 返回弘大。',focus:'午餐安排善良烤腸、晚餐安排新村辣燉牛排骨；餐後採買 E-Mart 與 ACE Mart。'},
+  {date:'12/21',weekday:'一',title:'抵達首爾・新村',areas:['新村','弘大'],summary:'仁川機場 → 弘大入口站 → 住宿寄放行李 → MONEY BOX 換匯 → 新村商圈 → 返回弘大。',focus:'午餐安排新村辣燉牛排骨、晚餐安排善良烤腸；餐後採買 E-Mart 與 ACE Mart。'},
   {date:'12/22',weekday:'二',title:'弘大・延南洞',areas:['弘大','延南洞'],summary:'午餐金熟成 → 弘大、延南洞逛街購物 → 晚餐一沙鉢居酒屋。',focus:'以步行串接弘大與延南洞店家，不另外安排地鐵。'},
   {date:'12/23',weekday:'三',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞午餐 JOJO 蛤蜊刀削麵 → 聖水商圈購物 → 孔德晚餐麻浦元祖人蔘雞湯 → 返回弘大。',focus:'弘大入口站出發，聖水洞與孔德之間搭乘地鐵轉乘。'},
   {date:'12/24',weekday:'四',title:'醫美・高速巴士地下街・東大門',areas:['弘大','高速巴士地下街','東大門'],summary:'12:30 弘大醫美診所 → 午餐李家小章魚 → GOTO MALL → 東大門購物 → 晚餐孔陵一隻雞 → 返回弘大。',focus:'醫美療程預計 2～3 小時；診所位於弘大，診所與李家小章魚之間步行即可。'},
@@ -240,12 +240,12 @@ function DayOneSchedule() {
     <ItineraryStop title="新村商圈（신촌）" detail="新村站 2、3 號出口｜自由逛街、購物。">
       <ItineraryPlaceCards ids={['daiso-sinchon']}/>
     </ItineraryStop>
-    <ItineraryStop title="午餐：善良烤腸（착한곱창）" detail="店家小卡已加入。提醒：目前網站原有營業資料標示週一 16:00 開門，若營業時間沒有變動，這餐需安排為較晚午餐，出發前請再確認。">
-      <ItineraryPlaceCards ids={['gopchang']}/>
+    <ItineraryStop title="午餐：新村辣燉牛排骨（소신이쏘）" detail="店家資料標示 15:00–17:00 午休，建議在午休前抵達用餐。">
+      <ItineraryPlaceCards ids={['sosin']}/>
     </ItineraryStop>
     <ItineraryStop title="新村商圈逛街" detail="自由逛街、購物。"/>
-    <ItineraryStop title="晚餐：新村辣燉牛排骨（소신이쏘）" detail="店家資料標示 15:00–17:00 午休，建議 17:00 後用餐。">
-      <ItineraryPlaceCards ids={['sosin']}/>
+    <ItineraryStop title="晚餐：善良烤腸（착한곱창）" detail="網站目前店家資料標示週一 16:00 開門，安排為晚餐；出發前再確認當日營業時間。">
+      <ItineraryPlaceCards ids={['gopchang']}/>
     </ItineraryStop>
     <ItineraryStop title="E-Mart 新村店（이마트 신촌점）" detail="新村站 7、8 號出口附近｜採買零食、食品、伴手禮。">
       <ItineraryPlaceCards ids={['emart']}/>
