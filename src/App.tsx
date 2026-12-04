@@ -326,11 +326,11 @@ function PlacesPage() {
 
 function TransportPage() {
   const [transportParams]=useSearchParams();
-  const [tab,setTab]=useState<'airport'|'daily'|'climate'>(transportParams.get('tab')==='daily'?'daily':'airport');
+  const [tab,setTab]=useState<'airport'|'climate'>(transportParams.get('tab')==='climate'?'climate':'airport');
   const [direction,setDirection]=useState<'arrival'|'return'>('arrival');
   return <>
-    <PageHeading eyebrow="GETTING AROUND" title="交通指南" description="機場交通・每日交通・氣候同行卡充值。交通資訊不顯示車資。"/>
-    <div className="transport-tabs"><button className={tab==='airport'?'transport-tab active':'transport-tab'} onClick={()=>setTab('airport')}><Plane size={16}/>機場交通</button><button className={tab==='daily'?'transport-tab active':'transport-tab'} onClick={()=>setTab('daily')}><TrainFront size={16}/>每日交通</button><button className={tab==='climate'?'transport-tab active':'transport-tab'} onClick={()=>setTab('climate')}><CreditCard size={16}/>氣候卡充值</button></div>
+    <PageHeading eyebrow="GETTING AROUND" title="交通指南" description="機場交通・氣候同行卡充值。交通資訊不顯示車資。"/>
+    <div className="transport-tabs"><button className={tab==='airport'?'transport-tab active':'transport-tab'} onClick={()=>setTab('airport')}><Plane size={16}/>機場交通</button><button className={tab==='climate'?'transport-tab active':'transport-tab'} onClick={()=>setTab('climate')}><CreditCard size={16}/>氣候卡充值</button></div>
     {tab==='airport'&&<><div className="direction-switch"><button className={direction==='arrival'?'selected':''} onClick={()=>setDirection('arrival')}>去程・抵達韓國</button><button className={direction==='return'?'selected':''} onClick={()=>setDirection('return')}>回程・返回台灣</button></div>
       <section className="transport-route-card"><span className="eyebrow">AIRPORT RAILROAD / AREX</span><div className="route-stations"><div><strong>{direction==='arrival'?'仁川機場':'弘大入口站'}</strong><span>{direction==='arrival'?'ICN':'홍대입구역'}</span></div><ArrowRight size={22}/><div><strong>{direction==='arrival'?'弘大入口站':'仁川機場'}</strong><span>{direction==='arrival'?'홍대입구역':'ICN'}</span></div></div><div className="route-line"><span>AREX 機場鐵路普通列車</span><small>實際搭乘方向以車站電子看板為準</small></div></section>
       <div className="step-list">{(direction==='arrival'?[
@@ -341,7 +341,6 @@ function TransportPage() {
       <a className="tutorial-link" href={direction==='arrival'?'http://xhslink.com/o/1FRCB4RfVuW':'http://xhslink.com/o/6kdmOrX6WKy'} target="_blank" rel="noreferrer"><div className="tutorial-icon"><TrainFront size={19}/></div><div><strong>{direction==='arrival'?'仁川機場 → 弘大':'弘大 → 仁川機場'}｜小紅書搭乘教學</strong><span>點擊開啟你提供的 AREX 教學連結</span></div><ExternalLink size={16}/></a>
       <a className="naver-link" href={naverSearch(direction==='arrival'?'홍대입구역 3번출구':'홍대입구역 공항철도')} target="_blank" rel="noreferrer">開啟 NAVER Map <ArrowUpRight size={14}/></a>
     </>}
-    {tab==='daily'&&<div className="daily-transport-list">{dayPlans.map((d,i)=><article className="daily-transport-card" key={d.date}><div className="daily-transport-date"><span>DAY 0{i+1}</span><strong>{d.date}</strong></div><div className="daily-transport-copy"><h3>{d.title}</h3><p>{i===0?'仁川機場 → 弘大入口站 3 號出口 → 延南洞住宿。':d.areas.length?d.areas.join(' → '):'醫美診所 → 仁川機場。'}</p><small>地鐵線、轉乘站、推薦出口及步行時間待逐段核實。</small></div></article>)}</div>}
     {tab==='climate'&&<section className="climate-card"><div className="climate-kicker">CLIMATE CARD / 기후동행카드</div><h2>氣候同行卡充值</h2><p className="climate-sub">購買實體卡與車站充值注意事項</p><div className="climate-price"><span>便利商店購買實體卡</span><strong>₩3,000 <small>／張</small></strong></div><div className="warning-box"><AlertTriangle size={19}/><div><strong>弘大入口站充值注意</strong><p>依你提供的現場資訊：弘大只有 1、2、8、9 號出口方向可進站充值。進站後尋找交通卡充值機。</p></div></div><div className="exit-grid">{[1,2,8,9].map(n=><div key={n}><strong>{n}</strong><span>號出口</span></div>)}</div><figure className="kiosk-photo"><img src={photoUrl('/images/climate-card-kiosk.jpg')} width={1206} height={1483} alt="氣候同行卡充值機實拍照片"/><figcaption>氣候卡充值機實拍照片</figcaption></figure><p className="climate-note">充值前先確認購買的卡片類型及可使用範圍；不同卡種及設備操作可能不同。</p></section>}
   </>;
 }
