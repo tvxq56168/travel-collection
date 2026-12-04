@@ -232,6 +232,42 @@ function DayTwoRoute() {
   </div></section>;
 }
 
+
+type TransitRouteInfo = { line:string; color:string; route:string; detail:string; query:string; };
+function TransitRouteRow({item}:{item:TransitRouteInfo}) {
+  return <div style={{borderLeft:'4px solid '+item.color,padding:'10px 14px',margin:'10px 0',background:'#fff'}}>
+    <strong style={{fontSize:13,color:item.color}}>{item.line}</strong>
+    <div style={{marginTop:5,fontSize:14,lineHeight:1.7}}>{item.route}</div>
+    <p style={{margin:'5px 0 0',fontSize:11,color:'#777780',lineHeight:1.7}}>{item.detail}</p>
+    <a href={naverSearch(item.query)} target="_blank" rel="noreferrer" style={{display:'inline-flex',alignItems:'center',gap:4,marginTop:7,fontSize:10,color:'#51515b'}}>NAVER 地圖 <ArrowUpRight size={12}/></a>
+  </div>;
+}
+function DailyTransitRoutes({dayIndex}:{dayIndex:number}) {
+  const routes:TransitRouteInfo[] = dayIndex===0 ? [
+    {line:'🟦 AREX 機場鐵路普通列車',color:'#1689b8',route:'仁川機場第 1 航廈 → 弘大入口站（直達）',detail:'不需轉乘，車程約 53–60 分鐘。抵達弘大入口站後，先由 3 號出口前往 MONEY BOX 延南洞店；住宿位於 9 號出口方向。',query:'인천공항1터미널역 홍대입구역 공항철도'},
+  ] : dayIndex===2 ? [
+    {line:'🟢 地鐵 2 號線',color:'#00863D',route:'弘大入口站 → 堂山站（2 站）',detail:'從住宿步行至弘大入口站 9 號出口方向進站；搭乘 2 號線至堂山站，車程約 5–6 分鐘。',query:'홍대입구역 당산역 지하철 2호선'},
+    {line:'🟡 轉乘地鐵 9 號線急行',color:'#9b8744',route:'堂山站 → 高速巴士客運站（急行約 4 站）',detail:'於堂山站轉乘 9 號線急行，往新論峴／中央報勳醫院方向；車程約 15 分鐘，含轉乘及候車全程約 30 分鐘。',query:'당산역 고속터미널역 9호선 급행'},
+    {line:'🚶 步行',color:'#777780',route:'高速巴士客運站 8-1 號出口 → GOTO MALL',detail:'GOTO MALL 位於地下街，從 8-1 號出口方向前往。',query:'고투몰 고속터미널역 8-1번 출구'},
+    {line:'🟠 地鐵 3 號線',color:'#e87520',route:'高速巴士客運站 → 忠武路站（8 站）',detail:'搭乘 3 號線至忠武路站，車程約 18 分鐘。',query:'고속터미널역 충무로역 지하철 3호선'},
+    {line:'🔵 轉乘地鐵 4 號線',color:'#168cc5',route:'忠武路站 → 東大門歷史文化公園站（1 站）',detail:'於忠武路站轉乘 4 號線，1 站抵達。apM PLACE 本館由 14 號出口步行約 3 分鐘；dundun 東大門由 11、12 號出口前往。',query:'충무로역 동대문역사문화공원역 4호선'},
+    {line:'🟢 地鐵 2 號線',color:'#00863D',route:'東大門歷史文化公園站 → 弘大入口站（9 站）',detail:'搭乘 2 號線直達，不需轉乘；車程約 20 分鐘。回住宿由弘大入口站 9 號出口方向步行。',query:'동대문역사문화공원역 홍대입구역 2호선'},
+  ] : dayIndex===3 ? [
+    {line:'🟢 地鐵 2 號線',color:'#00863D',route:'弘大入口站 → 聖水站（15 站）',detail:'2 號線直達，不需轉乘；車程約 27 分鐘。聖水站 3 號出口適合前往延武場街，4 號出口前往 Olive Young N 聖水，2 號出口可往 Cafe Onion。',query:'홍대입구역 성수역 2호선'},
+    {line:'🟢 地鐵 2 號線',color:'#00863D',route:'聖水站 → 王十里站（2 站）',detail:'搭乘 2 號線至王十里站，車程約 6 分鐘。',query:'성수역 왕십리역 2호선'},
+    {line:'🟣 轉乘地鐵 5 號線',color:'#8b69a8',route:'王十里站 → 孔德站',detail:'於王十里站轉乘 5 號線，往방화方向；車程約 19 分鐘，聖水至孔德全程約 28 分鐘。',query:'왕십리역 공덕역 5호선'},
+    {line:'🟩 京義・中央線',color:'#55a88b',route:'孔德站 → 弘大入口站（直達 1 站）',detail:'搭乘京義・中央線，不需轉乘；車程約 3–5 分鐘，再由弘大入口站 9 號出口方向步行回住宿。',query:'공덕역 홍대입구역 경의중앙선'},
+  ] : dayIndex===4 ? [
+    {line:'🟦 AREX 機場鐵路普通列車',color:'#1689b8',route:'弘大入口站 → 仁川機場第 1 航廈（直達）',detail:'不需轉乘，車程約 53 分鐘。醫美診所地址尚未確認，因此目前先列出弘大入口站至仁川機場 T1 的路線；診所至車站的路線待地址確定後補上。',query:'홍대입구역 인천공항1터미널역 공항철도'},
+  ] : [];
+  if(!routes.length)return null;
+  return <section className="timeline-section" style={{marginTop:18}}>
+    <h3>地鐵路線</h3>
+    <p style={{fontSize:11,color:'#777780',lineHeight:1.7,margin:'0 0 12px'}}>以弘大入口站 9 號出口附近住宿為起點。乘車時間為路線估算，未包含候車及站內步行；出發前可點擊 NAVER 地圖確認當日路線。</p>
+    {routes.map((item,index)=><TransitRouteRow key={dayIndex+'-'+index} item={item}/>)}
+  </section>;
+}
+
 function ItineraryPage() {
   const [selected,setSelected]=useState(0);
   const day=dayPlans[selected];
@@ -242,7 +278,7 @@ function ItineraryPage() {
     {selected===0&&<div className="arrival-strip"><div><span className="eyebrow">AIRPORT TRANSFER</span><strong>仁川機場 → 弘大入口站</strong><p>AREX 普通列車（各站停靠）搭乘方式與路線教學。</p></div><a href="http://xhslink.com/o/1FRCB4RfVuW" target="_blank" rel="noreferrer">查看 AREX 搭乘教學 <ExternalLink size={13}/></a></div>}
     {selected===4&&<div className="arrival-strip"><div><span className="eyebrow">AIRPORT TRANSFER</span><strong>弘大入口站 → 仁川機場</strong><p>AREX 普通列車（各站停靠）搭乘方式與路線教學。</p></div><a href="http://xhslink.com/o/6kdmOrX6WKy" target="_blank" rel="noreferrer">查看弘大到機場教學 <ExternalLink size={13}/></a></div>}
     {selected===4&&<details className="checkout-checklist"><summary><span><strong>退房前清單</strong><small>點擊查看</small></span><ChevronDown size={18}/></summary><ul><li>清洗用過的餐具。</li><li>清理垃圾並分類回收（未清理或嚴重髒污將收取 50,000 韓元清潔費）。</li><li>關閉電視、電熱毯等電器，並將電視遙控器放回原位。</li><li>確認房門已上鎖。</li><li>遺留大型物品（例如行李箱）將收取處理費用；設施或物品如有損壞、遺失或故障，可能需要賠償維修或更換費用（即使退房後才發現也一樣），請在退房前告知住宿方。</li></ul></details>}
-    {selected===0&&(<section className="notice-card"><div className="notice-icon"><House size={18}/></div><div style={{flex:1,minWidth:0}}><div className="eyebrow">ACCOMMODATION</div><h2 style={{fontSize:20,margin:"8px 0"}}>入住指南（弘大入口 9 號出口）</h2><p>13:00 後才可提前寄放行李｜16:00 入住｜12/25 12:00 退房</p><a className="outline-link" style={{marginTop:12,borderRadius:10,background:"#fff"}} href="https://kkreaboy-a11y.github.io/hongdaestuido/notime/" target="_blank" rel="noreferrer">查看入住指南 <ExternalLink size={14}/></a></div></section>)}{selected===1?<DayTwoRoute/>:(<section className="timeline-section"><h3>當日安排</h3><ol className="day-timeline">{timelineItems[selected].map(([time,title,detail],i)=><li key={i}><span className="timeline-time">{time}</span><span className="timeline-marker"><span/></span><div className="timeline-content"><strong>{title}</strong>{detail&&<p>{detail}</p>}</div></li>)}</ol></section>)}{selected!==1&&<div className="day-regions"><h3>地區美食與購物選擇</h3>{day.areas.length?day.areas.map(area=><AreaChoices key={area} area={area}/>):<div className="empty-panel compact-empty"><p>當日以醫美與返程為主，診所及療程確認後再補入。</p></div>}</div>}
+    {selected===0&&(<section className="notice-card"><div className="notice-icon"><House size={18}/></div><div style={{flex:1,minWidth:0}}><div className="eyebrow">ACCOMMODATION</div><h2 style={{fontSize:20,margin:"8px 0"}}>入住指南（弘大入口 9 號出口）</h2><p>13:00 後才可提前寄放行李｜16:00 入住｜12/25 12:00 退房</p><a className="outline-link" style={{marginTop:12,borderRadius:10,background:"#fff"}} href="https://kkreaboy-a11y.github.io/hongdaestuido/notime/" target="_blank" rel="noreferrer">查看入住指南 <ExternalLink size={14}/></a></div></section>)}{selected===1?<DayTwoRoute/>:(<><section className="timeline-section"><h3>當日安排</h3><ol className="day-timeline">{timelineItems[selected].map(([time,title,detail],i)=><li key={i}><span className="timeline-time">{time}</span><span className="timeline-marker"><span/></span><div className="timeline-content"><strong>{title}</strong>{detail&&<p>{detail}</p>}</div></li>)}</ol></section><DailyTransitRoutes dayIndex={selected}/></>)}{selected!==1&&<div className="day-regions"><h3>地區美食與購物選擇</h3>{day.areas.length?day.areas.map(area=><AreaChoices key={area} area={area}/>):<div className="empty-panel compact-empty"><p>當日以醫美與返程為主，診所及療程確認後再補入。</p></div>}</div>}
   </>;
 }
 
