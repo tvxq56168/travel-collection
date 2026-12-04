@@ -260,7 +260,7 @@ function DayOneSchedule() {
 
 function DayTwoSchedule() {
   return <ItineraryScheduleShell>
-    <ItineraryStop time="午餐" title="金熟成（김숙성）" detail="弘大熟成豬肉；午餐店家圖片小卡。">
+    <ItineraryStop time="午餐" title="金熟成（김숙성）" detail="弘大熟成豬肉">
       <ItineraryPlaceCards ids={['gim-suk']}/>
     </ItineraryStop>
     <ItineraryStop time="餐後" title="弘大・延南洞商圈逛街購物" detail="全天以步行串接，依店家位置自由安排順序。">
@@ -269,7 +269,7 @@ function DayTwoSchedule() {
       <div style={{margin:'14px 0 8px',fontSize:12,fontWeight:600}}>延南洞店家</div>
       <ItineraryPlaceCards ids={['mandong','little-victory']}/>
     </ItineraryStop>
-    <ItineraryStop time="晚餐" title="一沙鉢居酒屋（한사발포차）" detail="弘大韓式居酒屋；晚餐店家圖片小卡。">
+    <ItineraryStop time="晚餐" title="一沙鉢居酒屋（한사발포차）" detail="弘大韓式居酒屋">
       <ItineraryPlaceCards ids={['hansabal']}/>
     </ItineraryStop>
     <ItineraryStop title="返回住宿" detail="從弘大／延南洞商圈步行返回弘大入口站 9 號出口附近住宿。"/>
