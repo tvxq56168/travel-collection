@@ -211,22 +211,22 @@ const timelineItems: string[][][] = [
 ];
 
 function DayTwoRoute() {
-  const rail=(line:2|6,route:string,transfer=false)=><div style={{borderLeft:'4px solid '+(line===2?'#00A84D':'#CD7C2F'),padding:'9px 14px',margin:'9px 0'}}><strong style={{color:line===2?'#00863D':'#A65B14'}}>{line===2?'🟢':'🟤'} {transfer?'轉乘':''}地鐵 {line} 號線</strong><div style={{marginTop:5}}>{route}</div></div>;
+  const rail=(line:2|6,route:string,transfer=false,detail='',query=route)=><div style={{borderLeft:'4px solid '+(line===2?'#00A84D':'#CD7C2F'),padding:'9px 14px',margin:'9px 0',background:'#fff'}}><strong style={{color:line===2?'#00863D':'#A65B14'}}>{line===2?'🟢':'🟤'} {transfer?'轉乘':''}地鐵 {line} 號線</strong><div style={{marginTop:5,lineHeight:1.65}}>{route}</div>{detail&&<small style={{display:'block',marginTop:5,color:'#777780',lineHeight:1.6}}>{detail}</small>}<a href={naverSearch(query)} target="_blank" rel="noreferrer" style={{display:'inline-flex',marginTop:6,fontSize:10,color:'#51515b'}}>NAVER 地圖 <ArrowUpRight size={12}/></a></div>;
   const stop=(title:string,detail:string,children?:React.ReactNode)=><div style={{padding:'16px 0',borderBottom:'1px solid #dfe4df'}}><strong style={{fontSize:17}}>{title}</strong><p style={{margin:'6px 0',lineHeight:1.7}}>{detail}</p>{children}</div>;
   const choice=(id:string)=>{const p=places.find(p=>p.id===id);return p?<StoreChoice key={id} place={p}/>:null;};
   return <section className="timeline-section"><h3>當日安排</h3><div style={{padding:'4px 0',lineHeight:1.6}}>
     {stop('住宿出發','弘大入口站 9 號入口')}
-    {rail(2,'弘大入口站 → 合井站（1站）')}
-    {rail(6,'合井站 → 望遠站（1站）',true)}
-    {stop('① 望遠市場（망원시장）','🚇 望遠站 2 號出口｜市場小吃、自由逛街、購物。',<><h4 style={{margin:'14px 0 10px'}}>望遠市場收藏美食</h4><div className="choice-grid">{places.filter(p=>p.area==='望遠市場'&&p.category==='food'&&p.id!=='mangwon-market').map(p=><StoreChoice key={p.id} place={p}/>)}</div></> )}
-    {rail(6,'望遠站 → 合井站（1站）')}
-    {rail(2,'合井站 → 弘大入口站 → 新村站（2站）',true)}
+    {rail(2,'弘大入口站 → 合井站（1站）',false,'往合井／堂山方向｜乘車約 2–3 分鐘','홍대입구역 합정역')}
+    {rail(6,'合井站 → 望遠站（1站）',true,'於合井站轉乘 6 號線，往鷹岩方向｜乘車約 2–3 分鐘；站內轉乘步行約 3 分鐘','합정역 망원역')}
+    {stop('① 望遠市場（망원시장）','🚇 望遠站 2 號出口｜出站步行約 5 分鐘到市場；市場小吃、自由逛街、購物。',<><h4 style={{margin:'14px 0 10px'}}>望遠市場收藏美食</h4><div className="choice-grid">{places.filter(p=>p.area==='望遠市場'&&p.category==='food'&&p.id!=='mangwon-market').map(p=><StoreChoice key={p.id} place={p}/>)}</div></> )}
+    {rail(6,'望遠站 → 合井站（1站）',false,'往新內方向｜乘車約 2–3 分鐘','망원역 합정역')}
+    {rail(2,'合井站 → 弘大入口站 → 新村站（2站）',true,'於合井站轉乘 2 號線，經弘大入口站前往新村｜乘車約 4–5 分鐘；站內轉乘步行約 3 分鐘','합정역 홍대입구역 신촌역')}
     {stop('② 新村商圈（신촌）','🚇 新村站 2、3 號出口｜自由逛街、購物。',<div className="choice-grid">{choice('daiso-sinchon')}</div>)}
     {stop('③ 晚餐（二選一）','選項 A：善良烤腸｜選項 B：新村辣燉牛排骨',<div className="choice-grid">{choice('gopchang')}{choice('sosin')}</div>)}
     <p style={{margin:'12px 0'}}>🚶 吃飽後步行前往 E-Mart</p>
     {stop('④ E-Mart 新村店（이마트 신촌점）','🚇 新村站 7、8 號出口附近｜採買零食、食品、伴手禮。',<div className="choice-grid">{choice('emart')}</div>)}
     {stop('⑤ ACE Mart 新村（에이스마트）','🚇 新村站 8 號出口約 218 公尺｜水果、草莓採買；貼文參考價 ₩2,980／盒，依當日標價。',<div className="choice-grid">{choice('ace-mart-sinchon')}</div>)}
-    {rail(2,'新村站 → 弘大入口站（1站）')}
+    {rail(2,'新村站 → 弘大入口站（1站）',false,'往弘大入口方向｜乘車約 2 分鐘','신촌역 홍대입구역')}
     {stop('⑥ 返回住宿','🚇 弘大入口站 9 號出口｜放置購物戰利品、休息。')}
     <p style={{marginTop:12}}>全天不限制時間；若還有體力，再自由安排弘大周邊活動。</p>
   </div></section>;
