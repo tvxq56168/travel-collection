@@ -86,11 +86,11 @@ const places: Place[] = placeRecords.map(place => ({ ...place, ...storeAudit[pla
 
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
 const dayPlans = [
-  {date:'12/21',weekday:'一',title:'抵達首爾・弘大與延南洞',areas:['弘大','延南洞'],summary:'抵達仁川機場後，搭乘 AREX 普通列車前往弘大入口站，先寄放行李、換匯，再安排午餐與弘大、延南洞購物。',focus:'抵達日保留彈性；若提早抵達，可先換匯再寄放行李，晚餐依餓的時間自由選擇。'},
-  {date:'12/22',weekday:'二',title:'望遠市場・新村・弘大',areas:['望遠市場','新村','弘大'],summary:'望遠市場 → 新村商圈 → 晚餐（二選一）→ E-Mart → ACE Mart → 住宿。',focus:'自由行程，不設定固定時間。'},
-  {date:'12/23',weekday:'三',title:'高速巴士地下街・東大門',areas:['高速巴士地下街','東大門'],summary:'高速巴士地下街 GOTO MALL、東大門。',focus:'詳細時間及餐廳待安排。'},
-  {date:'12/24',weekday:'四',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞、孔德。',focus:'詳細時間及餐廳待安排。'},
-  {date:'12/25',weekday:'五',title:'醫美・返台',areas:[],summary:'最後一天安排醫美，之後前往仁川機場搭乘 BR159。',focus:'醫美療程與搭機間隔需依診所及醫師指示確認。'},
+  {date:'12/21',weekday:'一',title:'抵達首爾・新村',areas:['新村','弘大'],summary:'仁川機場 → 弘大入口站 → 住宿寄放行李 → MONEY BOX 換匯 → 新村商圈 → 返回弘大。',focus:'午餐安排善良烤腸、晚餐安排新村辣燉牛排骨；餐後採買 E-Mart 與 ACE Mart。'},
+  {date:'12/22',weekday:'二',title:'弘大・延南洞',areas:['弘大','延南洞'],summary:'午餐金熟成 → 弘大、延南洞逛街購物 → 晚餐一沙鉢居酒屋。',focus:'以步行串接弘大與延南洞店家，不另外安排地鐵。'},
+  {date:'12/23',weekday:'三',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞午餐 JOJO 蛤蜊刀削麵 → 聖水商圈購物 → 孔德晚餐麻浦元祖人蔘雞湯 → 返回弘大。',focus:'弘大入口站出發，聖水洞與孔德之間搭乘地鐵轉乘。'},
+  {date:'12/24',weekday:'四',title:'醫美・高速巴士地下街・東大門',areas:['弘大','高速巴士地下街','東大門'],summary:'12:30 弘大醫美診所 → 午餐李家小章魚 → GOTO MALL → 東大門購物 → 晚餐孔陵一隻雞 → 返回弘大。',focus:'醫美療程預計 2～3 小時；診所位於弘大，診所與李家小章魚之間步行即可。'},
+  {date:'12/25',weekday:'五',title:'退房・望遠市場・返台',areas:['望遠市場'],summary:'12:00 退房並寄放行李 → 望遠市場 → 15:45 返回弘大領行李 → AREX 前往仁川機場 T1。',focus:'長榮 BR159 於 19:45 起飛，預計約 16:40 抵達仁川機場。'},
 ];
 
 const naverSearch = (query: string) => 'https://map.naver.com/p/search/' + encodeURIComponent(query);
@@ -202,83 +202,156 @@ function AreaChoices({area}:{area:string}) {
   </section>;
 }
 
-const timelineItems: string[][][] = [
- [['10:30','抵達仁川機場','入境、領取行李'],['12:30–13:00','抵達弘大入口站','搭乘 AREX 普通列車（各站停靠），直達弘大入口站'],['13:00','住宿寄放行李','住宿從 13:00 起才開放提前寄放行李。如果提早抵達，可以先前往 MONEY BOX 延南洞店換匯並寄放行李（每件行李 4 小時 ₩5,000），寄放滿 4 小時後，再取回行李前往住宿寄放。'],['13:30','MONEY BOX 延南洞店（弘大入口站 3 號出口）','兌換韓幣。'],['14:00','午餐','從收藏店家選擇'],['吃完飯','弘大、延南洞購物',''],['肚子餓隨時','晚餐','從收藏店家選擇']],
- [['時間待定','望遠市場','自由活動'],['時間待定','新村','自由活動'],['時間待定','弘大','自由活動']],
- [['時間待定','高速巴士地下街','購物'],['時間待定','東大門','美食及購物']],
- [['時間待定','聖水洞','美食及購物'],['時間待定','孔德','美食及購物']],
- [['12:00 前','住宿退房','行李安排'],['時間待定','醫美','預約待確認'],['時間待定','前往仁川機場','依療程時間安排'],['19:45','仁川機場出發','BR159'],['21:40','抵達桃園機場','旅程結束']]
-];
 
-function DayTwoRoute() {
-  const rail=(line:2|6,route:string,transfer=false,detail='',query=route)=><div style={{borderLeft:'4px solid '+(line===2?'#00A84D':'#CD7C2F'),padding:'9px 14px',margin:'9px 0',background:'#fff'}}><strong style={{color:line===2?'#00863D':'#A65B14'}}>{line===2?'🟢':'🟤'} {transfer?'轉乘':''}地鐵 {line} 號線</strong><div style={{marginTop:5,lineHeight:1.65}}>{route}</div>{detail&&<small style={{display:'block',marginTop:5,color:'#777780',lineHeight:1.6}}>{detail}</small>}<a href={naverSearch(query)} target="_blank" rel="noreferrer" style={{display:'inline-flex',marginTop:6,fontSize:10,color:'#51515b'}}>NAVER 地圖 <ArrowUpRight size={12}/></a></div>;
-  const stop=(title:string,detail:string,children?:React.ReactNode)=><div style={{padding:'16px 0',borderBottom:'1px solid #dfe4df'}}><strong style={{fontSize:17}}>{title}</strong><p style={{margin:'6px 0',lineHeight:1.7}}>{detail}</p>{children}</div>;
-  const choice=(id:string)=>{const p=places.find(p=>p.id===id);return p?<StoreChoice key={id} place={p}/>:null;};
-  return <section className="timeline-section"><h3>當日安排</h3><div style={{padding:'4px 0',lineHeight:1.6}}>
-    {stop('住宿出發','弘大入口站 9 號出口')}
-    {rail(2,'弘大入口站 → 合井站（1站）',false,'往合井／堂山方向｜乘車約 2–3 分鐘','홍대입구역 합정역')}
-    {rail(6,'合井站 → 望遠站（1站）',true,'於合井站轉乘 6 號線，往鷹岩方向｜乘車約 2–3 分鐘；站內轉乘步行約 3 分鐘','합정역 망원역')}
-    {stop('① 望遠市場（망원시장）','🚇 望遠站 2 號出口｜出站步行約 5 分鐘到市場；市場小吃、自由逛街、購物。',<><h4 style={{margin:'14px 0 10px'}}>望遠市場收藏美食</h4><div className="choice-grid">{places.filter(p=>p.area==='望遠市場'&&p.category==='food'&&p.id!=='mangwon-market').map(p=><StoreChoice key={p.id} place={p}/>)}</div></> )}
-    {rail(6,'望遠站 → 合井站（1站）',false,'往新內方向｜乘車約 2–3 分鐘','망원역 합정역')}
-    {rail(2,'合井站 → 弘大入口站 → 新村站（2站）',true,'於合井站轉乘 2 號線，經弘大入口站前往新村｜乘車約 4–5 分鐘；站內轉乘步行約 3 分鐘','합정역 홍대입구역 신촌역')}
-    {stop('② 新村商圈（신촌）','🚇 新村站 2、3 號出口｜自由逛街、購物。',<div className="choice-grid">{choice('daiso-sinchon')}</div>)}
-    {stop('③ 晚餐（二選一）','選項 A：善良烤腸｜選項 B：新村辣燉牛排骨',<div className="choice-grid">{choice('gopchang')}{choice('sosin')}</div>)}
-    <p style={{margin:'12px 0'}}>🚶 吃飽後步行前往 E-Mart</p>
-    {stop('④ E-Mart 新村店（이마트 신촌점）','🚇 新村站 7、8 號出口附近｜採買零食、食品、伴手禮。',<div className="choice-grid">{choice('emart')}</div>)}
-    {stop('⑤ ACE Mart 新村（에이스마트）','🚇 新村站 8 號出口約 218 公尺｜水果、草莓採買；貼文參考價 ₩2,980／盒，依當日標價。',<div className="choice-grid">{choice('ace-mart-sinchon')}</div>)}
-    {rail(2,'新村站 → 弘大入口站（1站）',false,'往弘大入口方向｜乘車約 2 分鐘','신촌역 홍대입구역')}
-    {stop('⑥ 返回住宿','🚇 弘大入口站 9 號出口｜放置購物戰利品、休息。')}
-    <p style={{marginTop:12}}>全天不限制時間；若還有體力，再自由安排弘大周邊活動。</p>
-  </div></section>;
-}
-
-
-type TransitRouteInfo = { line:string; color:string; route:string; detail:string; query:string; };
-function TransitRouteRow({item}:{item:TransitRouteInfo}) {
-  return <div style={{borderLeft:'4px solid '+item.color,padding:'10px 14px',margin:'10px 0',background:'#fff'}}>
-    <strong style={{fontSize:13,color:item.color}}>{item.line}</strong>
-    <div style={{marginTop:5,fontSize:14,lineHeight:1.7}}>{item.route}</div>
-    <p style={{margin:'5px 0 0',fontSize:11,color:'#777780',lineHeight:1.7}}>{item.detail}</p>
-    <a href={naverSearch(item.query)} target="_blank" rel="noreferrer" style={{display:'inline-flex',alignItems:'center',gap:4,marginTop:7,fontSize:10,color:'#51515b'}}>NAVER 地圖 <ArrowUpRight size={12}/></a>
+type ItineraryStopProps = {time?:string;title:string;detail?:string;children?:React.ReactNode};
+function ItineraryStop({time,title,detail,children}:ItineraryStopProps) {
+  return <div style={{padding:'13px 0',borderBottom:'1px solid #dfe4df'}}>
+    {time&&<div style={{fontSize:11,color:'#858b84',marginBottom:4}}>{time}</div>}
+    <strong style={{fontSize:16}}>{title}</strong>
+    {detail&&<p style={{margin:'6px 0 0',lineHeight:1.7}}>{detail}</p>}
+    {children&&<div style={{marginTop:10}}>{children}</div>}
   </div>;
 }
-function DailyTransitRoutes({dayIndex}:{dayIndex:number}) {
-  const routes:TransitRouteInfo[] = dayIndex===0 ? [
-    {line:'🟦 AREX 機場鐵路普通列車',color:'#1689b8',route:'仁川機場第 1 航廈 → 弘大入口站（直達）',detail:'不需轉乘，車程約 53–60 分鐘。弘大入口站 3 號出口可前往 MONEY BOX 延南洞店；住宿位於 9 號出口方向。',query:'인천공항1터미널역 홍대입구역 공항철도'},
-  ] : dayIndex===2 ? [
-    {line:'🟢 地鐵 2 號線',color:'#00863D',route:'弘大入口站 → 堂山站（2 站）',detail:'從住宿步行至弘大入口站 9 號出口方向進站；搭乘 2 號線至堂山站，車程約 5–6 分鐘。',query:'홍대입구역 당산역 지하철 2호선'},
-    {line:'🟡 轉乘地鐵 9 號線急行',color:'#9b8744',route:'堂山站 → 高速巴士客運站（急行約 4 站）',detail:'於堂山站轉乘 9 號線急行，往新論峴／中央報勳醫院方向；車程約 15 分鐘，含轉乘及候車全程約 30 分鐘。',query:'당산역 고속터미널역 9호선 급행'},
-    {line:'🚶 步行',color:'#777780',route:'高速巴士客運站 8-1 號出口 → GOTO MALL',detail:'GOTO MALL 位於地下街，從 8-1 號出口方向前往。',query:'고투몰 고속터미널역 8-1번 출구'},
-    {line:'🟠 地鐵 3 號線',color:'#e87520',route:'高速巴士客運站 → 忠武路站（8 站）',detail:'搭乘 3 號線至忠武路站，車程約 18 分鐘。',query:'고속터미널역 충무로역 지하철 3호선'},
-    {line:'🔵 轉乘地鐵 4 號線',color:'#168cc5',route:'忠武路站 → 東大門歷史文化公園站（1 站）',detail:'於忠武路站轉乘 4 號線，1 站抵達。apM PLACE 本館由 14 號出口步行約 3 分鐘；dundun 東大門由 11、12 號出口前往。',query:'충무로역 동대문역사문화공원역 4호선'},
-    {line:'🟢 地鐵 2 號線',color:'#00863D',route:'東大門歷史文化公園站 → 弘大入口站（9 站）',detail:'搭乘 2 號線直達，不需轉乘；車程約 20 分鐘。回住宿由弘大入口站 9 號出口方向步行。',query:'동대문역사문화공원역 홍대입구역 2호선'},
-  ] : dayIndex===3 ? [
-    {line:'🟢 地鐵 2 號線',color:'#00863D',route:'弘大入口站 → 聖水站（15 站）',detail:'2 號線直達，不需轉乘；車程約 27 分鐘。聖水站 3 號出口適合前往延武場街，4 號出口前往 Olive Young N 聖水，2 號出口可往 Cafe Onion。',query:'홍대입구역 성수역 2호선'},
-    {line:'🟢 地鐵 2 號線',color:'#00863D',route:'聖水站 → 王十里站（2 站）',detail:'搭乘 2 號線至王十里站，車程約 6 分鐘。',query:'성수역 왕십리역 2호선'},
-    {line:'🟣 轉乘地鐵 5 號線',color:'#8b69a8',route:'王十里站 → 孔德站',detail:'於王十里站轉乘 5 號線，往방화方向；車程約 19 分鐘，聖水至孔德全程約 28 分鐘。',query:'왕십리역 공덕역 5호선'},
-    {line:'🟩 京義・中央線',color:'#55a88b',route:'孔德站 → 弘大入口站（直達 1 站）',detail:'搭乘京義・中央線，不需轉乘；車程約 3–5 分鐘，再由弘大入口站 9 號出口方向步行回住宿。',query:'공덕역 홍대입구역 경의중앙선'},
-  ] : dayIndex===4 ? [
-    {line:'🟦 AREX 機場鐵路普通列車',color:'#1689b8',route:'弘大入口站 → 仁川機場第 1 航廈（直達）',detail:'不需轉乘，車程約 53 分鐘。醫美診所地址尚未確認，因此目前先列出弘大入口站至仁川機場 T1 的路線；診所至車站的路線待地址確定後補上。',query:'홍대입구역 인천공항1터미널역 공항철도'},
-  ] : [];
-  if(!routes.length)return null;
-  return <section className="timeline-section" style={{marginTop:18}}>
-    <h3>地鐵路線</h3>
-    <p style={{fontSize:11,color:'#777780',lineHeight:1.7,margin:'0 0 12px'}}>以弘大入口站 9 號出口附近住宿為起點。乘車時間為路線估算，未包含候車及站內步行；出發前可點擊 NAVER 地圖確認當日路線。</p>
-    {routes.map((item,index)=><TransitRouteRow key={dayIndex+'-'+index} item={item}/>)}
-  </section>;
+function InlineRoute({label,route,query}:{label:string;route:string;query:string}) {
+  return <div style={{display:'flex',alignItems:'baseline',flexWrap:'wrap',gap:'4px 8px',padding:'7px 0 7px 12px',margin:'3px 0 3px 4px',borderLeft:'2px solid #d8ded8',fontSize:13,lineHeight:1.7}}>
+    <span>{label} {route}</span>
+    <a href={naverSearch(query)} target="_blank" rel="noreferrer" style={{fontSize:10,color:'#777780',whiteSpace:'nowrap'}}>NAVER 地圖 <ArrowUpRight size={11}/></a>
+  </div>;
+}
+function ItineraryPlaceCards({ids}:{ids:string[]}) {
+  const selectedPlaces=ids.map(id=>places.find(place=>place.id===id)).filter((place):place is Place=>Boolean(place));
+  if(!selectedPlaces.length)return null;
+  return <div className="choice-grid">{selectedPlaces.map(place=><StoreChoice key={place.id} place={place}/>)}</div>;
+}
+function ItineraryScheduleShell({children}:{children:React.ReactNode}) {
+  return <section className="timeline-section"><h3>當日安排</h3><div style={{padding:'4px 0',lineHeight:1.6}}>{children}</div></section>;
+}
+
+function DayOneSchedule() {
+  return <ItineraryScheduleShell>
+    <ItineraryStop time="10:30" title="抵達仁川機場" detail="入境、領取行李。"/>
+    <InlineRoute label="🟣 AREX 普通列車" route="仁川機場 T1 → 弘大入口站（直達，約 52～55 分鐘）" query="인천공항1터미널역 홍대입구역 공항철도"/>
+    <ItineraryStop time="12:30–13:00" title="抵達弘大入口站" detail="搭乘 AREX 普通列車（各站停靠），直達弘大入口站。"/>
+    <ItineraryStop time="13:00" title="住宿寄放行李" detail="住宿從 13:00 起開放提前寄放行李。若提早抵達或住宿尚未能寄放，可先到 MONEY BOX 延南洞店換匯及寄放行李，每件 4 小時 ₩5,000。"/>
+    <ItineraryStop time="13:30" title="MONEY BOX 延南洞店（弘大入口站 3 號出口）" detail="兌換韓幣；完成後步行返回弘大入口站搭乘地鐵。" >
+      <ItineraryPlaceCards ids={['moneybox-yeonnam']}/>
+    </ItineraryStop>
+    <InlineRoute label="🟢 地鐵 2 號線" route="弘大入口站 → 新村站（1站）" query="홍대입구역 신촌역 지하철 2호선"/>
+    <ItineraryStop title="新村商圈（신촌）" detail="新村站 2、3 號出口｜自由逛街、購物。">
+      <ItineraryPlaceCards ids={['daiso-sinchon']}/>
+    </ItineraryStop>
+    <ItineraryStop title="午餐：善良烤腸（착한곱창）" detail="店家小卡已加入。提醒：目前網站原有營業資料標示週一 16:00 開門，若營業時間沒有變動，這餐需安排為較晚午餐，出發前請再確認。">
+      <ItineraryPlaceCards ids={['gopchang']}/>
+    </ItineraryStop>
+    <ItineraryStop title="新村商圈逛街" detail="自由逛街、購物。"/>
+    <ItineraryStop title="晚餐：新村辣燉牛排骨（소신이쏘）" detail="店家資料標示 15:00–17:00 午休，建議 17:00 後用餐。">
+      <ItineraryPlaceCards ids={['sosin']}/>
+    </ItineraryStop>
+    <ItineraryStop title="E-Mart 新村店（이마트 신촌점）" detail="新村站 7、8 號出口附近｜採買零食、食品、伴手禮。">
+      <ItineraryPlaceCards ids={['emart']}/>
+    </ItineraryStop>
+    <ItineraryStop title="ACE Mart 新村（에이스마트）" detail="新村站 8 號出口約 218 公尺｜水果、草莓採買；貼文參考價 ₩2,980／盒，依當日標價。">
+      <ItineraryPlaceCards ids={['ace-mart-sinchon']}/>
+    </ItineraryStop>
+    <InlineRoute label="🟢 地鐵 2 號線" route="新村站 → 弘大入口站（1站）" query="신촌역 홍대입구역 지하철 2호선"/>
+    <ItineraryStop title="返回住宿" detail="弘大入口站 9 號出口｜放置購物戰利品、休息。"/>
+  </ItineraryScheduleShell>;
+}
+
+function DayTwoSchedule() {
+  return <ItineraryScheduleShell>
+    <ItineraryStop time="午餐" title="金熟成（김숙성）" detail="弘大熟成豬肉；午餐店家圖片小卡。">
+      <ItineraryPlaceCards ids={['gim-suk']}/>
+    </ItineraryStop>
+    <ItineraryStop time="餐後" title="弘大・延南洞商圈逛街購物" detail="全天以步行串接，依店家位置自由安排順序。">
+      <div style={{marginBottom:8,fontSize:12,fontWeight:600}}>弘大店家</div>
+      <ItineraryPlaceCards ids={['loofon','koclo','chimney','hemeko-hongdae','musinsa-hd']}/>
+      <div style={{margin:'14px 0 8px',fontSize:12,fontWeight:600}}>延南洞店家</div>
+      <ItineraryPlaceCards ids={['mandong','little-victory']}/>
+    </ItineraryStop>
+    <ItineraryStop time="晚餐" title="一沙鉢居酒屋（한사발포차）" detail="弘大韓式居酒屋；晚餐店家圖片小卡。">
+      <ItineraryPlaceCards ids={['hansabal']}/>
+    </ItineraryStop>
+    <ItineraryStop title="返回住宿" detail="從弘大／延南洞商圈步行返回弘大入口站 9 號出口附近住宿。"/>
+  </ItineraryScheduleShell>;
+}
+
+function DayThreeSchedule() {
+  return <ItineraryScheduleShell>
+    <InlineRoute label="🟢 地鐵 2 號線" route="弘大入口站 → 聖水站（15站，直達）" query="홍대입구역 성수역 지하철 2호선"/>
+    <ItineraryStop time="午餐" title="JOJO 蛤蜊刀削麵（조조칼국수）" detail="聖水站 2 號出口方向，步行前往用餐。">
+      <ItineraryPlaceCards ids={['jojo']}/>
+    </ItineraryStop>
+    <ItineraryStop title="聖水商圈逛街購物" detail="聖水洞店家以步行串接；MUSINSA 大林倉庫收藏項目以目前已核實的 MUSINSA Store 聖水資料呈現。">
+      <ItineraryPlaceCards ids={['standard','onion','butty','olive-n','hetras-seongsu','loe-seongsu','chaakan','musinsa-daelim','musinsa-mega','nyunyu']}/>
+    </ItineraryStop>
+    <InlineRoute label="🟢 地鐵 2 號線" route="聖水站 → 王十里站（2站）" query="성수역 왕십리역 지하철 2호선"/>
+    <InlineRoute label="🟣 轉乘地鐵 5 號線" route="王十里站 → 孔德站（11站）" query="왕십리역 공덕역 지하철 5호선"/>
+    <ItineraryStop time="晚餐" title="麻浦元祖人蔘雞湯（마포원조삼계탕）" detail="抵達孔德站後步行前往，約 6 分鐘；店家也鄰近 5 號線麻浦站 3 號出口。">
+      <ItineraryPlaceCards ids={['mapo-samgyetang']}/>
+    </ItineraryStop>
+    <InlineRoute label="🟣 AREX 普通列車" route="孔德站 → 弘大入口站（1站）" query="공덕역 홍대입구역 공항철도"/>
+    <ItineraryStop title="返回住宿" detail="弘大入口站 9 號出口方向步行返回住宿。"/>
+  </ItineraryScheduleShell>;
+}
+
+function DayFourSchedule() {
+  return <ItineraryScheduleShell>
+    <ItineraryStop time="12:30" title="抵達弘大醫美診所" detail="診所位於弘大商圈；諮詢、敷麻及醫美療程，預計 2～3 小時。從住宿步行前往，不需搭地鐵。"/>
+    <ItineraryStop time="療程結束後・午餐" title="李家小章魚（이가네쭈꾸미）" detail="弘大店；診所與餐廳都在弘大商圈，步行前往即可。">
+      <ItineraryPlaceCards ids={['iga']}/>
+    </ItineraryStop>
+    <InlineRoute label="🟢 地鐵 2 號線" route="弘大入口站 → 堂山站（2站）" query="홍대입구역 당산역 지하철 2호선"/>
+    <InlineRoute label="🟡 轉乘地鐵 9 號線急行" route="堂山站 → 高速巴士客運站（4站）" query="당산역 고속터미널역 9호선 급행"/>
+    <ItineraryStop title="高速巴士地下街 GOTO MALL" detail="高速巴士客運站 8-1 號出口方向｜地下街自由購物。">
+      <ItineraryPlaceCards ids={['goto']}/>
+    </ItineraryStop>
+    <InlineRoute label="🟠 地鐵 3 號線" route="高速巴士客運站 → 忠武路站（8站）" query="고속터미널역 충무로역 지하철 3호선"/>
+    <InlineRoute label="🔷 轉乘地鐵 4 號線" route="忠武路站 → 東大門歷史文化公園站（1站）" query="충무로역 동대문역사문화공원역 지하철 4호선"/>
+    <ItineraryStop title="東大門（동대문）購物" detail="apM PLACE 本館由東大門歷史文化公園站 14 號出口方向前往；dundun、DOOTA 與周邊商場依步行動線逛街。">
+      <ItineraryPlaceCards ids={['dundun','apm','olive-young-doota','hyundai-city-outlet']}/>
+      <p style={{fontSize:12,margin:'10px 0 0',lineHeight:1.7}}>其他已收藏店家：LOWKET、BEIDELLI、LOE、HETRAS、CHAAKAN。</p>
+    </ItineraryStop>
+    <ItineraryStop time="晚餐" title="孔陵一隻雞（공릉닭한마리）" detail="東大門雞一條街用餐；店家圖片小卡。">
+      <ItineraryPlaceCards ids={['gongneung']}/>
+    </ItineraryStop>
+    <InlineRoute label="🚶 步行" route="孔陵一隻雞 → 鐘路五街站 5 號出口" query="공릉닭한마리 종로5가역 5번출구"/>
+    <InlineRoute label="🔵 地鐵 1 號線" route="鐘路五街站 → 首爾站（4站）" query="종로5가역 서울역 지하철 1호선"/>
+    <InlineRoute label="🟣 AREX 普通列車" route="首爾站 → 弘大入口站（2站）" query="서울역 홍대입구역 공항철도"/>
+    <ItineraryStop title="返回住宿" detail="弘大入口站 9 號出口方向步行返回住宿。"/>
+  </ItineraryScheduleShell>;
+}
+
+function DayFiveSchedule() {
+  const marketPlaces=places.filter(place=>place.area==='望遠市場'&&place.category==='food'&&place.id!=='mangwon-market');
+  return <ItineraryScheduleShell>
+    <ItineraryStop time="12:00" title="住宿退房、倒垃圾並寄放行李" detail="完成退房清單，行李寄放住宿。"/>
+    <InlineRoute label="🟢 地鐵 2 號線" route="弘大入口站 → 合井站（1站）" query="홍대입구역 합정역 지하철 2호선"/>
+    <InlineRoute label="🟤 轉乘地鐵 6 號線" route="合井站 → 望遠站（1站）" query="합정역 망원역 지하철 6호선"/>
+    <ItineraryStop time="12:30" title="望遠市場（망원시장）" detail="望遠站 2 號出口｜出站步行前往市場；市場小吃、自由逛街、購物。">
+      <div className="choice-grid">{marketPlaces.map(place=><StoreChoice key={place.id} place={place}/>)}</div>
+    </ItineraryStop>
+    <InlineRoute label="🟤 地鐵 6 號線" route="望遠站 → 合井站（1站）" query="망원역 합정역 지하철 6호선"/>
+    <InlineRoute label="🟢 轉乘地鐵 2 號線" route="合井站 → 弘大入口站（1站）" query="합정역 홍대입구역 지하철 2호선"/>
+    <ItineraryStop time="15:45" title="抵達弘大入口站、領取行李" detail="回住宿領取行李，再前往 AREX 機場快線月台。"/>
+    <InlineRoute label="🟣 AREX 普通列車" route="弘大入口站 → 仁川機場 T1（直達，約 52～55 分鐘）" query="홍대입구역 인천공항1터미널역 공항철도"/>
+    <ItineraryStop time="約 16:40" title="抵達仁川機場 T1" detail="距離 19:45 長榮 BR159 起飛約 3 小時 5 分鐘。"/>
+    <ItineraryStop time="19:45" title="長榮 BR159 起飛返台" detail="仁川機場 T1 → 桃園機場，預計 21:40 抵達。"/>
+  </ItineraryScheduleShell>;
 }
 
 function ItineraryPage() {
   const [selected,setSelected]=useState(0);
   const day=dayPlans[selected];
   return <>
-    <PageHeading eyebrow="DAY BY DAY" title="每日行程" description="依日期查看每天安排；美食與購物分開呈現，當天依照喜好自由選擇。"/>
+    <PageHeading eyebrow="DAY BY DAY" title="每日行程" description="依日期查看每天安排；美食與購物店家圖片小卡直接放在每日行程中，地鐵路線穿插在目的地之間。"/>
     <div className="itinerary-tabs">{dayPlans.map((d,i)=><button key={d.date} className={selected===i?'day-tab selected':'day-tab'} onClick={()=>setSelected(i)}><small>DAY 0{i+1}</small><strong>{d.date}</strong><span>週{d.weekday}</span></button>)}</div>
     <section className="day-intro"><span className="eyebrow">DAY 0{selected+1} / {day.date} · 2026</span><h2>{day.title}</h2><p>{day.summary}</p><span className="draft-note">{day.focus}</span></section>
     {selected===0&&<div className="arrival-strip"><div><span className="eyebrow">AIRPORT TRANSFER</span><strong>仁川機場 → 弘大入口站</strong><p>AREX 普通列車（各站停靠）搭乘方式與路線教學。</p></div><a href="http://xhslink.com/o/1FRCB4RfVuW" target="_blank" rel="noreferrer">查看 AREX 搭乘教學 <ExternalLink size={13}/></a></div>}
     {selected===4&&<div className="arrival-strip"><div><span className="eyebrow">AIRPORT TRANSFER</span><strong>弘大入口站 → 仁川機場</strong><p>AREX 普通列車（各站停靠）搭乘方式與路線教學。</p></div><a href="http://xhslink.com/o/6kdmOrX6WKy" target="_blank" rel="noreferrer">查看弘大到機場教學 <ExternalLink size={13}/></a></div>}
     {selected===4&&<details className="checkout-checklist"><summary><span><strong>退房前清單</strong><small>點擊查看</small></span><ChevronDown size={18}/></summary><ul><li>清洗用過的餐具。</li><li>清理垃圾並分類回收（未清理或嚴重髒污將收取 50,000 韓元清潔費）。</li><li>關閉電視、電熱毯等電器，並將電視遙控器放回原位。</li><li>確認房門已上鎖。</li><li>遺留大型物品（例如行李箱）將收取處理費用；設施或物品如有損壞、遺失或故障，可能需要賠償維修或更換費用（即使退房後才發現也一樣），請在退房前告知住宿方。</li></ul></details>}
-    {selected===0&&(<section className="notice-card"><div className="notice-icon"><House size={18}/></div><div style={{flex:1,minWidth:0}}><div className="eyebrow">ACCOMMODATION</div><h2 style={{fontSize:20,margin:"8px 0"}}>入住指南（弘大入口 9 號出口）</h2><p>13:00 後才可提前寄放行李｜16:00 入住｜12/25 12:00 退房</p><a className="outline-link" style={{marginTop:12,borderRadius:10,background:"#fff"}} href="https://kkreaboy-a11y.github.io/hongdaestuido/notime/" target="_blank" rel="noreferrer">查看入住指南 <ExternalLink size={14}/></a></div></section>)}{selected===1?<DayTwoRoute/>:(<><section className="timeline-section"><h3>當日安排</h3><ol className="day-timeline">{timelineItems[selected].map(([time,title,detail],i)=><li key={i}><span className="timeline-time">{time}</span><span className="timeline-marker"><span/></span><div className="timeline-content"><strong>{title}</strong>{detail&&<p>{detail}</p>}</div></li>)}</ol></section><DailyTransitRoutes dayIndex={selected}/></>)}{selected!==1&&<div className="day-regions"><h3>地區美食與購物選擇</h3>{day.areas.length?day.areas.map(area=><AreaChoices key={area} area={area}/>):<div className="empty-panel compact-empty"><p>當日以醫美與返程為主，診所及療程確認後再補入。</p></div>}</div>}
+    {selected===0&&<section className="notice-card"><div className="notice-icon"><House size={18}/></div><div style={{flex:1,minWidth:0}}><div className="eyebrow">ACCOMMODATION</div><h2 style={{fontSize:20,margin:"8px 0"}}>入住指南（弘大入口 9 號出口）</h2><p>13:00 後才可提前寄放行李｜16:00 入住｜12/25 12:00 退房</p><a className="outline-link" style={{marginTop:12,borderRadius:10,background:"#fff"}} href="https://kkreaboy-a11y.github.io/hongdaestuido/notime/" target="_blank" rel="noreferrer">查看入住指南 <ExternalLink size={14}/></a></div></section>}
+    {selected===0?<DayOneSchedule/>:selected===1?<DayTwoSchedule/>:selected===2?<DayThreeSchedule/>:selected===3?<DayFourSchedule/>:<DayFiveSchedule/>}
   </>;
 }
 
