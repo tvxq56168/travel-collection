@@ -215,7 +215,7 @@ function DayTwoRoute() {
   const stop=(title:string,detail:string,children?:React.ReactNode)=><div style={{padding:'16px 0',borderBottom:'1px solid #dfe4df'}}><strong style={{fontSize:17}}>{title}</strong><p style={{margin:'6px 0',lineHeight:1.7}}>{detail}</p>{children}</div>;
   const choice=(id:string)=>{const p=places.find(p=>p.id===id);return p?<StoreChoice key={id} place={p}/>:null;};
   return <section className="timeline-section"><h3>當日安排</h3><div style={{padding:'4px 0',lineHeight:1.6}}>
-    {stop('住宿出發','弘大入口站 9 號入口')}
+    {stop('住宿出發','弘大入口站 9 號出口')}
     {rail(2,'弘大入口站 → 合井站（1站）',false,'往合井／堂山方向｜乘車約 2–3 分鐘','홍대입구역 합정역')}
     {rail(6,'合井站 → 望遠站（1站）',true,'於合井站轉乘 6 號線，往鷹岩方向｜乘車約 2–3 分鐘；站內轉乘步行約 3 分鐘','합정역 망원역')}
     {stop('① 望遠市場（망원시장）','🚇 望遠站 2 號出口｜出站步行約 5 分鐘到市場；市場小吃、自由逛街、購物。',<><h4 style={{margin:'14px 0 10px'}}>望遠市場收藏美食</h4><div className="choice-grid">{places.filter(p=>p.area==='望遠市場'&&p.category==='food'&&p.id!=='mangwon-market').map(p=><StoreChoice key={p.id} place={p}/>)}</div></> )}
@@ -244,7 +244,7 @@ function TransitRouteRow({item}:{item:TransitRouteInfo}) {
 }
 function DailyTransitRoutes({dayIndex}:{dayIndex:number}) {
   const routes:TransitRouteInfo[] = dayIndex===0 ? [
-    {line:'🟦 AREX 機場鐵路普通列車',color:'#1689b8',route:'仁川機場第 1 航廈 → 弘大入口站（直達）',detail:'不需轉乘，車程約 53–60 分鐘。抵達弘大入口站後，先由 3 號出口前往 MONEY BOX 延南洞店；住宿位於 9 號出口方向。',query:'인천공항1터미널역 홍대입구역 공항철도'},
+    {line:'🟦 AREX 機場鐵路普通列車',color:'#1689b8',route:'仁川機場第 1 航廈 → 弘大入口站（直達）',detail:'不需轉乘，車程約 53–60 分鐘。弘大入口站 3 號出口可前往 MONEY BOX 延南洞店；住宿位於 9 號出口方向。',query:'인천공항1터미널역 홍대입구역 공항철도'},
   ] : dayIndex===2 ? [
     {line:'🟢 地鐵 2 號線',color:'#00863D',route:'弘大入口站 → 堂山站（2 站）',detail:'從住宿步行至弘大入口站 9 號出口方向進站；搭乘 2 號線至堂山站，車程約 5–6 分鐘。',query:'홍대입구역 당산역 지하철 2호선'},
     {line:'🟡 轉乘地鐵 9 號線急行',color:'#9b8744',route:'堂山站 → 高速巴士客運站（急行約 4 站）',detail:'於堂山站轉乘 9 號線急行，往新論峴／中央報勳醫院方向；車程約 15 分鐘，含轉乘及候車全程約 30 分鐘。',query:'당산역 고속터미널역 9호선 급행'},
