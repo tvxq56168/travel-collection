@@ -1492,7 +1492,7 @@
       "grade": "C",
       "confirmed": false,
       "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
-      "url": "https://image.tabling.co.kr/production/menu/d2847cb0-e459-4af6-a9a3-ce5279480ee1.jpg",
+      "url": "/images/hansabal-user.jpg",
       "networkStatus": "HTTP 200 圖片回應",
       "sourceUrl": ""
     },
@@ -1622,7 +1622,7 @@
       "grade": "C",
       "confirmed": false,
       "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
-      "url": "https://place-static.tossplace.com/public/live/PUBLIC/2026-05-31/e98a04be-4f14-4277-96ac-40cb0bffac04",
+      "url": "/images/iga-user.jpg",
       "networkStatus": "HTTP 200 圖片回應",
       "sourceUrl": ""
     },
