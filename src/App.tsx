@@ -258,9 +258,12 @@ function CardPhoto({place,detail=false}:{place:Place;detail?:boolean}) {
   if(audit?.photo.show===false||!src)return <div className="photo-pending" role="img" aria-label={place.name+'照片待補'}><Camera size={24}/><span>實際分店照片待補</span><small>未以其他分店照片替代</small></div>;
   return <Photo src={src} name={place.name}/>;
 }
+function missingStoreAudit(place:Place): import('./data/storeAudit').StoreAudit {
+  return {reviewedAt:'尚未核實',verifiedAt:null,overallGrade:'C',corrections:{},photo:{show:true,grade:'C',confirmed:false,label:'照片待核實',url:place.storeImage||place.itineraryImage||'',sourceUrl:'',networkStatus:'尚未核實'},schedule:{days:Array(7).fill('尚未核實'),grade:'C',closed:'尚未核實',breakTime:'尚未核實',lastOrder:'尚未核實',reference:place.hours||'',notice:'原收藏資訊僅供參考。'},menu:(place.menu||[]).map(m=>({ko:m.ko||'韓文待核實',name:m.name,price:m.price+'（待核實）',grade:'C'})),menuGrade:'C',menuNote:'原收藏參考菜單',priceDate:place.menuUpdated||'尚未核實',products:[],recommendations:[],addressGrade:'C',notes:[],sources:[],pending:['完整資料查證']};
+}
 function PlaceCard({place}:{place:Place}) {
   const [copied,setCopied]=useState(false);
-  const audit=storeAudit[place.id];
+  const audit=storeAudit[place.id] ?? missingStoreAudit(place);
   const copy=async()=>{const text=place.address||place.ko;try{await navigator.clipboard.writeText(text);setCopied(true);window.setTimeout(()=>setCopied(false),1600);}catch{window.prompt('複製韓文地址／店名',text);}};
   const rows=audit.menu.length?audit.menu:audit.products;
   const isMenu=place.category==='food'&&place.id!=='mangwon-market';
