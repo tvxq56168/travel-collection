@@ -964,7 +964,7 @@
   },
   "gim-suk": {
     "reviewedAt": "2026-12-05",
-    "verifiedAt": "2026-12-03",
+    "verifiedAt": "2026-12-05",
     "corrections": {},
     "photo": {
       "show": true,
@@ -985,12 +985,12 @@
         "12:00–翌日02:00",
         "12:00–翌日02:00"
       ],
-      "grade": "C",
-      "closed": "NAVER Place 每週七日均列營業時間；未列固定公休日",
+      "grade": "N",
+      "closed": "每週七日均列營業時間；未列固定公休日",
       "breakTime": "NAVER Place 未提供",
       "lastOrder": "NAVER Place 未提供",
       "reference": "每日 12:00–翌日 02:00（NAVER Place）",
-      "notice": "依使用者提供的 NAVER Place 店家頁營業時間更新；節慶及臨時異動以店家當日公告為準。"
+      "notice": "營業資訊已由使用者透過 NAVER 地圖核實（2026/12/05）。節慶或臨時異動依店家公告。"
     },
     "menu": [
       {
@@ -998,318 +998,317 @@
         "ko": "김숙성 스페셜1",
         "name": "金熟成套餐 1（2cm 厚切豬頸肉 2 人份＋限定熟成肉 250g＋꼬들살 250g）｜代表品項",
         "price": "₩79,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 세트 메뉴",
         "ko": "김숙성 스페셜2",
         "name": "金熟成套餐 2（2cm 厚切豬頸肉 2 人份＋限定熟成肉 250g 聯名組合）｜代表品項",
         "price": "₩56,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 세트 메뉴",
         "ko": "名品김숙성 스페셜",
         "name": "名品金熟成套餐（蝦形肋眼 200g＋낙엽살 200g＋特選豬頸肉 320g＋五花肉 160g＋牛胸肉大醬湯＋醬蟹＋玉米起司＋水芹菜）｜代表品項",
         "price": "₩188,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 한돈 돼지고기",
         "ko": "김숙성 삼겹 (160g)",
         "name": "熟成豬五花肉（160g）｜代表品項",
         "price": "₩17,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 한돈 돼지고기",
         "ko": "김숙성 특목살 (160g)",
         "name": "熟成特選豬頸肉（160g；需以 2 人份點餐）｜代表品項",
         "price": "₩17,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 한돈 돼지고기",
         "ko": "김숙성 가브리살 (150g)",
         "name": "熟成豬背脊特殊部位（150g）",
         "price": "₩19,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 한돈 돼지고기",
         "ko": "김숙성 꼬들살 (150g)",
         "name": "꼬들살（150g；口感Q彈的豬肉特殊部位）",
         "price": "₩19,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 한우 소고기",
         "ko": "김숙성 한우 ++ 미나리 육회",
         "name": "1++ 韓牛水芹菜生牛肉（新品）",
         "price": "₩21,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 한우 소고기",
         "ko": "김숙성 새우등심 (130g)",
         "name": "韓牛蝦形肋眼（130g）",
         "price": "₩49,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 한우 소고기",
         "ko": "김숙성 꽃등심 (130g)",
         "name": "韓牛花肋眼／霜降肋眼（130g）",
         "price": "₩42,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 한우 소고기",
         "ko": "김숙성 한우 낙엽살",
         "name": "韓牛 낙엽살（嫩肩部位）",
         "price": "₩39,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "차돌 된장찌개",
         "name": "牛胸肉大醬湯（白飯另計）｜代表品項",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "한돈 김치찌개",
         "name": "韓豬泡菜鍋",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "오꼬노미 계란찜",
         "name": "大阪燒風韓式蒸蛋｜代表品項",
         "price": "₩9,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "한우++ 육회 비빔밥",
         "name": "1++ 韓牛生牛肉拌飯（新品）",
         "price": "₩15,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "양념게장밥",
         "name": "醬蟹醬拌飯｜代表品項",
         "price": "₩9,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "돌판 치즈불닭게티",
         "name": "石板起司辣雞炸醬炒麵（新品）",
         "price": "₩8,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "돌판 치즈볶음밥",
         "name": "石板起司炒飯（1人份；加 100% 莫札瑞拉起司另加 ₩3,000）",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "꽃게 라면",
         "name": "螃蟹拉麵",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "들기름 파국수",
         "name": "紫蘇油蔥絲麵",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "미나리 비빔국수",
         "name": "水芹菜辣拌麵",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "냉국수",
         "name": "韓式涼麵",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "고소한 콘치즈",
         "name": "香濃玉米起司",
         "price": "₩6,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "양념게장",
         "name": "韓式醬蟹",
         "price": "₩6,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "미나리 추가",
         "name": "追加水芹菜",
         "price": "₩4,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 사이드메뉴",
         "ko": "바닐라 아이스크림",
         "name": "香草冰淇淋",
         "price": "₩3,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 주류/음료",
         "ko": "메론바나나우유",
         "name": "哈密瓜香蕉牛奶",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 주류/음료",
         "ko": "커피바나나우유",
         "name": "咖啡香蕉牛奶",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 주류/음료",
         "ko": "위스키 하이볼",
         "name": "威士忌 Highball（波本／伯爵茶口味二選一）",
         "price": "₩9,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 주류/음료",
         "ko": "애플망고 하이볼",
         "name": "蘋果芒果 Highball",
         "price": "₩10,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       },
       {
         "section": "김숙성 주류/음료",
         "ko": "수제 과일 막걸리",
         "name": "手作水果米酒（草莓／芒果／藍莓三選一）",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "依使用者提供的完整韓文菜單整理，保留原始韓文、分類與價格；尚未獨立核對線上頁面及現場供應，實際價格以店家當日菜單為準。",
-    "priceDate": "2026-12-05 使用者提供菜單；未獨立核實",
+    "menuGrade": "N",
+    "menuNote": "菜單品項及價格已由使用者透過 NAVER 地圖核實；依原資料整理韓文、繁體中文及韓元價格。 實際供應及價格如有異動，以當日菜單為準。",
+    "priceDate": "2026/12/05｜使用者已於 NAVER 地圖核實",
     "products": [],
     "recommendations": [
       {
         "ko": "김숙성 스페셜1",
         "name": "金熟成套餐 1（2cm 厚切豬頸肉 2 人份＋限定熟成肉 250g＋꼬들살 250g）",
         "price": "₩79,000",
-        "grade": "C",
-        "reason": "店家菜單標示為代表品項；份量與價格依提供的菜單內容。"
+        "grade": "N",
+        "reason": "店家菜單標示為代表品項；份量與價格依提供的菜單內容。",
+        "originalTextChecked": true,
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home"
       },
       {
         "ko": "명품김숙성 스페셜",
         "name": "名品金熟成套餐",
         "price": "₩188,000",
-        "grade": "C",
-        "reason": "包含多種肉品與配菜，店家菜單標示為代表品項。"
+        "grade": "N",
+        "reason": "包含多種肉品與配菜，店家菜單標示為代表品項。",
+        "originalTextChecked": true,
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home"
       },
       {
         "ko": "김숙성 한우 ++ 미나리 육회",
         "name": "1++ 韓牛水芹菜生牛肉",
         "price": "₩21,000",
-        "grade": "C",
-        "reason": "店家菜單標示為新品。"
+        "grade": "N",
+        "reason": "店家菜單標示為新品。",
+        "originalTextChecked": true,
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1330586423/home"
       }
     ],
     "addressGrade": "A",
     "notes": [],
     "sources": [
-      {
-        "url": "https://www.hongdae-restaurant.kr/ko/menu",
-        "label": "店家官方菜單頁（待重新核對）",
-        "grade": "C",
-        "scope": "本次完整菜單依使用者提供的韓文內容更新；線上頁面及現場價格尚未重新核對。",
-        "reviewedAt": "2026-12-05"
-      },
       {
         "url": "https://www.hongdae-restaurant.kr/ko/visit",
         "label": "店家官方到訪資訊",
@@ -1319,23 +1318,19 @@
       },
       {
         "url": "https://pcmap.place.naver.com/restaurant/1330586423/home",
-        "label": "NAVER Place 金熟成弘大店（使用者提供）",
-        "grade": "C",
-        "scope": "每週七日營業時間；依使用者貼上的頁面文字更新，尚未獨立重新核對",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "本次提供的營業時間、菜單品項、價格及有列出的午休、最後點餐、公休規則",
         "reviewedAt": "2026-12-05"
       }
     ],
-    "pending": [
-      "最新菜單線上內容及現場價格待重新核對",
-      "午休時間",
-      "最後點餐",
-      "NAVER Place 營業時間尚待獨立重新核對"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "donjunam": {
     "reviewedAt": "2026-12-05",
-    "verifiedAt": null,
+    "verifiedAt": "2026-12-05",
     "corrections": {},
     "photo": {
       "show": true,
@@ -1356,12 +1351,12 @@
         "12:00–24:00",
         "12:00–24:00"
       ],
-      "grade": "C",
+      "grade": "N",
       "closed": "未提供固定公休日資訊",
       "breakTime": "未提供",
       "lastOrder": "每日 22:50",
       "reference": "週一至週五 13:00–24:00；週六、週日 12:00–24:00；每日最後點餐 22:50",
-      "notice": "依使用者提供的 돈주는남자 본점 營業資訊更新；臨時休假及營業異動以店家當日公告為準。"
+      "notice": "營業資訊已由使用者透過 NAVER 地圖核實（2026/12/05）。節慶或臨時異動依店家公告。"
     },
     "menu": [
       {
@@ -1369,212 +1364,206 @@
         "ko": "제주 연탄초벌 근고기 (540g)",
         "name": "濟州炭火初烤豬肉拼盤（540g）",
         "price": "₩57,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "제주 돼지고기",
         "ko": "제주生오겹살 (180g)",
         "name": "濟州生五花肉（180g）",
         "price": "₩19,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "제주 돼지고기",
         "ko": "제주生목살 (180g)",
         "name": "濟州生豬頸肉（180g）",
         "price": "₩19,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "제주 돼지고기",
         "ko": "제주生항정살 (150g)",
         "name": "濟州生豬頸邊肉（150g）",
         "price": "₩19,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "제주 돼지고기",
         "ko": "제주生갈매기살 (150g)",
         "name": "濟州生橫隔膜肉（150g）",
         "price": "₩19,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "제주 돼지고기",
         "ko": "제주生가브리살 (150g)",
         "name": "濟州生豬肩胛肉（150g）",
         "price": "₩19,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "소고기",
         "ko": "갈비살 (100g)",
         "name": "牛肋條（100g）",
         "price": "₩29,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "소고기",
         "ko": "안창살 (100g)",
         "name": "牛橫膈膜肉（100g）",
         "price": "₩39,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "소고기",
         "ko": "토시살 (100g)",
         "name": "牛嫩肩肉（100g）",
         "price": "₩39,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "소고기",
         "ko": "치마살 (100g)",
         "name": "牛裙肉（100g）",
         "price": "₩39,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "사이드 메뉴",
         "ko": "미나리 육회",
         "name": "水芹菜韓式生牛肉",
         "price": "₩26,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "사이드 메뉴",
         "ko": "치즈 불닭볶음면",
         "name": "起司辣雞炒麵",
         "price": "₩9,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "사이드 메뉴",
         "ko": "김치볶음밥",
         "name": "韓式泡菜炒飯",
         "price": "₩9,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "사이드 메뉴",
         "ko": "양푼大돼지김치찌개",
         "name": "大鍋豬肉泡菜鍋",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "사이드 메뉴",
         "ko": "된장찌개",
         "name": "韓式大醬湯",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "사이드 메뉴",
         "ko": "해장라면",
         "name": "醒酒拉麵",
         "price": "₩5,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "사이드 메뉴",
         "ko": "물냉면",
         "name": "韓式水冷麵",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       },
       {
         "section": "사이드 메뉴",
         "ko": "비빔냉면",
         "name": "韓式辣拌冷麵",
         "price": "₩7,000",
-        "grade": "C",
-        "sourceUrl": "",
-        "originalTextChecked": false
+        "grade": "N",
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "依使用者提供的完整韓文菜單整理；尚未獨立核對線上頁面及現場供應，價格以店家當日菜單為準。",
-    "priceDate": "2026-12-05 使用者提供菜單；未獨立核實",
+    "menuGrade": "N",
+    "menuNote": "菜單品項及價格已由使用者透過 NAVER 地圖核實；依原資料整理韓文、繁體中文及韓元價格。 實際供應及價格如有異動，以當日菜單為準。",
+    "priceDate": "2026/12/05｜使用者已於 NAVER 地圖核實",
     "products": [],
     "recommendations": [
       {
         "ko": "제주 연탄초벌 근고기 (540g)",
         "name": "濟州炭火初烤豬肉拼盤（540g）",
         "price": "₩57,000",
-        "grade": "C",
-        "reason": "使用者提供的菜單品項；作為多人分享套餐候選。"
+        "grade": "N",
+        "reason": "使用者提供的菜單品項；作為多人分享套餐候選。",
+        "originalTextChecked": true,
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90"
       },
       {
         "ko": "제주生오겹살 (180g)",
         "name": "濟州生五花肉（180g）",
         "price": "₩19,000",
-        "grade": "C",
-        "reason": "使用者提供的菜單品項；可作為單點豬肉選擇。"
+        "grade": "N",
+        "reason": "使用者提供的菜單品項；可作為單點豬肉選擇。",
+        "originalTextChecked": true,
+        "sourceUrl": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90"
       }
     ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
       {
-        "url": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
-        "label": "原收藏所列菜單／分店來源",
-        "grade": "C",
-        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
-        "reviewedAt": "2026-12-03"
-      },
-      {
-        "url": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
-        "label": "原收藏店家資料（僅作店家識別參考）",
-        "grade": "C",
-        "scope": "菜單與營業時間以本次使用者提供內容更新；原來源未作為當期價格證據",
+        "url": "https://map.naver.com/p/search/%EB%8F%88%EC%A3%BC%EB%8A%94%EB%82%A8%EC%9E%90%20%EB%B3%B8%EC%A0%90",
+        "label": "NAVER 地圖｜돈주는남자 본점（店名搜尋；使用者已核實）",
+        "grade": "N",
+        "scope": "本次提供的營業時間、菜單品項、價格及有列出的午休、最後點餐、公休規則",
         "reviewedAt": "2026-12-05"
       }
     ],
-    "pending": [
-      "營業時間與最後點餐的獨立交叉核實",
-      "固定公休日與午休時間",
-      "完整韓文菜單及當期價格獨立核實"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "git-tteul": {
     "reviewedAt": "2026-12-05",
-    "verifiedAt": null,
+    "verifiedAt": "2026-12-05",
     "corrections": {
       "address": "서울특별시 마포구 잔다리로3안길 27"
     },
@@ -1597,12 +1586,12 @@
         "12:00–22:40",
         "12:00–22:40"
       ],
-      "grade": "C",
+      "grade": "N",
       "closed": "NAVER Place 顯示週一至週日均營業；未列固定公休日",
       "breakTime": "15:00–16:00",
       "lastOrder": "21:40",
       "reference": "每日 12:00–22:40；每日午休 15:00–16:00；最後點餐 21:40",
-      "notice": "本次依使用者提供的 NAVER Place 頁面更新；尚未與店家官方公告交叉核對，節慶及臨時異動以店家當日公告為準。"
+      "notice": "營業資訊已由使用者透過 NAVER 地圖核實（2026/12/05）。節慶或臨時異動依店家公告。"
     },
     "menu": [
       {
@@ -1610,7 +1599,7 @@
         "ko": "구워주는 그릴링 서비스",
         "name": "店員全程代烤服務（所有肉品由店員親自烤製）",
         "price": "免費",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1619,7 +1608,7 @@
         "ko": "이천돼지 모듬(500g)",
         "name": "利川豬肉拼盤（五花肉＋豬頸肉，500g）",
         "price": "₩56,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1628,7 +1617,7 @@
         "ko": "이천돼지 반모듬(250g)",
         "name": "利川豬肉半份拼盤（五花肉＋豬頸肉，250g）",
         "price": "₩28,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1637,7 +1626,7 @@
         "ko": "깃뜰살(150g)",
         "name": "깃뜰特選豬肉部位（등심덧살，150g）",
         "price": "₩19,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1646,7 +1635,7 @@
         "ko": "숨결살(150g)",
         "name": "숨결特選豬肉部位（豬橫隔膜肉，150g）",
         "price": "₩19,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1655,7 +1644,7 @@
         "ko": "원조 집 된장찌개",
         "name": "元祖家常韓式大醬湯",
         "price": "₩9,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1664,7 +1653,7 @@
         "ko": "숭덩 고추장찌개",
         "name": "特製辣椒醬燉湯",
         "price": "₩10,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1673,7 +1662,7 @@
         "ko": "버섯야채 모듬구이",
         "name": "綜合烤菇蔬菜拼盤（依季節更換）",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1682,7 +1671,7 @@
         "ko": "열무 물국수 (계절메뉴)",
         "name": "蘿蔔葉冷湯麵（季節限定）",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1691,7 +1680,7 @@
         "ko": "김치 비빔국수",
         "name": "泡菜辣拌麵",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1700,7 +1689,7 @@
         "ko": "미나리 잔치국수",
         "name": "水芹菜宴會麵",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1709,7 +1698,7 @@
         "ko": "전통 육개장 술밥",
         "name": "傳統韓式辣牛肉湯飯",
         "price": "₩11,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1718,7 +1707,7 @@
         "ko": "계란찜",
         "name": "韓式蒸蛋",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1727,7 +1716,7 @@
         "ko": "이천 쌀밥",
         "name": "利川米白飯",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1736,7 +1725,7 @@
         "ko": "장호원 복숭아 하이볼",
         "name": "長湖院水蜜桃 Highball",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       },
@@ -1745,21 +1734,21 @@
         "ko": "이천 오미자 하이볼",
         "name": "利川五味子 Highball",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "依使用者提供的 NAVER Place 韓文菜單整理；保留韓文原名、代表服務及價格。尚未獨立與店家官方菜單交叉核對，實際供應及價格以店家當日菜單為準。",
-    "priceDate": "2026-12-05 使用者提供的 NAVER Place 菜單內容；未獨立核價",
+    "menuGrade": "N",
+    "menuNote": "菜單品項及價格已由使用者透過 NAVER 地圖核實；依原資料整理韓文、繁體中文及韓元價格。 實際供應及價格如有異動，以當日菜單為準。",
+    "priceDate": "2026/12/05｜使用者已於 NAVER 地圖核實",
     "products": [],
     "recommendations": [
       {
         "ko": "구워주는 그릴링 서비스",
         "name": "店員全程代烤服務",
         "price": "免費",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家標示所有肉品由店員親自烤製，無須自行掌握火候。",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
@@ -1768,7 +1757,7 @@
         "ko": "이천돼지 모듬(500g)",
         "name": "利川豬肉拼盤（五花肉＋豬頸肉，500g）",
         "price": "₩56,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項；一次品嚐五花肉與豬頸肉。",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
@@ -1777,7 +1766,7 @@
         "ko": "이천돼지 반모듬(250g)",
         "name": "利川豬肉半份拼盤（五花肉＋豬頸肉，250g）",
         "price": "₩28,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項；份量較小的雙部位拼盤。",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
@@ -1786,7 +1775,7 @@
         "ko": "깃뜰살(150g)",
         "name": "깃뜰特選豬肉部位（등심덧살，150g）",
         "price": "₩19,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家列為代表品項的特殊部位。",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
@@ -1795,16 +1784,14 @@
         "ko": "숨결살(150g)",
         "name": "숨결特選豬肉部位（豬橫隔膜肉，150g）",
         "price": "₩19,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家列為代表品項的特殊部位。",
         "sourceUrl": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
         "originalTextChecked": true
       }
     ],
     "addressGrade": "A",
-    "notes": [
-      "本次營業時間、午休、最後點餐及菜單依使用者提供的 NAVER Place 頁面更新；尚未獨立交叉核對。"
-    ],
+    "notes": [],
     "sources": [
       {
         "url": "https://www.hongdae-koreanbbq.com/ko",
@@ -1822,21 +1809,19 @@
       },
       {
         "url": "https://map.naver.com/p/search/%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90?c=15.00,0,0,0,dh&placePath=%2Fhome%3FfromPanelNum%3D1%26additionalHeight%3D76%26timestamp%3D202612051308%26locale%3Dko%26svcName%3Dmap_pcv5%26searchText%3D%EA%B9%83%EB%9C%B0%20%EA%B9%83%EB%9C%B0%20%ED%99%8D%EB%8C%80%EB%B3%B8%EC%A0%90",
-        "label": "NAVER Place｜깃뜰 홍대본점（使用者提供）",
-        "grade": "C",
-        "scope": "本次營業時間、午休、最後點餐、代表服務及完整菜單；尚未獨立交叉核對",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "本次提供的營業時間、菜單品項、價格及有列出的午休、最後點餐、公休規則",
         "reviewedAt": "2026-12-05"
       }
     ],
-    "pending": [
-      "本次營業時間與完整菜單尚待店家官方公告交叉核實",
-      "季節限定品項及當日供應狀況"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "bongsan": {
     "reviewedAt": "2026-12-05",
-    "verifiedAt": null,
+    "verifiedAt": "2026-12-05",
     "corrections": {},
     "photo": {
       "show": true,
@@ -1857,12 +1842,12 @@
         "12:00–23:00",
         "12:00–23:00"
       ],
-      "grade": "C",
+      "grade": "N",
       "closed": "全年無休（名節及所有國定假日營業）",
       "breakTime": "未提供午休資訊",
       "lastOrder": "22:20",
       "reference": "每日 12:00–23:00；最後點餐 22:20；全年無休（名節及所有國定假日營業）",
-      "notice": "本次依使用者提供的 NAVER Place 頁面更新；尚未與店家官方公告交叉核對，臨時異動以店家當日公告為準。"
+      "notice": "營業資訊已由使用者透過 NAVER 地圖核實（2026/12/05）。節慶或臨時異動依店家公告。"
     },
     "menu": [
       {
@@ -1870,7 +1855,7 @@
         "ko": "미박삼겹 로스",
         "name": "帶皮五花肉烤肉（保留豬皮、交叉熟成，口感Q彈）",
         "price": "₩17,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1879,7 +1864,7 @@
         "ko": "한우 특상우설",
         "name": "特上韓牛牛舌（店家介紹為每頭牛約僅400g的珍稀部位）",
         "price": "₩41,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1888,7 +1873,7 @@
         "ko": "특상목살 로스",
         "name": "特上豬頸肉薄切烤肉（高油花）",
         "price": "₩17,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1897,7 +1882,7 @@
         "ko": "흑돼지 양념갈비",
         "name": "濟州黑豬調味排骨（店家特製醬料）",
         "price": "₩21,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1906,7 +1891,7 @@
         "ko": "한우 채끝 로스",
         "name": "1++ 韓牛沙朗薄切烤肉",
         "price": "₩38,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1915,7 +1900,7 @@
         "ko": "한우 제비 로스",
         "name": "1++ 韓牛 제비추리 特殊部位烤肉",
         "price": "₩36,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1924,7 +1909,7 @@
         "ko": "고추장미나리육회",
         "name": "全羅道辣椒醬水芹菜韓牛生牛肉",
         "price": "₩24,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1933,7 +1918,7 @@
         "ko": "들기름고사리비빔밥",
         "name": "紫蘇油蕨菜拌飯（自榨紫蘇油、全羅道式辣椒醬、蕨菜與當季蔬菜）",
         "price": "₩10,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1942,7 +1927,7 @@
         "ko": "애호박찌개",
         "name": "櫛瓜辣湯（以全羅道式辣椒醬為底，熬煮12小時以上）",
         "price": "₩9,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1951,7 +1936,7 @@
         "ko": "묵은지냉국수 (물/비빔)",
         "name": "熟成泡菜冷麵（湯麵／拌麵）",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1960,7 +1945,7 @@
         "ko": "뚝배기계란찜",
         "name": "砂鍋韓式蒸蛋",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1969,7 +1954,7 @@
         "ko": "신동진쌀밥",
         "name": "新東津米白飯",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1978,7 +1963,7 @@
         "ko": "고창복분자 (복분자주/하이볼/에이드)",
         "name": "高敞覆盆子飲品（覆盆子酒／Highball／氣泡飲）",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -1987,21 +1972,21 @@
         "ko": "담은생막걸리 (화이트/블랙)",
         "name": "담은生米酒（白色／黑色）",
         "price": "₩21,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "依使用者提供的 NAVER Place 韓文菜單整理；保留韓文原名、代表品項描述及價格。本次來源未列肉品克數，因此不自行補入；實際供應及價格以店家當日菜單為準。",
-    "priceDate": "2026-12-05 使用者提供的 NAVER Place 菜單內容；未獨立核價",
+    "menuGrade": "N",
+    "menuNote": "菜單品項及價格已由使用者透過 NAVER 地圖核實；依原資料整理韓文、繁體中文及韓元價格。 實際供應及價格如有異動，以當日菜單為準。",
+    "priceDate": "2026/12/05｜使用者已於 NAVER 地圖核實",
     "products": [],
     "recommendations": [
       {
         "ko": "미박삼겹 로스",
         "name": "帶皮五花肉烤肉",
         "price": "₩17,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項；保留豬皮並經交叉熟成，店家介紹其口感Q彈。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2010,7 +1995,7 @@
         "ko": "한우 특상우설",
         "name": "特上韓牛牛舌",
         "price": "₩41,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項；店家介紹此部位每頭牛約僅有400g。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2019,7 +2004,7 @@
         "ko": "들기름고사리비빔밥",
         "name": "紫蘇油蕨菜拌飯",
         "price": "₩10,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項；使用自榨紫蘇油、全羅道式辣椒醬、蕨菜及當季蔬菜。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2027,28 +2012,24 @@
     ],
     "addressGrade": "C",
     "notes": [
-      "本次完整菜單未列肉品克數，網站不自行補入。",
-      "本次營業時間、全年無休資訊及菜單依使用者提供的 NAVER Place 頁面更新；尚未獨立交叉核對。"
+      "本次完整菜單未列肉品克數，網站不自行補入。"
     ],
     "sources": [
       {
         "url": "https://pcmap.place.naver.com/restaurant/2032494208/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051309&locale=ko&svcName=map_pcv5#",
-        "label": "NAVER Place｜봉산정육 홍대본점（使用者提供）",
-        "grade": "C",
-        "scope": "每日營業時間、最後點餐、全年無休／節日營業、代表菜單及價格；尚未獨立交叉核對",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "本次提供的營業時間、菜單品項、價格及有列出的午休、最後點餐、公休規則",
         "reviewedAt": "2026-12-05"
       }
     ],
-    "pending": [
-      "地址及實際分店照片的官方核實",
-      "本次營業時間與菜單尚待店家官方公告交叉核實",
-      "午休資訊未提供"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "hansabal": {
     "reviewedAt": "2026-12-05",
-    "verifiedAt": null,
+    "verifiedAt": "2026-12-05",
     "corrections": {},
     "photo": {
       "show": true,
@@ -2069,12 +2050,12 @@
         "17:00–翌日04:00",
         "17:00–翌日02:00"
       ],
-      "grade": "C",
+      "grade": "N",
       "closed": "NAVER Place 顯示週一至週日均營業；未列固定公休日",
       "breakTime": "未提供午休資訊",
       "lastOrder": "週日–週四 01:00；週五、週六 03:00",
       "reference": "週日–週四 17:00–翌日02:00（最後點餐 01:00）；週五、週六 17:00–翌日04:00（最後點餐 03:00）。法定公休日之前一日營業至翌日04:00。",
-      "notice": "本次依使用者提供的 NAVER Place 頁面更新；法定公休日之前一日延長營業至翌日04:00；臨時異動以店家當日公告為準。"
+      "notice": "營業資訊已由使用者透過 NAVER 地圖核實（2026/12/05）。節慶或臨時異動依店家公告。 法定公休日前一日營業至翌日 04:00。"
     },
     "menu": [
       {
@@ -2082,7 +2063,7 @@
         "ko": "곱도리탕",
         "name": "雞肉牛腸鍋（可選微辣／原味／辣；份量可調整）",
         "price": "₩37,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2091,7 +2072,7 @@
         "ko": "고기만두수제비전골",
         "name": "肉餡餃子手工麵疙瘩鍋",
         "price": "₩36,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2100,7 +2081,7 @@
         "ko": "김치얼큰수제비만두전골",
         "name": "泡菜辣味手工麵疙瘩餃子鍋",
         "price": "₩36,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2109,7 +2090,7 @@
         "ko": "닭볶음탕",
         "name": "韓式辣燉雞（可選原味／辣）",
         "price": "₩33,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2118,7 +2099,7 @@
         "ko": "떡도리탕",
         "name": "年糕燉雞鍋",
         "price": "₩29,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2127,7 +2108,7 @@
         "ko": "꽃도리탕",
         "name": "꽃도리탕 雞鍋（中文品名暫譯）",
         "price": "₩45,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2136,7 +2117,7 @@
         "ko": "로제곱도리탕",
         "name": "玫瑰奶油雞肉牛腸鍋",
         "price": "₩42,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2145,7 +2126,7 @@
         "ko": "계란달달토스트",
         "name": "甜蛋吐司",
         "price": "₩12,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2154,7 +2135,7 @@
         "ko": "닭불고기",
         "name": "韓式調味雞肉",
         "price": "₩22,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2163,7 +2144,7 @@
         "ko": "신(辛)들린쭈꾸미볶음&주먹밥",
         "name": "辛辣炒小章魚＋飯糰",
         "price": "₩29,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2172,7 +2153,7 @@
         "ko": "국물뼈닭발(500g)",
         "name": "湯汁帶骨雞腳（500g）",
         "price": "₩25,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2181,7 +2162,7 @@
         "ko": "계란말이",
         "name": "韓式蛋捲",
         "price": "₩16,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2190,7 +2171,7 @@
         "ko": "돼지갈비",
         "name": "韓式豬排骨",
         "price": "₩20,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2199,7 +2180,7 @@
         "ko": "계란만두",
         "name": "韓式蛋餃",
         "price": "₩11,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2208,7 +2189,7 @@
         "ko": "새우버터구이",
         "name": "奶油烤蝦",
         "price": "₩39,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2217,7 +2198,7 @@
         "ko": "한사발수육",
         "name": "一沙鉢韓式白切豬肉",
         "price": "₩32,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2226,7 +2207,7 @@
         "ko": "냉제육",
         "name": "韓式冷盤白切豬肉",
         "price": "₩28,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2235,7 +2216,7 @@
         "ko": "꼬치어묵탕",
         "name": "串燒魚板湯",
         "price": "₩20,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2244,7 +2225,7 @@
         "ko": "개쩌는팥빙수",
         "name": "紅豆刨冰",
         "price": "₩19,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2253,7 +2234,7 @@
         "ko": "한사발미나리육회",
         "name": "一沙鉢水芹菜韓式生牛肉",
         "price": "₩22,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2262,7 +2243,7 @@
         "ko": "두부김치",
         "name": "豆腐泡菜",
         "price": "₩18,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2271,7 +2252,7 @@
         "ko": "닭발&오돌뼈",
         "name": "雞腳與豬軟骨",
         "price": "₩32,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2280,7 +2261,7 @@
         "ko": "무뼈닭발",
         "name": "去骨雞腳",
         "price": "₩18,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2289,7 +2270,7 @@
         "ko": "오돌뼈",
         "name": "辣炒豬軟骨",
         "price": "₩16,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2298,7 +2279,7 @@
         "ko": "새우부추전",
         "name": "蝦仁韭菜煎餅",
         "price": "₩18,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2307,7 +2288,7 @@
         "ko": "베이컨김치전",
         "name": "培根泡菜煎餅",
         "price": "₩19,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2316,7 +2297,7 @@
         "ko": "바싹옥수수전",
         "name": "酥脆玉米煎餅",
         "price": "₩15,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2325,7 +2306,7 @@
         "ko": "통오징어숙회",
         "name": "整隻燙魷魚",
         "price": "₩23,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2334,7 +2315,7 @@
         "ko": "먹태&튀각",
         "name": "烤乾明太魚與脆片",
         "price": "₩14,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2343,7 +2324,7 @@
         "ko": "불계치",
         "name": "불계치（中文品名待確認）",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2352,7 +2333,7 @@
         "ko": "은행버터구이",
         "name": "奶油烤銀杏",
         "price": "₩12,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2361,7 +2342,7 @@
         "ko": "요구르트샤베트",
         "name": "優格雪酪",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2370,7 +2351,7 @@
         "ko": "묵사발",
         "name": "橡子凍冷湯",
         "price": "₩9,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2379,7 +2360,7 @@
         "ko": "짜계치",
         "name": "炸醬麵＋蛋＋起司",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2388,7 +2369,7 @@
         "ko": "파인애플샤베트",
         "name": "鳳梨雪酪",
         "price": "₩10,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2397,7 +2378,7 @@
         "ko": "우동",
         "name": "烏龍麵",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2406,7 +2387,7 @@
         "ko": "한사발길감자",
         "name": "一沙鉢招牌馬鈴薯（暫譯）",
         "price": "₩14,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2415,7 +2396,7 @@
         "ko": "한사발통닭",
         "name": "一沙鉢整隻炸雞",
         "price": "₩16,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2424,7 +2405,7 @@
         "ko": "대파돈까스",
         "name": "大蔥豬排",
         "price": "₩18,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2433,7 +2414,7 @@
         "ko": "고추튀김(6p)",
         "name": "青辣椒鑲餡炸物（6個）",
         "price": "₩20,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2442,7 +2423,7 @@
         "ko": "우유튀김",
         "name": "炸牛奶",
         "price": "₩9,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2451,7 +2432,7 @@
         "ko": "버터갈릭감자튀김",
         "name": "奶油蒜香薯條",
         "price": "₩14,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2460,7 +2441,7 @@
         "ko": "새로 오미자",
         "name": "Saero 五味子風味燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2469,7 +2450,7 @@
         "ko": "버터향에이슬",
         "name": "奶油香氣燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2478,7 +2459,7 @@
         "ko": "핵아이셔에이슬",
         "name": "超酸風味燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2487,7 +2468,7 @@
         "ko": "좋은데이 석류",
         "name": "Good Day 石榴風味燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2496,7 +2477,7 @@
         "ko": "새로 살구",
         "name": "Saero 杏桃風味燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2505,7 +2486,7 @@
         "ko": "참이슬",
         "name": "Chamisul 真露燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2514,7 +2495,7 @@
         "ko": "처음처럼",
         "name": "初飲初樂燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2523,7 +2504,7 @@
         "ko": "새로",
         "name": "Saero 燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2532,7 +2513,7 @@
         "ko": "진로",
         "name": "Jinro 真露燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2541,7 +2522,7 @@
         "ko": "카스",
         "name": "Cass 啤酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2550,7 +2531,7 @@
         "ko": "테라",
         "name": "Terra 啤酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2559,7 +2540,7 @@
         "ko": "클라우드",
         "name": "Kloud 啤酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2568,7 +2549,7 @@
         "ko": "새로 다래",
         "name": "Saero 獼猴桃風味燒酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2577,7 +2558,7 @@
         "ko": "일품진로",
         "name": "一品真露燒酒",
         "price": "₩29,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2586,7 +2567,7 @@
         "ko": "화요",
         "name": "花曜燒酒（Hwayo）",
         "price": "₩29,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2595,7 +2576,7 @@
         "ko": "여울25",
         "name": "Yeoul 25",
         "price": "₩29,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2604,7 +2585,7 @@
         "ko": "한사발식혜",
         "name": "一沙鉢韓式米釀甜飲",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2613,7 +2594,7 @@
         "ko": "뽕따하이볼",
         "name": "뽕따口味 Highball（中文品名暫譯）",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2622,7 +2603,7 @@
         "ko": "짐빔하이볼",
         "name": "Jim Beam Highball",
         "price": "₩6,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2631,7 +2612,7 @@
         "ko": "유자하이볼",
         "name": "柚子 Highball",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2640,7 +2621,7 @@
         "ko": "매실하이볼",
         "name": "梅子 Highball",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2649,7 +2630,7 @@
         "ko": "산토리하이볼",
         "name": "Suntory Highball",
         "price": "₩7,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2658,21 +2639,21 @@
         "ko": "얼그레이하이볼",
         "name": "伯爵茶 Highball",
         "price": "₩7,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "依使用者提供的 NAVER Place 韓文菜單整理；重複的代表品項已合併，保留原始分類與價格。部分韓文簡稱的中文譯名為暫譯，實際供應及價格以店家當日菜單為準。",
-    "priceDate": "2026-12-05 使用者提供的 NAVER Place 菜單內容；未獨立核價",
+    "menuGrade": "N",
+    "menuNote": "菜單品項及價格已由使用者透過 NAVER 地圖核實；依原資料整理韓文、繁體中文及韓元價格。 實際供應及價格如有異動，以當日菜單為準。",
+    "priceDate": "2026/12/05｜使用者已於 NAVER 地圖核實",
     "products": [],
     "recommendations": [
       {
         "ko": "곱도리탕",
         "name": "雞肉牛腸鍋",
         "price": "₩37,900",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項；可調整份量及辣度（微辣／原味／辣）。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2681,7 +2662,7 @@
         "ko": "고기만두수제비전골",
         "name": "肉餡餃子手工麵疙瘩鍋",
         "price": "₩36,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2690,7 +2671,7 @@
         "ko": "김치얼큰수제비만두전골",
         "name": "泡菜辣味手工麵疙瘩餃子鍋",
         "price": "₩36,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2699,7 +2680,7 @@
         "ko": "계란달달토스트",
         "name": "甜蛋吐司",
         "price": "₩12,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2708,7 +2689,7 @@
         "ko": "닭불고기",
         "name": "韓式調味雞肉",
         "price": "₩22,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2717,7 +2698,7 @@
         "ko": "신(辛)들린쭈꾸미볶음&주먹밥",
         "name": "辛辣炒小章魚＋飯糰",
         "price": "₩29,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2726,7 +2707,7 @@
         "ko": "계란말이",
         "name": "韓式蛋捲",
         "price": "₩16,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2735,7 +2716,7 @@
         "ko": "계란만두",
         "name": "韓式蛋餃",
         "price": "₩11,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2744,7 +2725,7 @@
         "ko": "한사발수육",
         "name": "一沙鉢韓式白切豬肉",
         "price": "₩32,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2753,7 +2734,7 @@
         "ko": "냉제육",
         "name": "韓式冷盤白切豬肉",
         "price": "₩28,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 代表品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2762,7 +2743,7 @@
         "ko": "불계치",
         "name": "불계치（中文品名待確認）",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 新品標示。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2771,7 +2752,7 @@
         "ko": "한사발길감자",
         "name": "一沙鉢招牌馬鈴薯（暫譯）",
         "price": "₩14,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "NAVER Place 新品標示。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -2785,22 +2766,19 @@
     "sources": [
       {
         "url": "https://pcmap.place.naver.com/restaurant/2076363783/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051310&locale=ko&svcName=map_pcv5#",
-        "label": "NAVER Place｜한사발포차 홍대점（使用者提供）",
-        "grade": "C",
-        "scope": "週一至週日營業時間、最後點餐、法定公休日之前一日營業規則、推薦品項及完整菜單；尚未獨立交叉核對",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "本次提供的營業時間、菜單品項、價格及有列出的午休、最後點餐、公休規則",
         "reviewedAt": "2026-12-05"
       }
     ],
-    "pending": [
-      "地址及實際分店照片的官方核實",
-      "本次營業時間與完整菜單尚待店家官方公告交叉核實",
-      "部分韓文簡稱品項中文譯名待確認"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "iga": {
     "reviewedAt": "2026-12-05",
-    "verifiedAt": null,
+    "verifiedAt": "2026-12-05",
     "corrections": {},
     "photo": {
       "show": true,
@@ -2821,12 +2799,12 @@
         "11:00–24:00",
         "11:00–24:00"
       ],
-      "grade": "C",
+      "grade": "N",
       "closed": "NAVER Place 顯示週一至週日均營業；固定公休日未列",
       "breakTime": "未提供",
       "lastOrder": "未提供（營業至 24:00）",
       "reference": "每日 11:00–24:00",
-      "notice": "依使用者提供的 NAVER Place 頁面更新；頁面未提供午休與最後點餐時間，臨時異動以店家當日公告為準。"
+      "notice": "營業資訊已由使用者透過 NAVER 地圖核實（2026/12/05）。節慶或臨時異動依店家公告。"
     },
     "menu": [
       {
@@ -2834,7 +2812,7 @@
         "ko": "🐙DIY쭈꾸미🐙 나만의쭈꾸미",
         "name": "DIY 自選配料辣炒小章魚",
         "price": "₩12,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2843,7 +2821,7 @@
         "ko": "Best 1. 쭈꾸미 + 삼겹살",
         "name": "招牌 1：辣炒小章魚＋豬五花",
         "price": "₩15,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2852,7 +2830,7 @@
         "ko": "Best 2. 쭈꾸미+대창+양배추",
         "name": "招牌 2：辣炒小章魚＋韓牛大腸＋高麗菜",
         "price": "₩17,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2861,7 +2839,7 @@
         "ko": "Best 3. 쭈꾸미+새우+분모자",
         "name": "招牌 3：辣炒小章魚＋蝦＋寬粉",
         "price": "₩19,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2870,7 +2848,7 @@
         "ko": "Best 4. 쭈꾸미+새우+꽃게+관자",
         "name": "招牌 4：辣炒小章魚＋蝦＋花蟹＋干貝",
         "price": "₩20,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2879,7 +2857,7 @@
         "ko": "⭐️점심특선⭐️ 철판 쭈삼",
         "name": "午餐限定：鐵板辣炒小章魚豬五花（白飯無限續、附蒸蛋；可先電話預約備餐）",
         "price": "₩12,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2888,7 +2866,7 @@
         "ko": "감자채전",
         "name": "馬鈴薯絲煎餅（DIY／套餐更換可折 ₩3,000）",
         "price": "₩10,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2897,7 +2875,7 @@
         "ko": "새우튀김",
         "name": "炸蝦",
         "price": "₩12,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2906,7 +2884,7 @@
         "ko": "치즈 퐁듀",
         "name": "起司 Fondue",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2915,7 +2893,7 @@
         "ko": "볶음밥",
         "name": "韓式炒飯",
         "price": "₩3,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2924,7 +2902,7 @@
         "ko": "치즈 볶음밥",
         "name": "起司炒飯",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2933,7 +2911,7 @@
         "ko": "날치알 볶음밥",
         "name": "飛魚卵炒飯",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2942,7 +2920,7 @@
         "ko": "날치알 주먹밥",
         "name": "飛魚卵飯糰",
         "price": "₩4,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2951,7 +2929,7 @@
         "ko": "계란찜 추가",
         "name": "加點韓式蒸蛋",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2960,7 +2938,7 @@
         "ko": "날치알 추가",
         "name": "加點飛魚卵",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2969,7 +2947,7 @@
         "ko": "공기밥",
         "name": "白飯",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2978,7 +2956,7 @@
         "ko": "2인세트",
         "name": "雙人套餐（辣炒小章魚豬五花 2 份＋馬鈴薯絲煎餅＋飲料 1 選）",
         "price": "₩41,800",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2987,7 +2965,7 @@
         "ko": "3인세트",
         "name": "三人套餐（辣炒小章魚豬五花 3 份＋馬鈴薯絲煎餅＋飲料 2 選）",
         "price": "₩58,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -2996,7 +2974,7 @@
         "ko": "4인세트",
         "name": "四人套餐（辣炒小章魚豬五花 4 份＋馬鈴薯絲煎餅＋飲料 2 選＋拉麵或烏龍麵加料）",
         "price": "₩76,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3005,7 +2983,7 @@
         "ko": "(추가메뉴) 삼겹살",
         "name": "加點豬五花",
         "price": "₩3,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3014,7 +2992,7 @@
         "ko": "(추가메뉴) 차돌박이",
         "name": "加點牛胸肉",
         "price": "₩4,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3023,7 +3001,7 @@
         "ko": "(추가메뉴) 한우대창",
         "name": "加點韓牛大腸",
         "price": "₩4,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3032,7 +3010,7 @@
         "ko": "(추가메뉴) 새우",
         "name": "加點蝦",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3041,7 +3019,7 @@
         "ko": "(추가메뉴) 꽃게",
         "name": "加點花蟹",
         "price": "₩4,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3050,7 +3028,7 @@
         "ko": "(추가메뉴) 관자",
         "name": "加點干貝",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3059,7 +3037,7 @@
         "ko": "(추가메뉴) 분모자",
         "name": "加點寬粉",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3068,7 +3046,7 @@
         "ko": "(추가메뉴) 라면사리",
         "name": "加點拉麵",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3077,7 +3055,7 @@
         "ko": "(추가메뉴) 우동사리",
         "name": "加點烏龍麵",
         "price": "₩2,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3086,7 +3064,7 @@
         "ko": "(추가메뉴) 미나리",
         "name": "加點水芹菜（店家標示基本提供）",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3095,7 +3073,7 @@
         "ko": "(추가메뉴) 버섯사리",
         "name": "加點菇類",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3104,7 +3082,7 @@
         "ko": "(추가메뉴) 양배추",
         "name": "加點高麗菜",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3113,7 +3091,7 @@
         "ko": "(추가메뉴) 배추",
         "name": "加點大白菜",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3122,7 +3100,7 @@
         "ko": "(추가메뉴) 치즈떡",
         "name": "加點起司年糕",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3131,7 +3109,7 @@
         "ko": "(추가메뉴) 치즈사리",
         "name": "加點起司",
         "price": "₩4,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3140,7 +3118,7 @@
         "ko": "산토리 하이볼",
         "name": "Suntory Highball",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3149,7 +3127,7 @@
         "ko": "도원의 밤 하이볼",
         "name": "桃園之夜 Highball（桃香甜口）",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3158,7 +3136,7 @@
         "ko": "소주 (참이슬/처음처럼/새로/진로/새로다래/새로살구)",
         "name": "燒酒（真露／初飲初樂／Saero／Jinro 等）",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3167,7 +3145,7 @@
         "ko": "청하 (청하/별빛청하/로제청하)",
         "name": "清河系列（清河／星光清河／玫瑰清河）",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3176,7 +3154,7 @@
         "ko": "막걸리",
         "name": "韓式米酒",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3185,7 +3163,7 @@
         "ko": "생맥주 500CC",
         "name": "生啤酒（500cc）",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3194,7 +3172,7 @@
         "ko": "맥주 (카스/테라/켈리)",
         "name": "瓶裝啤酒（Cass／Terra／Kelly）",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3203,7 +3181,7 @@
         "ko": "음료 (코카콜라/제로콜라/사이다/환타파인애플)",
         "name": "飲料（可口可樂／零卡可樂／汽水／鳳梨芬達）",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3212,21 +3190,21 @@
         "ko": "전통주 라인업",
         "name": "韓國傳統酒（品項每月更換，價格浮動）",
         "price": "價格依當月品項",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "依使用者提供的 NAVER Place 韓文菜單整理，保留韓文原名、中文翻譯及價格；平日午餐、套餐、配料及飲料分區呈現。價格與當日供應尚未獨立核實。",
-    "priceDate": "2026-12-05 使用者提供的 NAVER Place 菜單內容；未獨立核價",
+    "menuGrade": "N",
+    "menuNote": "菜單品項及價格已由使用者透過 NAVER 地圖核實；依原資料整理韓文、繁體中文及韓元價格。 實際供應及價格如有異動，以當日菜單為準。",
+    "priceDate": "2026/12/05｜使用者已於 NAVER 地圖核實",
     "products": [],
     "recommendations": [
       {
         "ko": "🐙DIY쭈꾸미🐙 나만의쭈꾸미",
         "name": "DIY 自選配料辣炒小章魚",
         "price": "₩12,900",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家代表品項，可依喜好選擇配料。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3235,7 +3213,7 @@
         "ko": "Best 1. 쭈꾸미 + 삼겹살",
         "name": "招牌辣炒小章魚＋豬五花",
         "price": "₩15,900",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家標示的 Best 1 組合。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3244,7 +3222,7 @@
         "ko": "Best 2. 쭈꾸미+대창+양배추",
         "name": "招牌辣炒小章魚＋韓牛大腸＋高麗菜",
         "price": "₩17,900",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家標示的 Best 2 組合。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3253,7 +3231,7 @@
         "ko": "Best 4. 쭈꾸미+새우+꽃게+관자",
         "name": "招牌辣炒小章魚＋蝦＋花蟹＋干貝",
         "price": "₩20,900",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家標示的 Best 4 海鮮組合。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3267,23 +3245,19 @@
     "sources": [
       {
         "url": "https://pcmap.place.naver.com/restaurant/2030056907/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051312&locale=ko&svcName=map_pcv5#",
-        "label": "NAVER Place｜이가네쭈꾸미 홍대본점（使用者提供）",
-        "grade": "C",
-        "scope": "每日營業時間、推薦品項、主餐、平日午餐、套餐、配料與飲料菜單；尚未獨立交叉核實",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "本次提供的營業時間、菜單品項、價格及有列出的午休、最後點餐、公休規則",
         "reviewedAt": "2026-12-05"
       }
     ],
-    "pending": [
-      "固定公休日與臨時休假核實",
-      "午休及最後點餐時間未提供",
-      "地址與實際分店照片待獨立核實",
-      "菜單價格與當日供應待核實"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "yop": {
     "reviewedAt": "2026-12-05",
-    "verifiedAt": null,
+    "verifiedAt": "2026-12-05",
     "corrections": {},
     "photo": {
       "show": true,
@@ -3304,12 +3278,12 @@
         "11:10–24:00",
         "11:10–24:00"
       ],
-      "grade": "C",
+      "grade": "N",
       "closed": "NAVER Place 顯示每日營業；固定公休日未列",
       "breakTime": "未提供",
       "lastOrder": "未提供；店內用餐 23:00 結束（홀 마감）",
       "reference": "每日 11:10–24:00；店內用餐（홀）23:00 結束",
-      "notice": "依使用者提供的 NAVER Place 頁面更新；23:00 為店內用餐結束時間，不等同最後點餐時間。臨時異動以店家當日公告為準。"
+      "notice": "營業資訊已由使用者透過 NAVER 地圖核實（2026/12/05）。節慶或臨時異動依店家公告。 店內用餐 23:00 結束，並非最後點餐時間。"
     },
     "menu": [
       {
@@ -3317,7 +3291,7 @@
         "ko": "마라떡볶이",
         "name": "麻辣辣炒年糕（僅可選年糕；不可選魚板、半半或寬粉；含花椒等香料）",
         "price": "₩16,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3326,7 +3300,7 @@
         "ko": "엽기메뉴",
         "name": "招牌辣炒年糕（選寬粉時，原年糕會改為寬粉）",
         "price": "₩14,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3335,7 +3309,7 @@
         "ko": "로제메뉴",
         "name": "玫瑰奶油辣炒年糕（選寬粉時，原年糕會改為寬粉）",
         "price": "₩16,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3344,7 +3318,7 @@
         "ko": "마라로제떡볶이",
         "name": "麻辣玫瑰辣炒年糕（僅可選年糕；不可選魚板、半半或寬粉；含花椒等香料）",
         "price": "₩18,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3353,7 +3327,7 @@
         "ko": "엽기닭볶음탕",
         "name": "獵奇韓式辣燉雞",
         "price": "₩24,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3362,7 +3336,7 @@
         "ko": "엽떡밀키트",
         "name": "獵奇年糕料理包（2 份組）",
         "price": "₩18,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3371,7 +3345,7 @@
         "ko": "실속세트",
         "name": "實惠套餐（店家人氣組合）",
         "price": "₩17,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3380,7 +3354,7 @@
         "ko": "베스트세트",
         "name": "人氣套餐（實惠套餐＋中式寬粉）",
         "price": "₩20,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3389,7 +3363,7 @@
         "ko": "스페셜세트",
         "name": "特別套餐（實惠套餐＋中式寬粉＋엽봉）",
         "price": "₩25,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3398,7 +3372,7 @@
         "ko": "참치마요밥",
         "name": "鮪魚美乃滋飯",
         "price": "₩3,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3407,7 +3381,7 @@
         "ko": "주먹김밥(셀프)",
         "name": "自製手捏紫菜飯糰",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3416,7 +3390,7 @@
         "ko": "계란찜",
         "name": "韓式蒸蛋",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3425,7 +3399,7 @@
         "ko": "계란야채죽",
         "name": "雞蛋蔬菜粥",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3434,7 +3408,7 @@
         "ko": "순대",
         "name": "韓式米腸（不附鹽與內臟）",
         "price": "₩3,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3443,7 +3417,7 @@
         "ko": "오뎅튀김(15개)",
         "name": "炸魚板（15 個）",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3452,7 +3426,7 @@
         "ko": "모둠튀김",
         "name": "綜合炸物（餃子 2 個＋紫菜卷 1 個＋蔬菜炸物 1 個）",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3461,7 +3435,7 @@
         "ko": "만두(4개)",
         "name": "韓式餃子（4 個，粉絲餡）",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3470,7 +3444,7 @@
         "ko": "김말이(3개)",
         "name": "炸紫菜冬粉卷（3 個）",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3479,7 +3453,7 @@
         "ko": "야채튀김(1개)",
         "name": "炸蔬菜（1 個）",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3488,7 +3462,7 @@
         "ko": "꿔바로우(5개)",
         "name": "糖醋鍋包肉（5 個）",
         "price": "₩5,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3497,7 +3471,7 @@
         "ko": "엽봉(5개)",
         "name": "獵奇炸雞翅（5 個）",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3506,7 +3480,7 @@
         "ko": "바삭치즈만두(7개)",
         "name": "酥脆起司餃子（7 個）",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3515,7 +3489,7 @@
         "ko": "엽도그(1개)",
         "name": "獵奇熱狗（1 個）",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3524,7 +3498,7 @@
         "ko": "감자채튀김",
         "name": "馬鈴薯絲炸物（附 1 份奶油蒜香獵奇調味粉）",
         "price": "₩2,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3533,7 +3507,7 @@
         "ko": "엽기시즈닝(버터갈릭맛)",
         "name": "獵奇奶油蒜香調味粉",
         "price": "₩300",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3542,7 +3516,7 @@
         "ko": "엽기핫불소스",
         "name": "獵奇辣火醬",
         "price": "₩700",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3551,7 +3525,7 @@
         "ko": "공깃밥",
         "name": "白飯",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
@@ -3560,21 +3534,21 @@
         "ko": "단무지(1개)",
         "name": "醃黃蘿蔔（1 份）",
         "price": "₩500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "依使用者提供的 NAVER Place 韓文菜單整理；重複的代表品項已合併，保留韓文原名、中文翻譯、選項限制與價格。價格與當日供應尚未獨立核實。",
-    "priceDate": "2026-12-05 使用者提供的 NAVER Place 菜單內容；未獨立核價",
+    "menuGrade": "N",
+    "menuNote": "菜單品項及價格已由使用者透過 NAVER 地圖核實；依原資料整理韓文、繁體中文及韓元價格。 實際供應及價格如有異動，以當日菜單為準。",
+    "priceDate": "2026/12/05｜使用者已於 NAVER 地圖核實",
     "products": [],
     "recommendations": [
       {
         "ko": "엽기메뉴",
         "name": "招牌辣炒年糕",
         "price": "₩14,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家代表菜單；可選寬粉替代原年糕。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3583,7 +3557,7 @@
         "ko": "로제메뉴",
         "name": "玫瑰奶油辣炒年糕",
         "price": "₩16,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家代表菜單；可選寬粉替代原年糕。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3592,7 +3566,7 @@
         "ko": "마라떡볶이",
         "name": "麻辣辣炒年糕",
         "price": "₩16,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家代表菜單；含花椒等香料，且有配料選擇限制。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3601,7 +3575,7 @@
         "ko": "실속세트",
         "name": "實惠套餐",
         "price": "₩17,500",
-        "grade": "C",
+        "grade": "N",
         "reason": "店家代表套餐。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3610,7 +3584,7 @@
         "ko": "베스트세트",
         "name": "人氣套餐",
         "price": "₩20,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "實惠套餐加中式寬粉。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
@@ -3624,23 +3598,19 @@
     "sources": [
       {
         "url": "https://pcmap.place.naver.com/restaurant/33891143/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612051313&locale=ko&svcName=map_pcv5#",
-        "label": "NAVER Place｜동대문엽기떡볶이 홍대점（使用者提供）",
-        "grade": "C",
-        "scope": "每日營業時間、店內用餐結束時間、主餐、套餐與配菜菜單；尚未獨立交叉核實",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "本次提供的營業時間、菜單品項、價格及有列出的午休、最後點餐、公休規則",
         "reviewedAt": "2026-12-05"
       }
     ],
-    "pending": [
-      "固定公休日與臨時休假核實",
-      "午休與最後點餐時間未提供",
-      "分店地址與實際分店照片待獨立核實",
-      "菜單價格與當日供應待核實"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "bbq-chicken": {
     "reviewedAt": "2026-12-05",
-    "verifiedAt": null,
+    "verifiedAt": "2026-12-05",
     "corrections": {},
     "photo": {
       "show": false,
@@ -3661,12 +3631,12 @@
         "10:00–翌日 06:00",
         "10:00–翌日 06:00"
       ],
-      "grade": "C",
+      "grade": "N",
       "closed": "NAVER Place 顯示每日營業；固定公休日未列",
       "breakTime": "未提供",
       "lastOrder": "未提供（營業至翌日 06:00）",
       "reference": "每日 10:00–翌日 06:00",
-      "notice": "已依使用者提供的 NAVER Place 新分店資料更換為 BBQ치킨 홍대입구점；最後點餐與午休未提供，臨時異動以店家當日公告為準。"
+      "notice": "營業資訊已由使用者透過 NAVER 地圖核實（2026/12/05）。節慶或臨時異動依店家公告。"
     },
     "menu": [
       {
@@ -3674,7 +3644,7 @@
         "ko": "BEST SET MENU",
         "name": "A. 트리플 치킨 플래터",
         "price": "A. 三拼炸雞拼盤（黃金橄欖＋韓式調味＋黑胡椒；附起司球、薯條、長條起司條與沙拉）",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3683,7 +3653,7 @@
         "ko": "BEST SET MENU",
         "name": "A 세트",
         "price": "A 套餐（炸雞半半：原味＋韓式甜辣；附薯條、起司球與生啤酒 2 杯）",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3692,7 +3662,7 @@
         "ko": "BEST SET MENU",
         "name": "B 세트",
         "price": "B 套餐（炸雞半半：原味＋韓式甜辣；附義式臘腸 Chicago Pizza 與生啤酒 2 杯）",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3701,7 +3671,7 @@
         "ko": "황금올리브치킨",
         "name": "黃金橄欖炸雞（原味／去骨）",
         "price": "₩25,000／依部位選項",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3710,7 +3680,7 @@
         "ko": "황금올리브 블랙페퍼",
         "name": "黃金橄欖黑胡椒炸雞（去骨價另列）",
         "price": "₩28,500／₩30,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3719,7 +3689,7 @@
         "ko": "크런치버터치킨",
         "name": "Crunch Butter 奶油脆皮炸雞（原味／去骨）",
         "price": "₩28,500／₩30,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3728,7 +3698,7 @@
         "ko": "소이갈릭스치킨",
         "name": "醬油蒜香炸雞（原味／去骨）",
         "price": "₩29,500／₩31,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3737,7 +3707,7 @@
         "ko": "왕갈비치킨",
         "name": "韓式王排骨醬炸雞（原味／去骨）",
         "price": "₩29,500／₩31,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3746,7 +3716,7 @@
         "ko": "황금올리브 레드착착",
         "name": "黃金橄欖紅辣調味炸雞（原味／去骨）",
         "price": "₩28,500／₩30,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3755,7 +3725,7 @@
         "ko": "시크릿 양념치킨",
         "name": "Secret 秘製韓式調味炸雞（原味／去骨）",
         "price": "₩29,500／₩31,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3764,7 +3734,7 @@
         "ko": "황금올리브 매운양념",
         "name": "黃金橄欖特辣韓式調味炸雞（原味／去骨）",
         "price": "₩29,500／₩31,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3773,7 +3743,7 @@
         "ko": "뿜치킹",
         "name": "Cheesling 起司風味炸雞（原味／去骨）",
         "price": "₩28,500／₩29,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3782,7 +3752,7 @@
         "ko": "핫 황금올리브 크리스피",
         "name": "Hot 黃金橄欖酥脆炸雞（原味／去骨）",
         "price": "₩27,000／₩29,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3791,7 +3761,7 @@
         "ko": "황금올리브 핫윙",
         "name": "黃金橄欖辣味雞翅",
         "price": "₩27,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3800,7 +3770,7 @@
         "ko": "자메이카 소떡만나치킨",
         "name": "牙買加 Sotteok Manna 炸雞（原味／去骨）",
         "price": "₩29,000／₩31,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3809,7 +3779,7 @@
         "ko": "마라핫치킨",
         "name": "麻辣辣味炸雞（原味／去骨）",
         "price": "₩29,900／₩30,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3818,7 +3788,7 @@
         "ko": "빠리치킨",
         "name": "巴黎風炸雞（原味／去骨）",
         "price": "₩27,000／₩29,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3827,7 +3797,7 @@
         "ko": "맵소크",
         "name": "Spicy Shock 辣味炸雞（原味／去骨）",
         "price": "₩29,500／₩32,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3836,7 +3806,7 @@
         "ko": "크런치순살크래커",
         "name": "酥脆無骨雞肉餅／Crush Boneless Cracker",
         "price": "₩26,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3845,7 +3815,7 @@
         "ko": "자메이카 통다리 구이",
         "name": "牙買加風烤全雞腿",
         "price": "₩27,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3854,7 +3824,7 @@
         "ko": "참나무솔솔스모크치킨",
         "name": "橡木煙燻雞",
         "price": "₩26,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3863,7 +3833,7 @@
         "ko": "핫베이크 윙",
         "name": "Hot Bake 烘烤雞翅",
         "price": "₩28,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3872,7 +3842,7 @@
         "ko": "마르게리타 피자",
         "name": "瑪格麗特披薩（M）",
         "price": "₩25,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3881,7 +3851,7 @@
         "ko": "고르곤치즈 피자",
         "name": "Gorgonzola 藍紋起司披薩（M）",
         "price": "₩25,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3890,7 +3860,7 @@
         "ko": "페퍼로니 시카고피자",
         "name": "Pepperoni Chicago 披薩（M）",
         "price": "₩26,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3899,7 +3869,7 @@
         "ko": "허니리코타 시카고피자",
         "name": "蜂蜜 Ricotta Chicago 披薩（M）",
         "price": "₩26,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3908,7 +3878,7 @@
         "ko": "먹태 버터맛",
         "name": "烤乾明太魚（奶油口味）",
         "price": "₩22,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3917,7 +3887,7 @@
         "ko": "먹태 양념맛",
         "name": "烤乾明太魚（調味口味）",
         "price": "₩22,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3926,7 +3896,7 @@
         "ko": "먹태 반반",
         "name": "烤乾明太魚（奶油＋調味雙拼）",
         "price": "₩23,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3935,7 +3905,7 @@
         "ko": "오뎅탕",
         "name": "韓式魚板湯",
         "price": "₩18,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3944,7 +3914,7 @@
         "ko": "황도",
         "name": "糖水黃桃／水蜜桃水果盤",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3953,7 +3923,7 @@
         "ko": "국물떡볶이",
         "name": "湯汁辣炒年糕",
         "price": "₩13,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3962,7 +3932,7 @@
         "ko": "황금알치즈볼",
         "name": "黃金蛋起司球",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3971,7 +3941,7 @@
         "ko": "크림치즈볼",
         "name": "奶油起司球",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3980,7 +3950,7 @@
         "ko": "더블치즈볼",
         "name": "雙倍起司球",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3989,7 +3959,7 @@
         "ko": "모듬치즈볼(6EA)",
         "name": "綜合起司球（6 個）",
         "price": "₩9,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -3998,7 +3968,7 @@
         "ko": "새우스틱(2EA)",
         "name": "炸蝦條（2 支）",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4007,7 +3977,7 @@
         "ko": "타르타르 새우튀김(5개)",
         "name": "塔塔醬炸蝦（5 個）",
         "price": "₩13,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4016,7 +3986,7 @@
         "ko": "공기밥",
         "name": "白飯",
         "price": "₩3,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4025,7 +3995,7 @@
         "ko": "김치",
         "name": "泡菜",
         "price": "₩3,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4034,7 +4004,7 @@
         "ko": "모듬감자튀김",
         "name": "綜合薯條",
         "price": "₩13,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4043,7 +4013,7 @@
         "ko": "감자튀김",
         "name": "薯條",
         "price": "₩6,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4052,7 +4022,7 @@
         "ko": "롱치즈스틱(2EA)",
         "name": "長條起司條（2 支）",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4061,7 +4031,7 @@
         "ko": "소떡(양념맛)",
         "name": "韓式香腸年糕串（調味口味）",
         "price": "₩6,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4070,7 +4040,7 @@
         "ko": "뿌치킹 콘립(4개)",
         "name": "BBQ 調味玉米肋排（4 個）",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4079,7 +4049,7 @@
         "ko": "멘보샤",
         "name": "蝦多士／멘보샤",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4088,7 +4058,7 @@
         "ko": "오감볼",
         "name": "炸魷魚與馬鈴薯",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4097,7 +4067,7 @@
         "ko": "오징어튀김(5ea)",
         "name": "炸魷魚（5 個）",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4106,7 +4076,7 @@
         "ko": "치즈갈릭소스",
         "name": "起司蒜香醬",
         "price": "₩2,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4115,7 +4085,7 @@
         "ko": "파인마요소스",
         "name": "鳳梨美乃滋醬",
         "price": "₩2,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4124,7 +4094,7 @@
         "ko": "양념소스",
         "name": "韓式調味醬",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4133,7 +4103,7 @@
         "ko": "마요네즈",
         "name": "美乃滋",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4142,7 +4112,7 @@
         "ko": "볼케이노핫소스",
         "name": "Volcano 火山辣醬",
         "price": "₩3,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4151,7 +4121,7 @@
         "ko": "매직칠리소스",
         "name": "Magic Chili 魔法辣椒醬",
         "price": "₩2,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4160,7 +4130,7 @@
         "ko": "랜치드레싱",
         "name": "Ranch 牧場沙拉醬",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4169,7 +4139,7 @@
         "ko": "블랙페퍼시즈닝",
         "name": "黑胡椒調味粉",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4178,7 +4148,7 @@
         "ko": "허니머스타드소스",
         "name": "蜂蜜芥末醬",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4187,7 +4157,7 @@
         "ko": "매운양념소스",
         "name": "辣味韓式調味醬",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4196,7 +4166,7 @@
         "ko": "케찹",
         "name": "番茄醬",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4205,7 +4175,7 @@
         "ko": "치즈맛 시즈닝(파우더)",
         "name": "起司風味調味粉",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4214,7 +4184,7 @@
         "ko": "비비소스",
         "name": "BBQ 醬",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4223,7 +4193,7 @@
         "ko": "스모크소스",
         "name": "煙燻醬",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4232,7 +4202,7 @@
         "ko": "순살크래커소스",
         "name": "無骨雞肉餅沾醬",
         "price": "₩1,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4241,7 +4211,7 @@
         "ko": "레드착착시즈닝",
         "name": "Red Chak Chak 紅辣調味粉",
         "price": "₩2,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4250,7 +4220,7 @@
         "ko": "테라생맥주 425cc",
         "name": "Terra 生啤酒（425cc）",
         "price": "₩5,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4259,7 +4229,7 @@
         "ko": "테라생맥주 1700cc",
         "name": "Terra 生啤酒（1,700cc）",
         "price": "₩23,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4268,7 +4238,7 @@
         "ko": "테라생맥주 2700cc",
         "name": "Terra 生啤酒（2,700cc）",
         "price": "₩34,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4277,7 +4247,7 @@
         "ko": "버터 비어/블랙베리 비어",
         "name": "Butter Beer／Blackberry Beer",
         "price": "₩7,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4286,7 +4256,7 @@
         "ko": "타워피처",
         "name": "啤酒塔／Tower Feature",
         "price": "₩39,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4295,7 +4265,7 @@
         "ko": "하이네켄",
         "name": "Heineken",
         "price": "₩9,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4304,7 +4274,7 @@
         "ko": "GPA (Genesis pale ale)",
         "name": "Genesis Pale Ale 手工啤酒",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4313,7 +4283,7 @@
         "ko": "Genesis Weizen",
         "name": "Genesis Weizen 手工小麥啤酒",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4322,7 +4292,7 @@
         "ko": "콜라/스프라이트 355ml",
         "name": "可樂／雪碧（355ml）",
         "price": "₩3,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4331,7 +4301,7 @@
         "ko": "제로콜라 355ml",
         "name": "零卡可樂（355ml）",
         "price": "₩3,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4340,7 +4310,7 @@
         "ko": "수박주스",
         "name": "西瓜汁",
         "price": "₩7,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4349,7 +4319,7 @@
         "ko": "아메리카노",
         "name": "美式咖啡（熱 ₩5,000／冰 ₩5,500）",
         "price": "₩5,000／₩5,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4358,7 +4328,7 @@
         "ko": "녹차/캐모마일/유자차",
         "name": "綠茶／洋甘菊茶／柚子茶（熱 ₩5,000／冰 ₩5,500）",
         "price": "₩5,000／₩5,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4367,7 +4337,7 @@
         "ko": "오렌지주스",
         "name": "柳橙汁",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4376,7 +4346,7 @@
         "ko": "탄산수",
         "name": "氣泡水",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4385,7 +4355,7 @@
         "ko": "에이드(청포도/레몬/자몽)",
         "name": "氣泡飲（青葡萄／檸檬／葡萄柚）",
         "price": "₩6,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4394,7 +4364,7 @@
         "ko": "에이드(딸기)",
         "name": "草莓氣泡飲",
         "price": "₩6,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4403,7 +4373,7 @@
         "ko": "밀크티",
         "name": "奶茶",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4412,7 +4382,7 @@
         "ko": "레몬스파클링소다",
         "name": "檸檬氣泡蘇打",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4421,7 +4391,7 @@
         "ko": "아이스티(복숭아)",
         "name": "水蜜桃冰茶",
         "price": "₩5,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4430,7 +4400,7 @@
         "ko": "하우스와인(병/잔)",
         "name": "House Wine 紅／白葡萄酒（瓶／杯）",
         "price": "₩39,000／₩8,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4439,7 +4409,7 @@
         "ko": "오리지널 소주",
         "name": "原味燒酒（參이슬／처음처럼／새로／진로）",
         "price": "₩6,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4448,7 +4418,7 @@
         "ko": "별빛청하",
         "name": "星光清河",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4457,7 +4427,7 @@
         "ko": "자몽에이슬/청포도에이슬/사과",
         "name": "葡萄柚／青葡萄／蘋果風味燒酒",
         "price": "₩7,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4466,7 +4436,7 @@
         "ko": "복분자",
         "name": "覆盆子酒",
         "price": "₩17,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4475,7 +4445,7 @@
         "ko": "막걸리",
         "name": "韓式米酒",
         "price": "₩6,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4484,7 +4454,7 @@
         "ko": "짐빔(병/잔)",
         "name": "Jim Beam 威士忌（瓶／杯）",
         "price": "₩86,000／₩9,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4493,7 +4463,7 @@
         "ko": "산토리(병/잔)",
         "name": "Suntory 威士忌（瓶／杯）",
         "price": "₩89,000／₩9,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4502,7 +4472,7 @@
         "ko": "산토리 하이볼",
         "name": "Suntory Highball",
         "price": "₩9,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4511,7 +4481,7 @@
         "ko": "피치 하이볼",
         "name": "水蜜桃 Highball",
         "price": "₩9,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4520,7 +4490,7 @@
         "ko": "복분자 하이볼",
         "name": "覆盆子 Highball",
         "price": "₩12,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4529,7 +4499,7 @@
         "ko": "짐빔 하이볼",
         "name": "Jim Beam Highball",
         "price": "₩9,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4538,7 +4508,7 @@
         "ko": "레몬 하이볼",
         "name": "檸檬 Highball",
         "price": "₩8,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4547,7 +4517,7 @@
         "ko": "모히또",
         "name": "Mojito Highball",
         "price": "₩11,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4556,7 +4526,7 @@
         "ko": "블루레몬",
         "name": "藍檸檬 Highball",
         "price": "₩10,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4565,7 +4535,7 @@
         "ko": "막걸리 하이볼",
         "name": "韓式米酒 Highball",
         "price": "₩8,900",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4574,7 +4544,7 @@
         "ko": "카스/테라",
         "name": "Cass／Terra 瓶裝啤酒",
         "price": "₩6,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4583,7 +4553,7 @@
         "ko": "칭타오/서머스비 애플사이다",
         "name": "青島啤酒／Somersby 蘋果酒",
         "price": "₩7,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4592,7 +4562,7 @@
         "ko": "호가든",
         "name": "Hoegaarden",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4601,7 +4571,7 @@
         "ko": "기네스 드래프트/코젤다크",
         "name": "Guinness Draft／Kozel Dark",
         "price": "₩8,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4610,7 +4580,7 @@
         "ko": "코로나/블루문",
         "name": "Corona／Blue Moon",
         "price": "₩8,500",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       },
@@ -4619,21 +4589,21 @@
         "ko": "무알콜맥주",
         "name": "無酒精啤酒",
         "price": "₩7,000",
-        "grade": "C",
+        "grade": "N",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "依使用者提供的六張 BBQ 炸雞菜單照片整理，涵蓋套餐、炸雞、烤雞、披薩、下酒菜、配菜、醬料、飲料與酒類。保留菜單所列韓文／英文名稱及價格；原菜單部分部位、份量與雙拼選項以不同價格呈現，實際組合以現場菜單為準。圖片中的個別翻譯為中文整理，價格與當日供應尚未獨立核實。",
-    "priceDate": "2026-12-05 使用者提供的六張 BBQ 菜單照片；未獨立核價",
+    "menuGrade": "N",
+    "menuNote": "菜單品項及價格已由使用者透過 NAVER 地圖核實；依原資料整理韓文、繁體中文及韓元價格。 依使用者提供的六張菜單照片轉錄；各部位、雙拼等選項依照片所示。 實際供應及價格如有異動，以當日菜單為準。",
+    "priceDate": "2026/12/05｜使用者已於 NAVER 地圖核實",
     "products": [],
     "recommendations": [
       {
         "ko": "황금올리브치킨",
         "name": "黃金橄欖炸雞",
         "price": "依部位選項",
-        "grade": "C",
+        "grade": "N",
         "reason": "BBQ 炸雞代表性品項；原味與去骨／部位選項價格不同。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
@@ -4642,7 +4612,7 @@
         "ko": "A. 트리플 치킨 플래터",
         "name": "A. 三拼炸雞拼盤",
         "price": "₩49,800",
-        "grade": "C",
+        "grade": "N",
         "reason": "菜單 BEST SET MENU；含三種炸雞與多款配菜。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
@@ -4651,7 +4621,7 @@
         "ko": "A 세트",
         "name": "A 套餐",
         "price": "₩54,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "半半炸雞搭配薯條、起司球與兩杯生啤酒。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
@@ -4660,7 +4630,7 @@
         "ko": "B 세트",
         "name": "B 套餐",
         "price": "₩65,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "半半炸雞搭配 Pepperoni Chicago 披薩與兩杯生啤酒。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
@@ -4669,13 +4639,13 @@
         "ko": "자메이카 통다리 구이",
         "name": "牙買加風烤全雞腿",
         "price": "₩27,000",
-        "grade": "C",
+        "grade": "N",
         "reason": "菜單 BBQ Chicken 區列出的烤雞品項。",
         "sourceUrl": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
         "originalTextChecked": true
       }
     ],
-    "addressGrade": "C",
+    "addressGrade": "N",
     "notes": [
       "已將收藏分店由 BBQ치킨 홍대로데오점 更換為 BBQ치킨 홍대입구점；舊分店照片與地址不再沿用。",
       "本次六張使用者提供的菜單照片作為菜單資料來源；網站目前整理為文字菜單清單，尚未把原始照片檔加入網站圖片資產。"
@@ -4683,19 +4653,15 @@
     "sources": [
       {
         "url": "https://pcmap.place.naver.com/restaurant/2082398850/home?entry=bmp&from=map&fromPanelNum=2&timestamp=202612051315&locale=ko&svcName=map_pcv5&searchText=BBQ%EC%B9%98%ED%82%A8#",
-        "label": "NAVER Place｜BBQ치킨 홍대입구점（使用者提供）",
-        "grade": "C",
-        "scope": "新分店名稱、地址、每日營業時間；菜單內容依使用者提供的六張菜單照片整理",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "分店地址、營業時間及六張菜單照片中的品名與價格",
         "reviewedAt": "2026-12-05"
       }
     ],
-    "pending": [
-      "新分店實際店面照片待補",
-      "最後點餐與午休時間未提供",
-      "新分店地址及營業資訊尚待獨立交叉核實",
-      "菜單價格與當日供應待核實"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "yeonnam-jokbal": {
     "reviewedAt": "2026-12-03",
