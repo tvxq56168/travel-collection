@@ -1334,7 +1334,7 @@
     "overallGrade": "C"
   },
   "donjunam": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-05",
     "verifiedAt": null,
     "corrections": {},
     "photo": {
@@ -1348,75 +1348,203 @@
     },
     "schedule": {
       "days": [
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實"
+        "13:00–24:00",
+        "13:00–24:00",
+        "13:00–24:00",
+        "13:00–24:00",
+        "13:00–24:00",
+        "12:00–24:00",
+        "12:00–24:00"
       ],
       "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "週一至週五 13:00–24:00；週六、週日 12:00–24:00",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "closed": "未提供固定公休日資訊",
+      "breakTime": "未提供",
+      "lastOrder": "每日 22:50",
+      "reference": "週一至週五 13:00–24:00；週六、週日 12:00–24:00；每日最後點餐 22:50",
+      "notice": "依使用者提供的 돈주는남자 본점 營業資訊更新；臨時休假及營業異動以店家當日公告為準。"
     },
     "menu": [
       {
-        "ko": "제주 연탄초벌 근고기(540g)",
+        "section": "제주 돼지고기",
+        "ko": "제주 연탄초벌 근고기 (540g)",
         "name": "濟州炭火初烤豬肉拼盤（540g）",
         "price": "₩57,000",
         "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
-        "originalTextChecked": true
+        "sourceUrl": "",
+        "originalTextChecked": false
       },
       {
-        "ko": "제주生오겹살(180g)",
+        "section": "제주 돼지고기",
+        "ko": "제주生오겹살 (180g)",
         "name": "濟州生五花肉（180g）",
         "price": "₩19,000",
         "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
-        "originalTextChecked": true
+        "sourceUrl": "",
+        "originalTextChecked": false
       },
       {
-        "ko": "제주生목살(180g)",
+        "section": "제주 돼지고기",
+        "ko": "제주生목살 (180g)",
         "name": "濟州生豬頸肉（180g）",
         "price": "₩19,000",
         "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
-        "originalTextChecked": true
+        "sourceUrl": "",
+        "originalTextChecked": false
       },
       {
+        "section": "제주 돼지고기",
+        "ko": "제주生항정살 (150g)",
+        "name": "濟州生豬頸邊肉（150g）",
+        "price": "₩19,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "제주 돼지고기",
+        "ko": "제주生갈매기살 (150g)",
+        "name": "濟州生橫隔膜肉（150g）",
+        "price": "₩19,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "제주 돼지고기",
+        "ko": "제주生가브리살 (150g)",
+        "name": "濟州生豬肩胛肉（150g）",
+        "price": "₩19,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "소고기",
+        "ko": "갈비살 (100g)",
+        "name": "牛肋條（100g）",
+        "price": "₩29,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "소고기",
+        "ko": "안창살 (100g)",
+        "name": "牛橫膈膜肉（100g）",
+        "price": "₩39,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "소고기",
+        "ko": "토시살 (100g)",
+        "name": "牛嫩肩肉（100g）",
+        "price": "₩39,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "소고기",
+        "ko": "치마살 (100g)",
+        "name": "牛裙肉（100g）",
+        "price": "₩39,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "사이드 메뉴",
         "ko": "미나리 육회",
-        "name": "水芹菜生牛肉",
+        "name": "水芹菜韓式生牛肉",
         "price": "₩26,000",
         "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
-        "originalTextChecked": true
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "사이드 메뉴",
+        "ko": "치즈 불닭볶음면",
+        "name": "起司辣雞炒麵",
+        "price": "₩9,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "사이드 메뉴",
+        "ko": "김치볶음밥",
+        "name": "韓式泡菜炒飯",
+        "price": "₩9,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "사이드 메뉴",
+        "ko": "양푼大돼지김치찌개",
+        "name": "大鍋豬肉泡菜鍋",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "사이드 메뉴",
+        "ko": "된장찌개",
+        "name": "韓式大醬湯",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "사이드 메뉴",
+        "ko": "해장라면",
+        "name": "醒酒拉麵",
+        "price": "₩5,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "사이드 메뉴",
+        "ko": "물냉면",
+        "name": "韓式水冷麵",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
+      },
+      {
+        "section": "사이드 메뉴",
+        "ko": "비빔냉면",
+        "name": "韓式辣拌冷麵",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "",
+        "originalTextChecked": false
       }
     ],
     "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026/12/03 公開店家菜單資料（不等同本次確認售價）",
+    "menuNote": "依使用者提供的完整韓文菜單整理；尚未獨立核對線上頁面及現場供應，價格以店家當日菜單為準。",
+    "priceDate": "2026-12-05 使用者提供菜單；未獨立核實",
     "products": [],
     "recommendations": [
       {
-        "ko": "제주 연탄초벌 근고기(540g)",
+        "ko": "제주 연탄초벌 근고기 (540g)",
         "name": "濟州炭火初烤豬肉拼盤（540g）",
         "price": "₩57,000",
         "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "reason": "使用者提供的菜單品項；作為多人分享套餐候選。"
       },
       {
-        "ko": "제주生오겹살(180g)",
+        "ko": "제주生오겹살 (180g)",
         "name": "濟州生五花肉（180g）",
         "price": "₩19,000",
         "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "reason": "使用者提供的菜單品項；可作為單點豬肉選擇。"
       }
     ],
     "addressGrade": "C",
@@ -1428,17 +1556,19 @@
         "grade": "C",
         "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
         "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=vIcLSlT0c6Me",
+        "label": "原收藏店家資料（僅作店家識別參考）",
+        "grade": "C",
+        "scope": "菜單與營業時間以本次使用者提供內容更新；原來源未作為當期價格證據",
+        "reviewedAt": "2026-12-05"
       }
     ],
     "pending": [
-      "可靠實際分店照片",
-      "週一至週日營業時間",
-      "營業時間交叉／官方核實",
-      "固定公休日",
-      "午休時間",
-      "最後點餐",
-      "韓文原始菜單與當期價格核實",
-      "推薦理由"
+      "營業時間與最後點餐的獨立交叉核實",
+      "固定公休日與午休時間",
+      "完整韓文菜單及當期價格獨立核實"
     ],
     "overallGrade": "C"
   },
