@@ -1,7 +1,7 @@
 import records from './store-audit.json';
 
 export type Grade = 'A' | 'B' | 'C';
-export type AuditItem = { ko: string; name: string; price: string; grade: Grade; sourceUrl?: string; originalTextChecked?: boolean; referencePrice?: string; representative?: string };
+export type AuditItem = { ko: string; name: string; price: string; grade: Grade; section?: string; sourceUrl?: string; originalTextChecked?: boolean; referencePrice?: string; representative?: string };
 export type StoreAudit = {
   reviewedAt: string; verifiedAt: string | null; overallGrade: Grade;
   corrections: { ko?: string; address?: string; description?: string };
