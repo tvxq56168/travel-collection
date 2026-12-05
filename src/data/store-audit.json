@@ -963,7 +963,7 @@
     "overallGrade": "C"
   },
   "gim-suk": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-05",
     "verifiedAt": "2026-12-03",
     "corrections": {},
     "photo": {
@@ -994,82 +994,310 @@
     },
     "menu": [
       {
+        "section": "김숙성 세트 메뉴",
+        "ko": "김숙성 스페셜1",
+        "name": "金熟成套餐 1（2cm 厚切豬頸肉 2 人份＋限定熟成肉 250g＋꼬들살 250g）｜代表品項",
+        "price": "₩79,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 세트 메뉴",
+        "ko": "김숙성 스페셜2",
+        "name": "金熟成套餐 2（2cm 厚切豬頸肉 2 人份＋限定熟成肉 250g 聯名組合）｜代表品項",
+        "price": "₩56,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 세트 메뉴",
+        "ko": "名品김숙성 스페셜",
+        "name": "名品金熟成套餐（蝦形肋眼 200g＋낙엽살 200g＋特選豬頸肉 320g＋五花肉 160g＋牛胸肉大醬湯＋醬蟹＋玉米起司＋水芹菜）｜代表品項",
+        "price": "₩188,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 한돈 돼지고기",
         "ko": "김숙성 삼겹 (160g)",
-        "name": "熟成豬五花肉（160g）",
+        "name": "熟成豬五花肉（160g）｜代表品項",
         "price": "₩17,000",
-        "grade": "A",
+        "grade": "C",
         "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": true
+        "originalTextChecked": false
       },
       {
+        "section": "김숙성 한돈 돼지고기",
         "ko": "김숙성 특목살 (160g)",
-        "name": "熟成特選豬頸肉（160g；須以 2 份點餐）",
+        "name": "熟成特選豬頸肉（160g；需以 2 人份點餐）｜代表品項",
         "price": "₩17,000",
-        "grade": "A",
+        "grade": "C",
         "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": true
+        "originalTextChecked": false
       },
       {
+        "section": "김숙성 한돈 돼지고기",
         "ko": "김숙성 가브리살 (150g)",
         "name": "熟成豬背脊特殊部位（150g）",
         "price": "₩19,000",
-        "grade": "A",
+        "grade": "C",
         "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": true
+        "originalTextChecked": false
       },
       {
-        "ko": "김숙성 스페셜1",
-        "name": "熟成套餐 1（豬頸肉 2 份＋限定熟成肉 250g＋꼬들살 250g）",
-        "price": "₩79,000",
-        "grade": "A",
+        "section": "김숙성 한돈 돼지고기",
+        "ko": "김숙성 꼬들살 (150g)",
+        "name": "꼬들살（150g；口感Q彈的豬肉特殊部位）",
+        "price": "₩19,000",
+        "grade": "C",
         "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": true
+        "originalTextChecked": false
       },
       {
-        "ko": "김숙성 스페셜2",
-        "name": "熟成套餐 2（豬頸肉 2 份＋限定熟成肉 250g）",
-        "price": "₩56,000",
-        "grade": "A",
+        "section": "김숙성 한우 소고기",
+        "ko": "김숙성 한우 ++ 미나리 육회",
+        "name": "1++ 韓牛水芹菜生牛肉（新品）",
+        "price": "₩21,000",
+        "grade": "C",
         "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": true
+        "originalTextChecked": false
       },
       {
+        "section": "김숙성 한우 소고기",
+        "ko": "김숙성 새우등심 (130g)",
+        "name": "韓牛蝦形肋眼（130g）",
+        "price": "₩49,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 한우 소고기",
+        "ko": "김숙성 꽃등심 (130g)",
+        "name": "韓牛花肋眼／霜降肋眼（130g）",
+        "price": "₩42,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 한우 소고기",
+        "ko": "김숙성 한우 낙엽살",
+        "name": "韓牛 낙엽살（嫩肩部位）",
+        "price": "₩39,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "차돌 된장찌개",
+        "name": "牛胸肉大醬湯（白飯另計）｜代表品項",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "한돈 김치찌개",
+        "name": "韓豬泡菜鍋",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "오꼬노미 계란찜",
+        "name": "大阪燒風韓式蒸蛋｜代表品項",
+        "price": "₩9,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
         "ko": "한우++ 육회 비빔밥",
-        "name": "韓牛生牛肉拌飯",
+        "name": "1++ 韓牛生牛肉拌飯（新品）",
         "price": "₩15,000",
-        "grade": "A",
+        "grade": "C",
         "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": true
+        "originalTextChecked": false
       },
       {
-        "ko": "名品김숙성 스페셜",
-        "name": "名品熟成套餐（牛肋眼蓋 200g、韓牛 200g、豬頸肉 320g、五花肉 160g 及配菜）",
-        "price": "₩188,000",
-        "grade": "A",
+        "section": "김숙성 사이드메뉴",
+        "ko": "양념게장밥",
+        "name": "醬蟹醬拌飯｜代表品項",
+        "price": "₩9,000",
+        "grade": "C",
         "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "originalTextChecked": true
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "돌판 치즈불닭게티",
+        "name": "石板起司辣雞炸醬炒麵（新品）",
+        "price": "₩8,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "돌판 치즈볶음밥",
+        "name": "石板起司炒飯（1人份；加 100% 莫札瑞拉起司另加 ₩3,000）",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "꽃게 라면",
+        "name": "螃蟹拉麵",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "들기름 파국수",
+        "name": "紫蘇油蔥絲麵",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "미나리 비빔국수",
+        "name": "水芹菜辣拌麵",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "냉국수",
+        "name": "韓式涼麵",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "고소한 콘치즈",
+        "name": "香濃玉米起司",
+        "price": "₩6,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "양념게장",
+        "name": "韓式醬蟹",
+        "price": "₩6,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "미나리 추가",
+        "name": "追加水芹菜",
+        "price": "₩4,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 사이드메뉴",
+        "ko": "바닐라 아이스크림",
+        "name": "香草冰淇淋",
+        "price": "₩3,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 주류/음료",
+        "ko": "메론바나나우유",
+        "name": "哈密瓜香蕉牛奶",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 주류/음료",
+        "ko": "커피바나나우유",
+        "name": "咖啡香蕉牛奶",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 주류/음료",
+        "ko": "위스키 하이볼",
+        "name": "威士忌 Highball（波本／伯爵茶口味二選一）",
+        "price": "₩9,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 주류/음료",
+        "ko": "애플망고 하이볼",
+        "name": "蘋果芒果 Highball",
+        "price": "₩10,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
+      },
+      {
+        "section": "김숙성 주류/음료",
+        "ko": "수제 과일 막걸리",
+        "name": "手作水果米酒（草莓／芒果／藍莓三選一）",
+        "price": "₩7,000",
+        "grade": "C",
+        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
+        "originalTextChecked": false
       }
     ],
-    "menuGrade": "A",
-    "menuNote": "本次核對官方菜單；價格／供應仍可能異動。",
-    "priceDate": "官方菜單檢視日 2026-12-03",
+    "menuGrade": "C",
+    "menuNote": "依使用者提供的完整韓文菜單整理，保留原始韓文、分類與價格；尚未獨立核對線上頁面及現場供應，實際價格以店家當日菜單為準。",
+    "priceDate": "2026-12-05 使用者提供菜單；未獨立核實",
     "products": [],
     "recommendations": [
       {
-        "ko": "김숙성 삼겹 (160g)",
-        "name": "熟成豬五花肉（160g）",
-        "price": "₩17,000",
-        "grade": "A",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "reason": "官方菜單將熟成五花肉與特選豬頸肉列為代表品項，可先比較兩種豬肉部位。"
+        "ko": "김숙성 스페셜1",
+        "name": "金熟成套餐 1（2cm 厚切豬頸肉 2 人份＋限定熟成肉 250g＋꼬들살 250g）",
+        "price": "₩79,000",
+        "grade": "C",
+        "reason": "店家菜單標示為代表品項；份量與價格依提供的菜單內容。"
       },
       {
-        "ko": "김숙성 특목살 (160g)",
-        "name": "熟成特選豬頸肉（160g；須以 2 份點餐）",
-        "price": "₩17,000",
-        "grade": "A",
-        "sourceUrl": "https://www.hongdae-restaurant.kr/ko/menu",
-        "reason": "官方菜單將熟成五花肉與特選豬頸肉列為代表品項，可先比較兩種豬肉部位。"
+        "ko": "명품김숙성 스페셜",
+        "name": "名品金熟成套餐",
+        "price": "₩188,000",
+        "grade": "C",
+        "reason": "包含多種肉品與配菜，店家菜單標示為代表品項。"
+      },
+      {
+        "ko": "김숙성 한우 ++ 미나리 육회",
+        "name": "1++ 韓牛水芹菜生牛肉",
+        "price": "₩21,000",
+        "grade": "C",
+        "reason": "店家菜單標示為新品。"
       }
     ],
     "addressGrade": "A",
@@ -1077,10 +1305,10 @@
     "sources": [
       {
         "url": "https://www.hongdae-restaurant.kr/ko/menu",
-        "label": "店家官方韓文菜單",
-        "grade": "A",
-        "scope": "品項、份量、價格",
-        "reviewedAt": "2026-12-03"
+        "label": "店家官方菜單頁（待重新核對）",
+        "grade": "C",
+        "scope": "本次完整菜單依使用者提供的韓文內容更新；線上頁面及現場價格尚未重新核對。",
+        "reviewedAt": "2026-12-05"
       },
       {
         "url": "https://www.hongdae-restaurant.kr/ko/visit",
@@ -1092,7 +1320,8 @@
     ],
     "pending": [
       "午休時間",
-      "最後點餐"
+      "最後點餐",
+      "最新菜單線上內容及現場價格待重新核對"
     ],
     "overallGrade": "C"
   },
