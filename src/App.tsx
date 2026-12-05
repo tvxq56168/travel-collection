@@ -89,7 +89,7 @@ const dayPlans = [
   {date:'12/21',weekday:'一',title:'抵達首爾・新村',areas:['新村','弘大'],summary:'仁川機場 → 弘大入口站 → 住宿寄放行李 → MONEY BOX 換匯 → 新村商圈 → 返回弘大。',focus:'午餐安排新村辣燉牛排骨、晚餐安排善良烤腸；餐後採買 E-Mart 與 ACE Mart。'},
   {date:'12/22',weekday:'二',title:'弘大・延南洞',areas:['弘大','延南洞'],summary:'午餐金熟成 → 弘大、延南洞逛街購物 → 晚餐一沙鉢居酒屋。',focus:'以步行串接弘大與延南洞店家，不另外安排地鐵。'},
   {date:'12/23',weekday:'三',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞午餐 JOJO 蛤蜊刀削麵 → 聖水商圈購物 → 孔德晚餐麻浦元祖人蔘雞湯 → 返回弘大。',focus:'弘大入口站出發，聖水洞與孔德之間搭乘地鐵轉乘。'},
-  {date:'12/24',weekday:'四',title:'醫美・高速巴士地下街・東大門',areas:['弘大','高速巴士地下街','東大門'],summary:'12:30 弘大醫美診所 → 午餐李家小章魚 → GOTO MALL → 東大門購物 → 晚餐孔陵一隻雞 → 返回弘大。',focus:'醫美療程預計 2～3 小時；診所位於弘大，診所與李家小章魚之間步行即可。'},
+  {date:'12/24',weekday:'四',title:'醫美・高速巴士地下街・東大門',areas:['弘大','高速巴士地下街','東大門'],summary:'11:30 弘大醫美診所 → 午餐李家小章魚 → GOTO MALL → 東大門購物 → 晚餐孔陵一隻雞 → 返回弘大。',focus:'醫美療程預計 2～3 小時；診所位於弘大，診所與李家小章魚之間步行即可。'},
   {date:'12/25',weekday:'五',title:'退房・望遠市場・返台',areas:['望遠市場'],summary:'12:00 退房並寄放行李 → 望遠市場 → 15:45 返回弘大領行李 → AREX 前往仁川機場 T1。',focus:'長榮 BR159 於 19:45 起飛，預計約 16:40 抵達仁川機場。'},
 ];
 
@@ -297,7 +297,7 @@ function DayThreeSchedule() {
 
 function DayFourSchedule() {
   return <ItineraryScheduleShell>
-    <ItineraryStop time="12:30" title="抵達弘大醫美診所" detail="診所位於弘大商圈；諮詢、敷麻及醫美療程，預計 2～3 小時。從住宿步行前往，不需搭地鐵。"/>
+    <ItineraryStop time="11:30" title="抵達弘大醫美診所" detail="診所位於弘大商圈；諮詢、敷麻及醫美療程，預計 2～3 小時。從住宿步行前往，不需搭地鐵。"/>
     <ItineraryStop time="療程結束後・午餐" title="李家小章魚（이가네쭈꾸미）" detail="弘大店；診所與餐廳都在弘大商圈，步行前往即可。">
       <ItineraryPlaceCards ids={['iga']}/>
     </ItineraryStop>
