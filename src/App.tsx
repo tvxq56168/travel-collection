@@ -90,7 +90,7 @@ const dayPlans = [
   {date:'12/22',weekday:'二',title:'弘大・延南洞',areas:['弘大','延南洞'],summary:'午餐金熟成 → 弘大、延南洞逛街購物 → 晚餐一沙鉢居酒屋。',focus:'以步行串接弘大與延南洞店家，不另外安排地鐵。'},
   {date:'12/23',weekday:'三',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞午餐 JOJO 蛤蜊刀削麵 → 聖水商圈購物 → 孔德晚餐麻浦元祖人蔘雞湯 → 返回弘大。',focus:'弘大入口站出發，聖水洞與孔德之間搭乘地鐵轉乘。'},
   {date:'12/24',weekday:'四',title:'醫美・高速巴士地下街・東大門',areas:['弘大','高速巴士地下街','東大門'],summary:'11:30 弘大醫美診所 → 午餐李家小章魚 → GOTO MALL → 東大門購物 → 晚餐孔陵一隻雞 → 返回弘大。',focus:'醫美療程預計 2～3 小時；診所位於弘大，診所與李家小章魚之間步行即可。'},
-  {date:'12/25',weekday:'五',title:'退房・望遠市場・返台',areas:['望遠市場'],summary:'12:00 退房並寄放行李 → 望遠市場 → 15:45 返回弘大領行李 → AREX 前往仁川機場 T1。',focus:'長榮 BR159 於 19:45 起飛，預計約 16:40 抵達仁川機場。'},
+  {date:'12/25',weekday:'五',title:'退房・望遠市場・返台',areas:['望遠市場'],summary:'12:00 退房、倒垃圾 → 弘大入口站置物櫃寄放行李（MONEY BOX 備案）→ 望遠市場 → 15:45 返回弘大領行李 → AREX 前往仁川機場 T1。',focus:'長榮 BR159 於 19:45 起飛，預計約 17:00–17:15 抵達仁川機場。'},
 ];
 
 const naverSearch = (query: string) => 'https://map.naver.com/p/search/' + encodeURIComponent(query);
@@ -325,7 +325,7 @@ function DayFourSchedule() {
 function DayFiveSchedule() {
   const marketPlaces=places.filter(place=>place.area==='望遠市場'&&place.category==='food'&&place.id!=='mangwon-market');
   return <ItineraryScheduleShell>
-    <ItineraryStop time="12:00" title="住宿退房、倒垃圾並寄放行李" detail="完成退房清單，行李寄放住宿。"/>
+    <ItineraryStop time="12:00" title="住宿退房、倒垃圾並寄放行李" detail="完成退房清單後，前往弘大入口站寄放行李。"><div style={{lineHeight:1.7}}><p style={{margin:"0 0 6px"}}><strong>優先：</strong>確認弘大入口站內是否有足夠且尺寸合適的行李置物櫃。</p><p style={{margin:0}}><strong>備案：</strong>若置物櫃已滿或尺寸不足，前往 MONEY BOX 延南洞店（弘大入口站 3 號出口）寄放行李。</p></div></ItineraryStop>
     <InlineRoute label="🟢 地鐵 2 號線" route="弘大入口站 → 合井站（1站）" query="홍대입구역 합정역 지하철 2호선"/>
     <InlineRoute label="🟤 轉乘地鐵 6 號線" route="合井站 → 望遠站（1站）" query="합정역 망원역 지하철 6호선"/>
     <ItineraryStop time="12:30" title="望遠市場（망원시장）" detail="望遠站 2 號出口｜出站步行前往市場；市場小吃、自由逛街、購物。">
@@ -333,9 +333,9 @@ function DayFiveSchedule() {
     </ItineraryStop>
     <InlineRoute label="🟤 地鐵 6 號線" route="望遠站 → 合井站（1站）" query="망원역 합정역 지하철 6호선"/>
     <InlineRoute label="🟢 轉乘地鐵 2 號線" route="合井站 → 弘大入口站（1站）" query="합정역 홍대입구역 지하철 2호선"/>
-    <ItineraryStop time="15:45" title="抵達弘大入口站、領取行李" detail="回住宿領取行李，再前往 AREX 機場快線月台。"/>
+    <ItineraryStop time="15:45" title="抵達弘大入口站、領取行李" detail="前往原寄放地點（地鐵置物櫃或 MONEY BOX 延南洞店）領取行李，再前往 AREX 機場鐵路月台。"/>
     <InlineRoute label="🟣 AREX 普通列車" route="弘大入口站 → 仁川機場 T1（直達，約 52～55 分鐘）" query="홍대입구역 인천공항1터미널역 공항철도"/>
-    <ItineraryStop time="約 16:40" title="抵達仁川機場 T1" detail="距離 19:45 長榮 BR159 起飛約 3 小時 5 分鐘。"/>
+    <ItineraryStop time="約 17:00–17:15" title="抵達仁川機場 T1" detail="辦理長榮航空報到、行李托運、出境及退稅。距離 19:45 起飛約 2 小時 30 分鐘至 2 小時 45 分鐘。"/>
     <ItineraryStop time="19:45" title="長榮 BR159 起飛返台" detail="仁川機場 T1 → 桃園機場，預計 21:40 抵達。"/>
   </ItineraryScheduleShell>;
 }
