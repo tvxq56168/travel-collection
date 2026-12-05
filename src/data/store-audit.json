@@ -985,12 +985,12 @@
         "12:00–翌日02:00",
         "12:00–翌日02:00"
       ],
-      "grade": "A",
-      "closed": "全年無休；臨時異動依店家公告",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "每日 12:00–翌日 02:00",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "C",
+      "closed": "NAVER Place 每週七日均列營業時間；未列固定公休日",
+      "breakTime": "NAVER Place 未提供",
+      "lastOrder": "NAVER Place 未提供",
+      "reference": "每日 12:00–翌日 02:00（NAVER Place）",
+      "notice": "依使用者提供的 NAVER Place 店家頁營業時間更新；節慶及臨時異動以店家當日公告為準。"
     },
     "menu": [
       {
@@ -1316,12 +1316,20 @@
         "grade": "A",
         "scope": "地址、每日時間、全年無休",
         "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://pcmap.place.naver.com/restaurant/1330586423/home",
+        "label": "NAVER Place 金熟成弘大店（使用者提供）",
+        "grade": "C",
+        "scope": "每週七日營業時間；依使用者貼上的頁面文字更新，尚未獨立重新核對",
+        "reviewedAt": "2026-12-05"
       }
     ],
     "pending": [
+      "最新菜單線上內容及現場價格待重新核對",
       "午休時間",
       "最後點餐",
-      "最新菜單線上內容及現場價格待重新核對"
+      "NAVER Place 營業時間尚待獨立重新核對"
     ],
     "overallGrade": "C"
   },
