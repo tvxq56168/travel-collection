@@ -265,7 +265,7 @@ function DayTwoSchedule() {
     </ItineraryStop>
     <ItineraryStop time="餐後" title="弘大・延南洞商圈逛街購物" detail="全天以步行串接，依店家位置自由安排順序。">
       <div style={{marginBottom:8,fontSize:12,fontWeight:600}}>弘大店家</div>
-      <ItineraryPlaceCards ids={['loofon','koclo','chimney','hemeko-hongdae','musinsa-hd']}/>
+      <ItineraryPlaceCards ids={['loofon','koclo','chimney','hemeko-hongdae','musinsa-hd','off-pharmacy']}/>
       <div style={{margin:'14px 0 8px',fontSize:12,fontWeight:600}}>延南洞店家</div>
       <ItineraryPlaceCards ids={['mandong','little-victory']}/>
     </ItineraryStop>
