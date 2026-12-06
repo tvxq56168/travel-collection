@@ -5577,28 +5577,32 @@
         "name": "豬肉特殊部位拼盤",
         "reason": "含 가브리살、항정살、갈매기살、꼬들살 四種部位，適合初訪一次比較不同口感。",
         "price": "₩52,000",
-        "source": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
       },
       {
         "ko": "꼬들살",
         "name": "꼬들살",
         "reason": "店家招牌特殊部位，食記特別提到脆彈、有嚼勁。",
         "price": "₩16,000",
-        "source": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
       },
       {
         "ko": "벌집껍데기",
         "name": "蜂巢豬皮",
         "reason": "店家列為追加品項人氣第一，口感Q彈。",
         "price": "₩10,000",
-        "source": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
       },
       {
         "ko": "된장술밥",
         "name": "大醬湯拌飯",
         "reason": "含飯、蔬菜與肉類，適合作為烤肉後的收尾。",
         "price": "₩9,000",
-        "source": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
       }
     ],
     "addressGrade": "C",
@@ -5887,25 +5891,29 @@
         "ko": "마늘바게트",
         "name": "蒜香法棍",
         "reason": "店家招牌，蒜香醬深入麵包；多篇食記列為必點。",
-        "source": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/"
+        "grade": "B",
+        "sourceUrl": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/"
       },
       {
         "ko": "카푸치노",
         "name": "卡布奇諾麵包",
         "reason": "店員推薦的招牌品項之一，與蒜香法棍並列人氣前兩名。",
-        "source": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/"
+        "grade": "B",
+        "sourceUrl": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/"
       },
       {
         "ko": "어니언베이글",
         "name": "洋蔥貝果",
         "reason": "多篇麵包店巡禮文章列為人氣品項。",
-        "source": "https://www.diningcode.com/profile.php?rid=cuKdqeKhJVcb"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=cuKdqeKhJVcb"
       },
       {
         "ko": "소금소보로",
         "name": "鹽味酥菠蘿",
         "reason": "鹹甜口味，列入常見推薦麵包。",
-        "source": "https://superchart.com/ko/%40menu-board-lunch/mandong-bakery-yeonnam-weekday-reservation/"
+        "grade": "B",
+        "sourceUrl": "https://superchart.com/ko/%40menu-board-lunch/mandong-bakery-yeonnam-weekday-reservation/"
       }
     ],
     "addressGrade": "C",
@@ -6020,37 +6028,43 @@
         "ko": "흑임자 까눌레",
         "name": "黑芝麻可麗露",
         "reason": "食記特別推薦，外脆內軟、芝麻香氣明顯。",
-        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
       },
       {
         "ko": "카라멜 까눌레",
         "name": "焦糖可麗露",
         "reason": "食記推薦口味，焦糖甜香、外脆內軟。",
-        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
       },
       {
         "ko": "바닐라 까눌레",
         "name": "香草可麗露",
         "reason": "訪客評論特別推薦，外層酥脆、內部濕潤並帶香草奶香。",
-        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
       },
       {
         "ko": "티그레",
         "name": "蒂格雷",
         "reason": "訪客評論提到巧克力苦甜平衡，且是當次最喜歡的品項。",
-        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
       },
       {
         "ko": "아몬드 소금카라멜 휘낭시에",
         "name": "杏仁海鹽焦糖費南雪",
         "reason": "杏仁增添口感，帶鹹甜焦糖與奶油香。",
-        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
       },
       {
         "ko": "고르곤졸라 감자 마들렌",
         "name": "高貢佐拉起司馬鈴薯瑪德蓮",
         "reason": "較特別的鹹甜組合，含馬鈴薯丁與起司風味。",
-        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "grade": "B",
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
       }
     ],
     "addressGrade": "C",
@@ -6956,28 +6970,32 @@
         "name": "焦糖布蕾法式吐司",
         "reason": "現做熱盤招牌吐司，亦是聖水店旅遊指南特別推薦品項。",
         "price": "₩14,900",
-        "source": "https://www.koreatodo.com/seongsu"
+        "grade": "B",
+        "sourceUrl": "https://www.koreatodo.com/seongsu"
       },
       {
         "ko": "메이플 베이컨 피스타치오 토스트",
         "name": "楓糖培根開心果吐司",
         "reason": "店家菜單代表品項，甜鹹風味組合。",
         "price": "₩16,900",
-        "source": "https://www.koreatodo.com/seongsu"
+        "grade": "B",
+        "sourceUrl": "https://www.koreatodo.com/seongsu"
       },
       {
         "ko": "솔티드버터 생 식빵",
         "name": "鹽味奶油生吐司",
         "reason": "招牌生吐司，適合單買麵包外帶。",
         "price": "₩5,800（半條）／₩9,500（整條）",
-        "source": "https://en.luuumu.com/standard-bread-korea/"
+        "grade": "B",
+        "sourceUrl": "https://en.luuumu.com/standard-bread-korea/"
       },
       {
         "ko": "트러플 양송이 스프",
         "name": "松露蘑菇濃湯",
         "reason": "多篇訪客評論提到的熱門鹹食搭配。",
         "price": "₩8,500",
-        "source": "https://restaurantguru.com/Standard-Bread-Seoul"
+        "grade": "B",
+        "sourceUrl": "https://restaurantguru.com/Standard-Bread-Seoul"
       }
     ],
     "addressGrade": "C",
@@ -7170,21 +7188,24 @@
         "name": "Pandoro 義式甜麵包",
         "reason": "聖水店常見招牌麵包，表面撒滿糖粉。",
         "price": "₩6,000",
-        "source": "https://gokoreapin.com/en/food/seoul/onion-seongsu/"
+        "grade": "B",
+        "sourceUrl": "https://gokoreapin.com/en/food/seoul/onion-seongsu/"
       },
       {
         "ko": "앙버터",
         "name": "紅豆奶油麵包",
         "reason": "紅豆餡與奶油的經典搭配，列為聖水店代表麵包。",
         "price": "₩5,500",
-        "source": "https://gokoreapin.com/en/food/seoul/onion-seongsu/"
+        "grade": "B",
+        "sourceUrl": "https://gokoreapin.com/en/food/seoul/onion-seongsu/"
       },
       {
         "ko": "초콜릿 라떼",
         "name": "招牌巧克力拿鐵",
         "reason": "使用者提供的 NAVER 菜單以招牌描述列出。",
         "price": "₩7,000",
-        "source": "https://pcmap.place.naver.com/restaurant/38561949/home"
+        "grade": "B",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/38561949/home"
       }
     ],
     "addressGrade": "C",
@@ -7474,28 +7495,32 @@
         "name": "BUTTY 招牌三明治",
         "reason": "店名同款招牌，訪客紀錄中多次點選；蘋果墨西哥辣椒果醬、起司與松露蜂蜜形成甜鹹風味。",
         "price": "₩12,000",
-        "source": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/beoti-saendeuwichi-hauseu-butty-sandwich-house/"
+        "grade": "B",
+        "sourceUrl": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/beoti-saendeuwichi-hauseu-butty-sandwich-house/"
       },
       {
         "ko": "머쉬룸 멜트 파니니",
         "name": "蘑菇融化起司帕尼尼",
         "reason": "訪客點餐次數高，蘑菇、Havarti 起司與松露蜂蜜為主要風味。",
         "price": "₩16,000",
-        "source": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/beoti-saendeuwichi-hauseu-butty-sandwich-house/"
+        "grade": "B",
+        "sourceUrl": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/beoti-saendeuwichi-hauseu-butty-sandwich-house/"
       },
       {
         "ko": "에그마요 샌드위치",
         "name": "蛋沙拉美乃滋三明治",
         "reason": "常見訪客點餐品項，搭配半熟蛋與松露美乃滋。",
         "price": "₩13,500",
-        "source": "https://koripin.com/places/butty-sandwich-house/"
+        "grade": "B",
+        "sourceUrl": "https://koripin.com/places/butty-sandwich-house/"
       },
       {
         "ko": "베리 업",
         "name": "Berry Up 莓果飲",
         "reason": "店家推薦飲品，含草莓、櫻桃、覆盆莓、藍莓與優格。",
         "price": "₩9,000",
-        "source": "https://www.youtube.com/watch?v=Zv-jRU6VWJo"
+        "grade": "B",
+        "sourceUrl": "https://www.youtube.com/watch?v=Zv-jRU6VWJo"
       }
     ],
     "addressGrade": "C",
@@ -7634,21 +7659,24 @@
         "name": "豬腳（中份／2–3人）",
         "reason": "店家招牌主餐；官方首爾旅遊指南亦列為招牌菜，適合2–3人分享。",
         "price": "₩45,000",
-        "source": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
+        "grade": "B",
+        "sourceUrl": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
       },
       {
         "ko": "족발 (대)",
         "name": "豬腳（大份／3人）",
         "reason": "依人數選擇份量，與中份為同一招牌主餐。",
         "price": "₩50,000",
-        "source": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
+        "grade": "B",
+        "sourceUrl": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
       },
       {
         "ko": "족발 (특대)",
         "name": "豬腳（特大／4人）",
         "reason": "多人同行可選特大份，店家主要菜色仍以豬腳為主。",
         "price": "₩55,000",
-        "source": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
+        "grade": "B",
+        "sourceUrl": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
       }
     ],
     "addressGrade": "C",
@@ -7778,21 +7806,24 @@
         "name": "東竹蛤蜊刀削麵",
         "reason": "訪客文章中最常點的主餐（15篇中13篇提及），以蛤蜊湯頭與手工刀削麵為特色。",
         "price": "₩10,000",
-        "source": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/jojokalguksu-seongsujeom/"
+        "grade": "B",
+        "sourceUrl": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/jojokalguksu-seongsujeom/"
       },
       {
         "ko": "낙지해물파전",
         "name": "章魚海鮮煎餅",
         "reason": "訪客文章中高度常見（15篇中12篇提及），含章魚、魷魚與蝦，外層煎得酥脆。",
         "price": "₩15,000",
-        "source": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/jojokalguksu-seongsujeom/"
+        "grade": "B",
+        "sourceUrl": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/jojokalguksu-seongsujeom/"
       },
       {
         "ko": "물총조개탕",
         "name": "東竹蛤蜊湯",
         "reason": "店家菜單代表湯品，可作為刀削麵與海鮮煎餅以外的加點選項。",
         "price": "₩12,000",
-        "source": "https://aliceinwonderland.tistory.com/4"
+        "grade": "B",
+        "sourceUrl": "https://aliceinwonderland.tistory.com/4"
       }
     ],
     "addressGrade": "C",
