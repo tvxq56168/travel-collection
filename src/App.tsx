@@ -359,12 +359,15 @@ function DataGrade({grade}:{grade:Grade}) {
   return <span className={'data-grade grade-'+(grade==='N'?'b':grade)} title={gradeText[grade]}>{grade} · {gradeText[grade]}</span>;
 }
 function BilingualItems({items}:{items:AuditItem[]}) {
-  const hasDescription=items.some(item=>Boolean(item.description));
   const rows=items.flatMap((item,index)=>[
-    ...(item.section&&(index===0||items[index-1].section!==item.section)?[<tr className="menu-section-row" key={'section-'+index}><th colSpan={hasDescription?4:3} scope="rowgroup">{item.section}</th></tr>]:[]),
-    <tr key={item.ko+'-'+index}><td lang="ko">{item.ko}</td><td>{item.name}</td>{hasDescription&&<td>{item.description||'—'}</td>}<td>{item.price}</td></tr>
+    ...(item.section&&(index===0||items[index-1].section!==item.section)?[<tr className="menu-section-row" key={'section-'+index}><th colSpan={3} scope="rowgroup">{item.section}</th></tr>]:[]),
+    <tr key={item.ko+'-'+index}>
+      <td lang="ko">{item.ko}</td>
+      <td><div className="menu-item-names"><strong className="menu-item-title">{item.name}</strong>{item.description&&<small className="menu-item-description">{item.description}</small>}</div></td>
+      <td className="menu-item-price">{item.price}</td>
+    </tr>
   ]);
-  return <div className="store-table-wrap"><table className="store-data-table"><thead><tr><th scope="col">韓文名稱</th><th scope="col">中文名稱</th>{hasDescription&&<th scope="col">內容／口味</th>}<th scope="col">價格</th></tr></thead><tbody>{rows}</tbody></table></div>;
+  return <div className="store-table-wrap"><table className="store-data-table"><thead><tr><th scope="col">韓文名稱</th><th scope="col">中文名稱</th><th scope="col" className="menu-item-price">價格</th></tr></thead><tbody>{rows}</tbody></table></div>;
 }
 function CardPhoto({place,detail=false}:{place:Place;detail?:boolean}) {
   const audit=storeAudit[place.id];
