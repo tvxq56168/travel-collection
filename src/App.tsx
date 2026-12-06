@@ -86,7 +86,7 @@ const places: Place[] = placeRecords.map(place => ({ ...place, ...storeAudit[pla
 
 const areaNames = ['全部','弘大','延南洞','聖水洞','東大門','孔德','新村','望遠市場','高速巴士地下街'];
 const dayPlans = [
-  {date:'12/21',weekday:'一',title:'抵達首爾・新村',areas:['新村','弘大'],summary:'仁川機場 → 弘大入口站 → 住宿寄放行李 → MONEY BOX 換匯 → 新村商圈 → 返回弘大。',focus:'午餐安排新村辣燉牛排骨、晚餐安排善良烤腸；餐後採買 E-Mart 與 ACE Mart。'},
+  {date:'12/21',weekday:'一',title:'抵達首爾・新村',areas:['新村','弘大'],summary:'仁川機場 → 弘大入口站 → 住宿寄放行李 → MONEY BOX 換匯 → 延南豬腳 1987 → 新村商圈 → 返回弘大。',focus:'午餐安排延南豬腳 1987、晚餐安排新村辣燉牛排骨；餐後採買 E-Mart 與 ACE Mart。'},
   {date:'12/22',weekday:'二',title:'弘大・延南洞',areas:['弘大','延南洞'],summary:'午餐金熟成 → 弘大、延南洞逛街購物 → 晚餐一沙鉢居酒屋。',focus:'以步行串接弘大與延南洞店家，不另外安排地鐵。'},
   {date:'12/23',weekday:'三',title:'聖水洞・孔德',areas:['聖水洞','孔德'],summary:'聖水洞午餐 JOJO 蛤蜊刀削麵 → 聖水商圈購物 → 孔德晚餐麻浦元祖人蔘雞湯 → 返回弘大。',focus:'弘大入口站出發，聖水洞與孔德之間搭乘地鐵轉乘。'},
   {date:'12/24',weekday:'四',title:'醫美・高速巴士地下街・東大門',areas:['弘大','高速巴士地下街','東大門'],summary:'11:30 弘大醫美診所 → 午餐李家小章魚 → GOTO MALL → 東大門購物 → 晚餐孔陵一隻雞 → 返回弘大。',focus:'醫美療程預計 2～3 小時；診所位於弘大，診所與李家小章魚之間步行即可。'},
@@ -241,19 +241,19 @@ function DayOneSchedule() {
     <InlineRoute label="🟣 AREX 普通列車" route="仁川機場 T1 → 弘大入口站（直達，約 52～55 分鐘）" query="인천공항1터미널역 홍대입구역 공항철도"/>
     <ItineraryStop time="12:30–13:00" title="抵達弘大入口站" detail="搭乘 AREX 普通列車（各站停靠），直達弘大入口站。"/>
     <ItineraryStop time="13:00" title="住宿寄放行李" detail="住宿從 13:00 起開放提前寄放行李。若提早抵達或住宿尚未能寄放，可先到 MONEY BOX 延南洞店換匯及寄放行李，每件 4 小時 ₩5,000。"/>
-    <ItineraryStop time="13:30" title="MONEY BOX 延南洞店（弘大入口站 3 號出口）" detail="兌換韓幣；完成後步行返回弘大入口站搭乘地鐵。" >
+    <ItineraryStop time="13:30" title="MONEY BOX 延南洞店（弘大入口站 3 號出口）" detail="兌換韓幣；完成後前往延南洞午餐。" >
       <ItineraryPlaceCards ids={['moneybox-yeonnam']}/>
+    </ItineraryStop>
+    <ItineraryStop title="午餐：延南豬腳 1987（연남족발1987）" detail="現有店家資料標示週一 15:30 開門，安排較晚午餐；換匯後可先在延南洞自由活動，出發前再確認營業時間。">
+      <ItineraryPlaceCards ids={['yeonnam-jokbal']}/>
     </ItineraryStop>
     <InlineRoute label="🟢 地鐵 2 號線" route="弘大入口站 → 新村站（1站）" query="홍대입구역 신촌역 지하철 2호선"/>
     <ItineraryStop title="新村商圈（신촌）" detail="新村站 2、3 號出口｜自由逛街、購物。">
       <ItineraryPlaceCards ids={['daiso-sinchon']}/>
     </ItineraryStop>
-    <ItineraryStop title="午餐：新村辣燉牛排骨（소신이쏘）" detail="店家資料標示 15:00–17:00 午休，建議在午休前抵達用餐。">
-      <ItineraryPlaceCards ids={['sosin']}/>
-    </ItineraryStop>
     <ItineraryStop title="新村商圈逛街" detail="自由逛街、購物。"/>
-    <ItineraryStop title="晚餐：善良烤腸（착한곱창）" detail="網站目前店家資料標示週一 16:00 開門，安排為晚餐；出發前再確認當日營業時間。">
-      <ItineraryPlaceCards ids={['gopchang']}/>
+    <ItineraryStop title="晚餐：新村辣燉牛排骨（소신이쏘）" detail="店家資料標示 17:00 結束午休，晚餐最後點餐 21:00。">
+      <ItineraryPlaceCards ids={['sosin']}/>
     </ItineraryStop>
     <ItineraryStop title="E-Mart 新村店（이마트 신촌점）" detail="新村站 7、8 號出口附近｜採買零食、食品、伴手禮。">
       <ItineraryPlaceCards ids={['emart']}/>
