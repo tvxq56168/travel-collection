@@ -549,9 +549,9 @@ body{font-size:16px}
 .store-detail-section h4{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 12px;font-size:16px;line-height:1.6;color:#354157}
 .data-grade{display:inline-block;border:1px solid #cbd4df;border-radius:6px;padding:2px 6px;font-size:11px;line-height:1.5;font-weight:500;vertical-align:middle;background:#edf1f7;color:#52647d;margin-left:4px}
 .grade-A{color:#245d4a;background:#eaf4ef;border-color:#c5dfd3}.grade-C{color:#7c592e;background:#faf1e4;border-color:#e7d3b9}
-.store-weekly-hours,.store-hour-notes{margin:0;font-size:14px;line-height:1.7}
-.store-weekly-hours>div,.store-hour-notes>div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;padding:5px 0;border-bottom:1px solid #edf0f4}
-.store-weekly-hours dt,.store-hour-notes dt{color:#68748a}.store-weekly-hours dd,.store-hour-notes dd{margin:0;overflow-wrap:anywhere}
+.store-weekly-hours,.store-hour-notes,.store-opening-groups{margin:0;font-size:14px;line-height:1.7}
+.store-weekly-hours>div,.store-hour-notes>div,.store-opening-groups>div{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;padding:5px 0;border-bottom:1px solid #edf0f4}
+.store-weekly-hours dt,.store-hour-notes dt,.store-opening-groups dt{color:#68748a}.store-weekly-hours dd,.store-hour-notes dd,.store-opening-groups dd{margin:0;overflow-wrap:anywhere}
 .store-source-note,.store-unverified{font-size:13px;line-height:1.7;color:#68748a;margin:9px 0;overflow-wrap:anywhere}.store-unverified{color:#805f36;background:#faf5ec;border-radius:8px;padding:10px}
 .store-table-wrap{width:100%;overflow-x:auto}.store-data-table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:13px;line-height:1.6}
 .store-data-table th{font-weight:600;color:#55647a;background:#f1f3f7}.store-data-table th,.store-data-table td{padding:9px 6px;text-align:left;vertical-align:top;border-bottom:1px solid #e5e9ef;overflow-wrap:anywhere;word-break:normal}
