@@ -82,7 +82,7 @@
     "overallGrade": "C"
   },
   "ace-mart-sinchon": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
     "verifiedAt": null,
     "corrections": {},
     "photo": {
@@ -96,20 +96,20 @@
     },
     "schedule": {
       "days": [
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實"
+        "08:30–22:45",
+        "08:30–22:45",
+        "08:30–22:45",
+        "08:30–22:45",
+        "08:30–22:45",
+        "08:30–22:45",
+        "08:30–22:45"
       ],
-      "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "不適用（非餐飲店）",
-      "reference": "地圖商家資料標示每日 24 小時；尚未找到店家官方營業時間公告，實際營業狀況請以現場為準。",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "B",
+      "closed": "未提供公休日資訊",
+      "breakTime": "不適用",
+      "lastOrder": "不適用",
+      "reference": "每日 08:30–22:45（使用者提供 NAVER Place）",
+      "notice": "臨時休假及節慶營業異動請以店家最新公告為準。"
     },
     "menu": [],
     "menuGrade": "C",
@@ -165,8 +165,6 @@
       }
     ],
     "pending": [
-      "週一至週日營業時間",
-      "營業時間交叉／官方核實",
       "固定公休日",
       "午休時間",
       "代表商品、門市價格及推薦理由",
@@ -175,7 +173,7 @@
     "overallGrade": "C"
   },
   "daiso-sinchon": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
     "verifiedAt": null,
     "corrections": {},
     "photo": {
@@ -189,20 +187,20 @@
     },
     "schedule": {
       "days": [
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實"
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00",
+        "10:00–22:00"
       ],
-      "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "不適用（非餐飲店）",
-      "reference": "公開資料有 10:00–22:00 與 11:00–22:00 兩種紀錄，開門時間待確認",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "B",
+      "closed": "未提供公休日資訊",
+      "breakTime": "不適用",
+      "lastOrder": "不適用",
+      "reference": "每日 10:00–22:00（使用者提供 NAVER Place）",
+      "notice": "臨時休假及節慶營業異動請以店家最新公告為準。"
     },
     "menu": [],
     "menuGrade": "C",
@@ -266,8 +264,6 @@
     ],
     "pending": [
       "可靠實際分店照片",
-      "週一至週日營業時間",
-      "營業時間交叉／官方核實",
       "固定公休日",
       "午休時間",
       "代表商品、門市價格及推薦理由",
@@ -6108,7 +6104,7 @@
     "overallGrade": "C"
   },
   "gopchang": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
     "verifiedAt": null,
     "corrections": {},
     "photo": {
@@ -6122,74 +6118,96 @@
     },
     "schedule": {
       "days": [
-        "16:00–翌日01:00",
-        "16:00–翌日01:00",
-        "16:00–翌日01:00",
-        "16:00–翌日01:00",
-        "16:00–翌日01:00",
-        "16:00–翌日01:00",
+        "16:00–翌日 01:00",
+        "16:00–翌日 01:00",
+        "16:00–翌日 01:00",
+        "16:00–翌日 01:00",
+        "16:00–翌日 01:00",
+        "16:00–翌日 01:00",
         "公休"
       ],
-      "grade": "C",
-      "closed": "每週日（單一來源參考）",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "週一至週六 16:00–翌日 01:00；週日公休",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "B",
+      "closed": "每週日公休",
+      "breakTime": "未提供",
+      "lastOrder": "00:30",
+      "reference": "週一至週六 16:00–翌日 01:00；週日公休；最後點餐 00:30（使用者提供 NAVER Place）",
+      "notice": "臨時休假及節慶營業異動請以店家最新公告為準。"
     },
     "menu": [
       {
         "ko": "특모듬구이",
-        "name": "特選綜合烤腸（份量待確認）",
+        "name": "特選綜合烤腸",
         "price": "₩15,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "세트A",
+        "name": "A套餐",
+        "price": "₩51,900",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "세트B",
+        "name": "B套餐",
+        "price": "₩38,900",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
         "ko": "모듬구이",
-        "name": "綜合烤腸（份量待確認）",
+        "name": "綜合烤腸",
         "price": "₩9,900",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
         "ko": "대창구이",
-        "name": "烤牛大腸（份量待確認）",
+        "name": "烤牛大腸",
         "price": "₩9,900",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
-        "ko": "곱창구이",
-        "name": "烤牛小腸（份量待確認）",
-        "price": "₩13,900",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
-        "originalTextChecked": true
+        "ko": "막창구이",
+        "name": "烤牛皺胃",
+        "price": "₩9,900",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
         "ko": "염통구이",
-        "name": "烤牛心（份量待確認）",
+        "name": "烤牛心",
         "price": "₩8,900",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "곱창구이",
+        "name": "烤牛小腸",
+        "price": "₩13,900",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "한우육회",
+        "name": "韓牛生牛肉",
+        "price": "₩9,900",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
         "ko": "돌판볶음밥",
         "name": "石板炒飯",
         "price": "₩2,900",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/착한곱창",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026 年 10 月 21 日（NAVER Place 登錄資料）（不等同本次確認售價）",
+    "menuGrade": "B",
+    "menuNote": "依使用者提供的 NAVER Place 菜單整理。",
+    "priceDate": "2026/12/06 使用者提供 NAVER Place",
     "products": [],
     "recommendations": [
       {
@@ -6213,25 +6231,18 @@
     "notes": [],
     "sources": [
       {
-        "url": "https://eatrank.co.kr/매장/착한곱창",
-        "label": "原收藏所列菜單／分店來源",
-        "grade": "C",
-        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
-        "reviewedAt": "2026-12-03"
+        "url": "https://pcmap.place.naver.com/restaurant/1436458587/home",
+        "label": "NAVER Place 營業時間與菜單（使用者提供）",
+        "grade": "B",
+        "scope": "營業時間、公休日、最後點餐及菜單價格",
+        "reviewedAt": "2026-12-06"
       }
     ],
-    "pending": [
-      "可靠實際分店照片",
-      "營業時間交叉／官方核實",
-      "午休時間",
-      "最後點餐",
-      "韓文原始菜單與當期價格核實",
-      "推薦理由"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "B"
   },
   "sosin": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
     "verifiedAt": null,
     "corrections": {},
     "photo": {
@@ -6253,58 +6264,102 @@
         "12:00–22:00",
         "12:00–22:00"
       ],
-      "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "每日 12:00–22:00；午休 15:00–17:00；最後點餐 21:00",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "B",
+      "closed": "未提供公休日資訊",
+      "breakTime": "15:00–17:00",
+      "lastOrder": "21:00",
+      "reference": "每日 12:00–22:00；午休 15:00–17:00；最後點餐 21:00（使用者提供 NAVER Place）",
+      "notice": "臨時休假及節慶營業異動請以店家最新公告為準。"
     },
     "menu": [
       {
         "ko": "매운소갈비찜 1인분",
-        "name": "辣燉牛排骨（1 人份）",
+        "name": "辣燉牛排骨（每人）",
         "price": "₩17,000",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
         "ko": "크림소갈비찜 1인분",
-        "name": "奶油辣燉牛排骨（1 人份）",
+        "name": "奶油牛排骨（每人）",
         "price": "₩17,500",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
         "ko": "평일점심 매운소갈비찜",
-        "name": "平日午餐辣燉牛排骨（時段及最低份數待確認）",
+        "name": "平日午餐辣燉牛排骨",
         "price": "₩11,000",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
-        "ko": "볶음밥",
-        "name": "炒飯",
-        "price": "₩2,000",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
-        "originalTextChecked": true
+        "ko": "계란찜",
+        "name": "韓式蒸蛋",
+        "price": "₩4,000",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "누룽지",
+        "name": "鍋巴飯",
+        "price": "₩2,500",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "콘치즈 버터",
+        "name": "玉米起司奶油",
+        "price": "₩4,000",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "치즈사리",
+        "name": "起司加料",
+        "price": "₩3,000",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "주먹밥",
+        "name": "韓式飯糰",
+        "price": "₩4,000",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "공깃밥",
+        "name": "白飯",
+        "price": "₩1,000",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       },
       {
         "ko": "치즈볶음밥",
         "name": "起司炒飯",
         "price": "₩4,000",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=6UC0dJbfaUVx",
-        "originalTextChecked": true
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "볶음밥",
+        "name": "炒飯",
+        "price": "₩2,000",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
+      },
+      {
+        "ko": "당면/떡사리",
+        "name": "冬粉／年糕加料",
+        "price": "免費",
+        "grade": "B",
+        "sourceUrl": "NAVER Place menu supplied by user 2026-12-06"
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026 年 12 月 2 日查詢（不等同本次確認售價）",
+    "menuGrade": "B",
+    "menuNote": "依使用者提供的 NAVER Place 菜單整理。",
+    "priceDate": "2026/12/06 使用者提供 NAVER Place",
     "products": [],
     "recommendations": [
       {
@@ -6333,18 +6388,17 @@
         "grade": "C",
         "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
         "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://pcmap.place.naver.com/restaurant/36324567/home",
+        "label": "NAVER Place 營業時間與菜單（使用者提供）",
+        "grade": "B",
+        "scope": "每日營業時間、午休、最後點餐與菜單價格",
+        "reviewedAt": "2026-12-06"
       }
     ],
-    "pending": [
-      "可靠實際分店照片",
-      "營業時間交叉／官方核實",
-      "固定公休日",
-      "午休時間",
-      "最後點餐",
-      "韓文原始菜單與當期價格核實",
-      "推薦理由"
-    ],
-    "overallGrade": "C"
+    "pending": [],
+    "overallGrade": "B"
   },
   "ugly-bakery": {
     "reviewedAt": "2026-12-03",
