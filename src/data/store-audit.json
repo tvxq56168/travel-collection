@@ -6950,7 +6950,36 @@
     "menuNote": "使用者提供 NAVER Place 菜單，已逐項整理；重複顯示的代表／新品項已去重。",
     "priceDate": "2026/12/06 NAVER Place（使用者提供）",
     "products": [],
-    "recommendations": [],
+    "recommendations": [
+      {
+        "ko": "크림브륄레 프렌치 토스트",
+        "name": "焦糖布蕾法式吐司",
+        "reason": "現做熱盤招牌吐司，亦是聖水店旅遊指南特別推薦品項。",
+        "price": "₩14,900",
+        "source": "https://www.koreatodo.com/seongsu"
+      },
+      {
+        "ko": "메이플 베이컨 피스타치오 토스트",
+        "name": "楓糖培根開心果吐司",
+        "reason": "店家菜單代表品項，甜鹹風味組合。",
+        "price": "₩16,900",
+        "source": "https://www.koreatodo.com/seongsu"
+      },
+      {
+        "ko": "솔티드버터 생 식빵",
+        "name": "鹽味奶油生吐司",
+        "reason": "招牌生吐司，適合單買麵包外帶。",
+        "price": "₩5,800（半條）／₩9,500（整條）",
+        "source": "https://en.luuumu.com/standard-bread-korea/"
+      },
+      {
+        "ko": "트러플 양송이 스프",
+        "name": "松露蘑菇濃湯",
+        "reason": "多篇訪客評論提到的熱門鹹食搭配。",
+        "price": "₩8,500",
+        "source": "https://restaurantguru.com/Standard-Bread-Seoul"
+      }
+    ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -6959,6 +6988,27 @@
         "label": "NAVER Place（使用者提供）",
         "grade": "N",
         "scope": "營業時間與菜單",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.koreatodo.com/seongsu",
+        "label": "Seongsu 旅遊指南與招牌吐司推薦",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://en.luuumu.com/standard-bread-korea/",
+        "label": "Standard Bread 菜單及品項",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://restaurantguru.com/Standard-Bread-Seoul",
+        "label": "訪客評論與常見點餐",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
         "reviewedAt": "2026-12-06"
       }
     ],
@@ -7114,7 +7164,29 @@
     "menuNote": "使用者提供 NAVER Place 菜單，已逐項整理；重複顯示的代表／新品項已去重。",
     "priceDate": "2026/12/06 NAVER Place（使用者提供）",
     "products": [],
-    "recommendations": [],
+    "recommendations": [
+      {
+        "ko": "팡도르",
+        "name": "Pandoro 義式甜麵包",
+        "reason": "聖水店常見招牌麵包，表面撒滿糖粉。",
+        "price": "₩6,000",
+        "source": "https://gokoreapin.com/en/food/seoul/onion-seongsu/"
+      },
+      {
+        "ko": "앙버터",
+        "name": "紅豆奶油麵包",
+        "reason": "紅豆餡與奶油的經典搭配，列為聖水店代表麵包。",
+        "price": "₩5,500",
+        "source": "https://gokoreapin.com/en/food/seoul/onion-seongsu/"
+      },
+      {
+        "ko": "초콜릿 라떼",
+        "name": "招牌巧克力拿鐵",
+        "reason": "使用者提供的 NAVER 菜單以招牌描述列出。",
+        "price": "₩7,000",
+        "source": "https://pcmap.place.naver.com/restaurant/38561949/home"
+      }
+    ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -7123,6 +7195,20 @@
         "label": "NAVER Place（使用者提供）",
         "grade": "N",
         "scope": "營業時間與菜單",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://gokoreapin.com/en/food/seoul/onion-seongsu/",
+        "label": "Cafe Onion Seongsu 招牌麵包資訊",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://pcmap.place.naver.com/restaurant/38561949/home",
+        "label": "使用者提供的 NAVER 菜單",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
         "reviewedAt": "2026-12-06"
       }
     ],
@@ -7382,12 +7468,63 @@
     "menuNote": "使用者提供 NAVER Place 菜單，已逐項整理；重複顯示的代表／新品項已去重。",
     "priceDate": "2026/12/06 NAVER Place（使用者提供）",
     "products": [],
-    "recommendations": [],
+    "recommendations": [
+      {
+        "ko": "버티 샌드위치",
+        "name": "BUTTY 招牌三明治",
+        "reason": "店名同款招牌，訪客紀錄中多次點選；蘋果墨西哥辣椒果醬、起司與松露蜂蜜形成甜鹹風味。",
+        "price": "₩12,000",
+        "source": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/beoti-saendeuwichi-hauseu-butty-sandwich-house/"
+      },
+      {
+        "ko": "머쉬룸 멜트 파니니",
+        "name": "蘑菇融化起司帕尼尼",
+        "reason": "訪客點餐次數高，蘑菇、Havarti 起司與松露蜂蜜為主要風味。",
+        "price": "₩16,000",
+        "source": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/beoti-saendeuwichi-hauseu-butty-sandwich-house/"
+      },
+      {
+        "ko": "에그마요 샌드위치",
+        "name": "蛋沙拉美乃滋三明治",
+        "reason": "常見訪客點餐品項，搭配半熟蛋與松露美乃滋。",
+        "price": "₩13,500",
+        "source": "https://koripin.com/places/butty-sandwich-house/"
+      },
+      {
+        "ko": "베리 업",
+        "name": "Berry Up 莓果飲",
+        "reason": "店家推薦飲品，含草莓、櫻桃、覆盆莓、藍莓與優格。",
+        "price": "₩9,000",
+        "source": "https://www.youtube.com/watch?v=Zv-jRU6VWJo"
+      }
+    ],
     "addressGrade": "C",
     "notes": [
       "營業時間與菜單依使用者提供的 NAVER Place 文字資料整理；本次未附該店 NAVER 連結。"
     ],
-    "sources": [],
+    "sources": [
+      {
+        "url": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/beoti-saendeuwichi-hauseu-butty-sandwich-house/",
+        "label": "多篇訪客實際點餐彙整",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://koripin.com/places/butty-sandwich-house/",
+        "label": "推薦菜單及內容說明",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=Zv-jRU6VWJo",
+        "label": "店家介紹與推薦品項",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
+        "reviewedAt": "2026-12-06"
+      }
+    ],
     "pending": [],
     "overallGrade": "N",
     "userNaverVerified": true
@@ -7491,7 +7628,29 @@
     "menuNote": "使用者提供 NAVER Place 菜單，已逐項整理；重複顯示的代表／新品項已去重。",
     "priceDate": "2026/12/06 NAVER Place（使用者提供）",
     "products": [],
-    "recommendations": [],
+    "recommendations": [
+      {
+        "ko": "족발 (중)",
+        "name": "豬腳（中份／2–3人）",
+        "reason": "店家招牌主餐；官方首爾旅遊指南亦列為招牌菜，適合2–3人分享。",
+        "price": "₩45,000",
+        "source": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
+      },
+      {
+        "ko": "족발 (대)",
+        "name": "豬腳（大份／3人）",
+        "reason": "依人數選擇份量，與中份為同一招牌主餐。",
+        "price": "₩50,000",
+        "source": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
+      },
+      {
+        "ko": "족발 (특대)",
+        "name": "豬腳（特大／4人）",
+        "reason": "多人同行可選特大份，店家主要菜色仍以豬腳為主。",
+        "price": "₩55,000",
+        "source": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc"
+      }
+    ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -7500,6 +7659,13 @@
         "label": "NAVER Place（使用者提供）",
         "grade": "N",
         "scope": "營業時間與菜單",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://english.visitseoul.net/attractions/Seongsu-Jokbal/ENPv7s8vc",
+        "label": "首爾官方旅遊指南：招牌豬腳與份量價格",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
         "reviewedAt": "2026-12-06"
       }
     ],
@@ -7606,7 +7772,29 @@
     "menuNote": "使用者提供 NAVER Place 菜單，已逐項整理；重複顯示的代表／新品項已去重。",
     "priceDate": "2026/12/06 NAVER Place（使用者提供）",
     "products": [],
-    "recommendations": [],
+    "recommendations": [
+      {
+        "ko": "동죽칼국수",
+        "name": "東竹蛤蜊刀削麵",
+        "reason": "訪客文章中最常點的主餐（15篇中13篇提及），以蛤蜊湯頭與手工刀削麵為特色。",
+        "price": "₩10,000",
+        "source": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/jojokalguksu-seongsujeom/"
+      },
+      {
+        "ko": "낙지해물파전",
+        "name": "章魚海鮮煎餅",
+        "reason": "訪客文章中高度常見（15篇中12篇提及），含章魚、魷魚與蝦，外層煎得酥脆。",
+        "price": "₩15,000",
+        "source": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/jojokalguksu-seongsujeom/"
+      },
+      {
+        "ko": "물총조개탕",
+        "name": "東竹蛤蜊湯",
+        "reason": "店家菜單代表湯品，可作為刀削麵與海鮮煎餅以外的加點選項。",
+        "price": "₩12,000",
+        "source": "https://aliceinwonderland.tistory.com/4"
+      }
+    ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -7615,6 +7803,20 @@
         "label": "NAVER Place（使用者提供）",
         "grade": "N",
         "scope": "營業時間與菜單",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://gilpost.com/en/seoul/seongsu-dong-2-ga/places/jojokalguksu-seongsujeom/",
+        "label": "15篇實際到訪文章的點餐統計",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "https://aliceinwonderland.tistory.com/4",
+        "label": "JOJO 聖水店餐點介紹與雙人搭配建議",
+        "grade": "B",
+        "scope": "推薦品項、訪客點餐紀錄及推薦理由",
         "reviewedAt": "2026-12-06"
       }
     ],
