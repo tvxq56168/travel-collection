@@ -7272,16 +7272,10 @@
     "products": [],
     "recommendations": [],
     "addressGrade": "C",
-    "notes": [],
-    "sources": [
-      {
-        "url": "https://pcmap.place.naver.com/restaurant/0/home",
-        "label": "NAVER Place（使用者提供）",
-        "grade": "N",
-        "scope": "營業時間與菜單",
-        "reviewedAt": "2026-12-06"
-      }
+    "notes": [
+      "營業時間與菜單依使用者提供的 NAVER Place 文字資料整理；本次未附該店 NAVER 連結。"
     ],
+    "sources": [],
     "pending": [],
     "overallGrade": "N",
     "userNaverVerified": true
