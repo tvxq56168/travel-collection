@@ -5366,61 +5366,212 @@
     },
     "schedule": {
       "days": [
-        "15:00–翌日 01:00",
-        "15:00–翌日 01:00",
-        "15:00–翌日 01:00",
-        "15:00–翌日 01:00",
-        "15:00–翌日 01:00",
-        "15:00–翌日 01:00",
-        "15:00–翌日 01:00"
+        "15:00–隔日 01:00",
+        "15:00–隔日 01:00",
+        "15:00–隔日 01:00",
+        "15:00–隔日 01:00",
+        "15:00–隔日 01:00",
+        "15:00–隔日 01:00",
+        "15:00–隔日 01:00"
       ],
       "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "每日 15:00–翌日 01:00；最後點餐 00:30",
+      "closed": "無固定公休日（每日營業）",
+      "breakTime": "無資料",
+      "lastOrder": "00:30",
+      "reference": "每日 15:00–隔日 01:00；最後點餐 00:30",
       "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
     },
     "menu": [
       {
         "ko": "돼지한판(가브리,항정,갈매기,꼬들살)",
-        "name": "豬肉四部位拼盤（份量待確認）",
+        "name": "豬肉四部位拼盤",
         "price": "₩52,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-연남점",
+        "description": "「꼬들살、가브리살、갈매기살、항정살」四種特殊部位組合。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "꼬들살",
+        "name": "韓式豬頸特殊部位（꼬들살）",
+        "price": "₩16,000",
+        "description": "招牌部位，特色是濃郁肉香與彈牙口感。",
+        "grade": "N",
         "originalTextChecked": true
       },
       {
         "ko": "소한판(치마,안창,갈비살)",
-        "name": "牛肉三部位拼盤（份量待確認）",
+        "name": "牛肉三部位拼盤",
         "price": "₩85,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-연남점",
+        "description": "包含안창살、치마살、갈비살三種特殊部位。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "안창살",
+        "name": "牛橫隔膜肉",
+        "price": "₩32,000",
+        "description": "招牌牛肉部位，肉香濃郁、肉汁豐富。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "통삼겹살",
+        "name": "厚切五花肉",
+        "price": "₩16,000",
+        "description": "厚切五花肉，主打豐富肉汁。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "가브리살",
+        "name": "豬頰背肉",
+        "price": "₩17,000",
+        "description": "口感介於五花肉與梅花肉之間。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "항정살",
+        "name": "豬頸肉（松阪豬）",
+        "price": "₩18,000",
+        "description": "人氣部位，特色是層次分明的爽脆口感。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "갈매기살",
+        "name": "豬橫隔膜肉",
+        "price": "₩16,000",
+        "description": "招牌部位，口感Q彈。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "양념 갈매기살",
+        "name": "醃醬豬橫隔膜肉",
+        "price": "₩17,000",
+        "description": "調味醃製的豬橫隔膜肉。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "숯불왕갈비(300g)",
+        "name": "炭火特大豬排骨（300g）",
+        "price": "₩18,000",
+        "description": "炭火燒烤，份量標示為300g。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "벌집껍데기",
+        "name": "蜂巢豬皮",
+        "price": "₩10,000",
+        "description": "蜂巢切紋豬皮，適合追加點餐。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "꽃살",
+        "name": "牛花肉",
+        "price": "₩32,000",
+        "description": "油花較豐富，口感柔嫩。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "치마살",
+        "name": "牛裙肉",
+        "price": "₩29,000",
+        "description": "口感柔嫩的牛肉部位。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "갈비살",
+        "name": "牛肋條",
+        "price": "₩28,000",
+        "description": "帶有肉汁與Q彈口感。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "한우미나리육회 100g",
+        "name": "韓牛水芹生牛肉（100g）",
+        "price": "₩15,000",
+        "description": "韓牛搭配水芹與調味醬汁。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "한우미나리육회 150g",
+        "name": "韓牛水芹生牛肉（150g）",
+        "price": "₩23,000",
+        "description": "韓牛搭配水芹與調味醬汁。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "된장술밥",
+        "name": "大醬湯泡飯",
+        "price": "₩9,000",
+        "description": "米飯、蔬菜與肉類一起烹煮。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "치즈폭탄계란찜",
+        "name": "起司蒸蛋",
+        "price": "₩6,000",
+        "description": "手作醬料風味，口感蓬鬆濃郁。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "마약비빔밥",
+        "name": "招牌韓式拌飯",
+        "price": "₩5,000",
+        "description": "類似韓式古早味便當的拌飯。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "군대라면",
+        "name": "軍隊拉麵",
+        "price": "₩4,000",
+        "description": "以軍用餐盒風格容器盛裝的拉麵。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "물냉면",
+        "name": "韓式冷湯麵",
+        "price": "₩6,000",
+        "description": "餐後清爽的冷湯麵。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "비빔냉면",
+        "name": "韓式辣拌冷麵",
+        "price": "₩6,000",
+        "description": "餐後享用的韓式辣拌冷麵。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "된장찌개",
+        "name": "大醬湯",
+        "price": "₩3,000",
+        "description": "韓式大醬湯。",
+        "grade": "N",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026/10/13 NAVER Place 登錄資料（不等同本次確認售價）",
+    "menuGrade": "N",
+    "menuNote": "",
+    "priceDate": "",
     "products": [],
-    "recommendations": [
-      {
-        "ko": "돼지한판(가브리,항정,갈매기,꼬들살)",
-        "name": "豬肉四部位拼盤（份量待確認）",
-        "price": "₩52,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-연남점",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
-      },
-      {
-        "ko": "소한판(치마,안창,갈비살)",
-        "name": "牛肉三部位拼盤（份量待確認）",
-        "price": "₩85,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/형제특수부위-연남점",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
-      }
-    ],
+    "recommendations": [],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -5467,80 +5618,235 @@
         "11:00–21:00"
       ],
       "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
+      "closed": "無固定公休日資訊（每日營業）",
+      "breakTime": "無資料",
+      "lastOrder": "無資料",
       "reference": "每日 11:00–21:00",
       "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
     },
     "menu": [
       {
-        "ko": "마늘바게트",
-        "name": "蒜香法棍",
-        "price": "價格待確認",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
-        "originalTextChecked": false,
-        "referencePrice": "₩7,000"
-      },
-      {
-        "ko": "어니언베이글",
-        "name": "洋蔥貝果",
-        "price": "價格待確認",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
-        "originalTextChecked": false,
-        "referencePrice": "₩5,500"
+        "ko": "카푸치노",
+        "name": "卡布奇諾麵包",
+        "price": "₩5,600",
+        "description": "加入香草奶油，外層裹上細磨咖啡蛋糕屑，口感柔軟。",
+        "grade": "N",
+        "originalTextChecked": true
       },
       {
         "ko": "바질토마토",
         "name": "羅勒番茄麵包",
-        "price": "價格待確認",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
-        "originalTextChecked": false,
-        "referencePrice": "₩6,200"
+        "price": "₩6,200",
+        "description": "脆口貝果搭配羅勒奶油乳酪與日曬番茄。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "어니언베이글",
+        "name": "洋蔥貝果",
+        "price": "₩5,500",
+        "description": "核桃貝果搭配清爽洋蔥奶油。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "마늘바게트",
+        "name": "蒜香法棍",
+        "price": "₩7,000",
+        "description": "內含滿滿蒜香醬，店家招牌品項。",
+        "grade": "N",
+        "originalTextChecked": true
       },
       {
         "ko": "소금소보로",
         "name": "鹽味酥菠蘿",
         "price": "₩3,600",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
+        "description": "麻糬麵糰與奶油。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "칠리소세지",
+        "name": "辣味香腸麵包",
+        "price": "₩4,300",
+        "description": "香腸、洋蔥、玉米與起司。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "오이바게트",
+        "name": "小黃瓜法棍",
+        "price": "₩6,900",
+        "description": "雜糧法棍搭配蒔蘿優格奶油乳酪與醃漬小黃瓜。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "고구마",
+        "name": "地瓜麵包",
+        "price": "₩3,500",
+        "description": "核桃麵糰搭配地瓜餡與栗子丁。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "카야코코넛",
+        "name": "咖椰椰子麵包",
+        "price": "₩4,500",
+        "description": "內餡為咖椰醬，外層有椰子配料。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "또띠아",
+        "name": "墨西哥薄餅",
+        "price": "₩4,300",
+        "description": "原始菜單未附口味說明。",
+        "grade": "N",
         "originalTextChecked": true
       },
       {
         "ko": "밤식빵",
         "name": "栗子吐司",
-        "price": "價格待確認",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
-        "originalTextChecked": false,
-        "referencePrice": "₩4,900"
-      }
-    ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026/12/03 公開菜單資料（不等同本次確認售價）",
-    "products": [],
-    "recommendations": [
-      {
-        "ko": "마늘바게트",
-        "name": "蒜香法棍",
-        "price": "價格待確認",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "price": "₩4,900",
+        "description": "滿滿栗子。",
+        "grade": "N",
+        "originalTextChecked": true
       },
       {
-        "ko": "어니언베이글",
-        "name": "洋蔥貝果",
-        "price": "價格待確認",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba766de5f06987da31d",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "ko": "치즈말랑",
+        "name": "軟Q起司麵包",
+        "price": "₩1,200",
+        "description": "Q彈麵糰搭配奶油乳酪。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "약밥브레드",
+        "name": "藥飯麵包",
+        "price": "₩3,800",
+        "description": "濕潤磅蛋糕，表面有堅果配料。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "월넛브레드",
+        "name": "核桃麵包",
+        "price": "₩4,300",
+        "description": "核桃麵糰搭配酥脆核桃菠蘿屑。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "먹물",
+        "name": "墨魚汁麵包",
+        "price": "₩4,100",
+        "description": "墨魚汁麵糰搭配煉乳奶油。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "새우바게트",
+        "name": "蝦肉法棍",
+        "price": "₩5,800",
+        "description": "乾燥蝦磨碎後加入法棍，搭配特製醬汁。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "쑥떡쑥떡",
+        "name": "艾草麻糬麵包",
+        "price": "₩4,900",
+        "description": "艾草麵糰、艾草麻糬、黃豆粉與杏仁片。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "인절미",
+        "name": "黃豆粉年糕麵包",
+        "price": "₩3,500",
+        "description": "紅豆餡與煉乳奶油，外層撒黃豆粉。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "앙크림",
+        "name": "紅豆奶油乳酪麵包",
+        "price": "₩3,500",
+        "description": "紅豆餡與奶油乳酪，帶甜鹹起司風味。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "엉덩이",
+        "name": "臀形麻糬奶油麵包",
+        "price": "₩3,500",
+        "description": "Q彈麻糬麵糰搭配甜煉乳奶油。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "메이플",
+        "name": "楓糖麵包",
+        "price": "₩4,900",
+        "description": "楓糖漿、奶油乳酪與酥菠蘿。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "크랜베리",
+        "name": "蔓越莓麵包",
+        "price": "₩4,500",
+        "description": "蔓越莓Q彈麵糰搭配柔滑奶油乳酪。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "할라피뇨치아바타",
+        "name": "墨西哥辣椒恰巴達",
+        "price": "₩4,800",
+        "description": "橄欖、起司恰巴達，搭配墨西哥辣椒蛋醬。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "베이컨치아바타",
+        "name": "培根恰巴達",
+        "price": "₩4,900",
+        "description": "恰巴達內含奶油乳酪、培根與黑胡椒。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "콘마요",
+        "name": "玉米美乃滋麵包",
+        "price": "₩4,900",
+        "description": "奶油乳酪與玉米，搭配洋蔥配料。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "프레첼",
+        "name": "蝴蝶結椒鹽起司麵包",
+        "price": "₩5,000",
+        "description": "Q彈麻糬麵糰與奶油乳酪，呈愛心形狀。",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "에멘탈",
+        "name": "艾曼塔起司麵包",
+        "price": "₩5,200",
+        "description": "Q彈麻糬麵糰，含艾曼塔起司等三種起司。",
+        "grade": "N",
+        "originalTextChecked": true
       }
     ],
+    "menuGrade": "N",
+    "menuNote": "",
+    "priceDate": "",
+    "products": [],
+    "recommendations": [],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -5578,85 +5884,70 @@
     },
     "schedule": {
       "days": [
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實"
+        "13:00–20:00",
+        "13:00–20:00",
+        "固定公休",
+        "13:00–20:00",
+        "13:00–20:00",
+        "13:00–20:00",
+        "12/6 單日公休"
       ],
       "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "13:00–20:00；公休日資料在不同平台有差異，出發前請確認店家 Instagram",
+      "closed": "每週三；另有 12/6、12/15、12/20、12/27 公休公告",
+      "breakTime": "無資料",
+      "lastOrder": "無資料",
+      "reference": "週一、週二、週四至週六 13:00–20:00；每週三固定公休；NAVER 顯示 12/6、12/15、12/20、12/27 公休",
       "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
     },
     "menu": [
       {
         "ko": "마들렌",
         "name": "瑪德蓮",
-        "price": "₩3,800",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "price": "₩3,800–4,400",
+        "grade": "N",
         "originalTextChecked": true
       },
       {
         "ko": "까눌레",
         "name": "可麗露",
-        "price": "₩3,300",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "price": "₩3,300–3,500",
+        "grade": "N",
         "originalTextChecked": true
       },
       {
         "ko": "마카롱",
         "name": "馬卡龍",
-        "price": "₩3,200",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "price": "₩3,200–3,300",
+        "grade": "N",
         "originalTextChecked": true
       },
       {
         "ko": "휘낭시에",
         "name": "費南雪",
-        "price": "₩3,200",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "price": "₩3,200–3,600",
+        "grade": "N",
         "originalTextChecked": true
       },
       {
         "ko": "티그레",
-        "name": "蒂格雷巧克力蛋糕",
+        "name": "蒂格雷",
         "price": "₩3,600",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
+        "grade": "N",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "사브레브루통",
+        "name": "布列塔尼酥餅",
+        "price": "₩3,000",
+        "grade": "N",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026/12/03 Tabling 公開菜單；公休日需再確認（不等同本次確認售價）",
+    "menuGrade": "N",
+    "menuNote": "",
+    "priceDate": "",
     "products": [],
-    "recommendations": [
-      {
-        "ko": "마들렌",
-        "name": "瑪德蓮",
-        "price": "₩3,800",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
-      },
-      {
-        "ko": "까눌레",
-        "name": "可麗露",
-        "price": "₩3,300",
-        "grade": "C",
-        "sourceUrl": "https://www.tabling.co.kr/place/677ccba866de5f06987da5e2",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
-      }
-    ],
+    "recommendations": [],
     "addressGrade": "C",
     "notes": [],
     "sources": [
