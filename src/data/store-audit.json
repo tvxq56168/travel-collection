@@ -5352,7 +5352,7 @@
     "userNaverVerified": true
   },
   "brothers-yeonnam": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
     "verifiedAt": null,
     "corrections": {},
     "photo": {
@@ -5571,7 +5571,36 @@
     "menuNote": "",
     "priceDate": "",
     "products": [],
-    "recommendations": [],
+    "recommendations": [
+      {
+        "ko": "돼지한판",
+        "name": "豬肉特殊部位拼盤",
+        "reason": "含 가브리살、항정살、갈매기살、꼬들살 四種部位，適合初訪一次比較不同口感。",
+        "price": "₩52,000",
+        "source": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
+      },
+      {
+        "ko": "꼬들살",
+        "name": "꼬들살",
+        "reason": "店家招牌特殊部位，食記特別提到脆彈、有嚼勁。",
+        "price": "₩16,000",
+        "source": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
+      },
+      {
+        "ko": "벌집껍데기",
+        "name": "蜂巢豬皮",
+        "reason": "店家列為追加品項人氣第一，口感Q彈。",
+        "price": "₩10,000",
+        "source": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
+      },
+      {
+        "ko": "된장술밥",
+        "name": "大醬湯拌飯",
+        "reason": "含飯、蔬菜與肉類，適合作為烤肉後的收尾。",
+        "price": "₩9,000",
+        "source": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo"
+      }
+    ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -5581,6 +5610,13 @@
         "grade": "C",
         "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
         "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=7bdd6DHX0tyo",
+        "label": "NAVER／Dinningcode 公開菜單與訪客點餐紀錄",
+        "grade": "B",
+        "scope": "推薦菜色、菜單價格與訪客心得",
+        "reviewedAt": "2026-12-06"
       }
     ],
     "pending": [
@@ -5595,7 +5631,7 @@
     "overallGrade": "C"
   },
   "mandong": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
     "verifiedAt": null,
     "corrections": {},
     "photo": {
@@ -5846,7 +5882,32 @@
     "menuNote": "",
     "priceDate": "",
     "products": [],
-    "recommendations": [],
+    "recommendations": [
+      {
+        "ko": "마늘바게트",
+        "name": "蒜香法棍",
+        "reason": "店家招牌，蒜香醬深入麵包；多篇食記列為必點。",
+        "source": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/"
+      },
+      {
+        "ko": "카푸치노",
+        "name": "卡布奇諾麵包",
+        "reason": "店員推薦的招牌品項之一，與蒜香法棍並列人氣前兩名。",
+        "source": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/"
+      },
+      {
+        "ko": "어니언베이글",
+        "name": "洋蔥貝果",
+        "reason": "多篇麵包店巡禮文章列為人氣品項。",
+        "source": "https://www.diningcode.com/profile.php?rid=cuKdqeKhJVcb"
+      },
+      {
+        "ko": "소금소보로",
+        "name": "鹽味酥菠蘿",
+        "reason": "鹹甜口味，列入常見推薦麵包。",
+        "source": "https://superchart.com/ko/%40menu-board-lunch/mandong-bakery-yeonnam-weekday-reservation/"
+      }
+    ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -5856,6 +5917,13 @@
         "grade": "C",
         "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
         "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/",
+        "label": "店員推薦與訪客食記",
+        "grade": "B",
+        "scope": "推薦品項與推薦理由",
+        "reviewedAt": "2026-12-06"
       }
     ],
     "pending": [
@@ -5870,7 +5938,7 @@
     "overallGrade": "C"
   },
   "little-victory": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
     "verifiedAt": null,
     "corrections": {},
     "photo": {
@@ -5947,7 +6015,44 @@
     "menuNote": "",
     "priceDate": "",
     "products": [],
-    "recommendations": [],
+    "recommendations": [
+      {
+        "ko": "흑임자 까눌레",
+        "name": "黑芝麻可麗露",
+        "reason": "食記特別推薦，外脆內軟、芝麻香氣明顯。",
+        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+      },
+      {
+        "ko": "카라멜 까눌레",
+        "name": "焦糖可麗露",
+        "reason": "食記推薦口味，焦糖甜香、外脆內軟。",
+        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+      },
+      {
+        "ko": "바닐라 까눌레",
+        "name": "香草可麗露",
+        "reason": "訪客評論特別推薦，外層酥脆、內部濕潤並帶香草奶香。",
+        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+      },
+      {
+        "ko": "티그레",
+        "name": "蒂格雷",
+        "reason": "訪客評論提到巧克力苦甜平衡，且是當次最喜歡的品項。",
+        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+      },
+      {
+        "ko": "아몬드 소금카라멜 휘낭시에",
+        "name": "杏仁海鹽焦糖費南雪",
+        "reason": "杏仁增添口感，帶鹹甜焦糖與奶油香。",
+        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+      },
+      {
+        "ko": "고르곤졸라 감자 마들렌",
+        "name": "高貢佐拉起司馬鈴薯瑪德蓮",
+        "reason": "較特別的鹹甜組合，含馬鈴薯丁與起司風味。",
+        "source": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+      }
+    ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
@@ -5957,6 +6062,13 @@
         "grade": "C",
         "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
         "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk",
+        "label": "訪客實際點餐評論及口味推薦",
+        "grade": "B",
+        "scope": "推薦口味與試吃心得",
+        "reviewedAt": "2026-12-06"
       }
     ],
     "pending": [
