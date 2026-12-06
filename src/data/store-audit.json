@@ -8375,100 +8375,851 @@
     "overallGrade": "C"
   },
   "eggdrop-hongdae": {
-    "reviewedAt": "2026-12-05",
-    "verifiedAt": null,
-    "overallGrade": "C",
+    "reviewedAt": "2026-12-06",
+    "verifiedAt": "2026-12-06",
+    "overallGrade": "N",
+    "userNaverVerified": true,
     "corrections": {},
     "photo": {
       "show": true,
       "grade": "C",
       "confirmed": false,
-      "label": "原收藏參考照片；分店及載入尚待驗證",
+      "label": "原收藏參考照片（非本次 NAVER 核實項目）",
       "url": "https://img.bigfang.tw/2023/09/1694670597-2de40e0d504f583cda7465979f958a98.jpg",
       "sourceUrl": "",
-      "networkStatus": "尚未驗證"
+      "networkStatus": "既有照片，分店實景未由本次資料確認"
     },
     "schedule": {
       "days": [
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實"
+        "08:30–22:00",
+        "08:30–22:00",
+        "08:30–22:00",
+        "08:30–22:00",
+        "08:30–22:00",
+        "08:00–22:00",
+        "08:00–22:00"
       ],
-      "grade": "C",
-      "closed": "尚未核實",
-      "breakTime": "尚未核實",
-      "lastOrder": "尚未核實",
-      "reference": "週一至週五 08:30–22:00；週六、週日 08:00–22:00；春節及中秋當日公休（以門市公告為準）",
-      "notice": "原收藏營業時間僅供參考，請以門市公告為準。"
+      "grade": "N",
+      "closed": "NAVER 地圖未列固定公休日",
+      "breakTime": "未提供",
+      "lastOrder": "未提供",
+      "reference": "星期一至星期五 08:30–22:00；星期六、星期日 08:00–22:00",
+      "notice": "營業時間已由使用者透過 NAVER 地圖核實（2026/12/06）。星期一至星期五 08:30–22:00；星期六、星期日 08:00–22:00。NAVER 資料未提供午休及最後點餐時間。節慶或臨時異動依店家公告。"
     },
     "menu": [
       {
-        "ko": "미스터에그",
-        "name": "Mr. Egg 招牌蛋吐司",
-        "price": "₩4,400 起（參考，待核實）",
-        "grade": "C"
+        "section": "新推出菜單｜새로 나온 메뉴",
+        "ko": "케일 사과주스.",
+        "name": "羽衣甘藍蘋果汁",
+        "price": "₩5,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
       },
       {
-        "ko": "아메리칸 햄치즈",
-        "name": "美式火腿起司",
-        "price": "₩5,600 起（參考，待核實）",
-        "grade": "C"
+        "section": "新推出菜單｜새로 나온 메뉴",
+        "ko": "길거리 토스트 세트.",
+        "name": "韓式街頭吐司套餐",
+        "price": "₩9,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
       },
       {
-        "ko": "베이컨더블",
-        "name": "雙倍培根起司",
-        "price": "₩5,600 起（參考，待核實）",
-        "grade": "C"
+        "section": "新推出菜單｜새로 나온 메뉴",
+        "ko": "구운 햄 치즈 길거리 토스트 세트.",
+        "name": "炙烤火腿起司街頭吐司套餐",
+        "price": "₩10,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "新推出菜單｜새로 나온 메뉴",
+        "ko": "스팸 치즈 길거리 토스트 세트.",
+        "name": "午餐肉起司街頭吐司套餐",
+        "price": "₩10,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "新推出菜單｜새로 나온 메뉴",
+        "ko": "길거리 토스트",
+        "name": "韓式街頭吐司",
+        "price": "₩5,300",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "新推出菜單｜새로 나온 메뉴",
+        "ko": "구운 햄 치즈 길거리 토스트",
+        "name": "炙烤火腿起司街頭吐司",
+        "price": "₩6,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "新推出菜單｜새로 나온 메뉴",
+        "ko": "스팸 치즈 길거리 토스트",
+        "name": "午餐肉起司街頭吐司",
+        "price": "₩6,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "人氣推薦｜추천 메뉴",
+        "ko": "아메리칸 햄 치즈 샌드위치",
+        "name": "美式火腿起司三明治（人氣／代表品項）",
+        "price": "₩5,600",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "早午餐迪士尼系列｜브런치 디즈니 에디션",
+        "ko": "굿모닝 브런치 에디션.",
+        "name": "Good Morning 早午餐系列",
+        "price": "₩11,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "早午餐迪士尼系列｜브런치 디즈니 에디션",
+        "ko": "아메리칸 브런치 에디션.",
+        "name": "American 美式早午餐系列",
+        "price": "₩12,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "早午餐迪士尼系列｜브런치 디즈니 에디션",
+        "ko": "아보가든 브런치 에디션.",
+        "name": "Avo Garden 酪梨早午餐系列",
+        "price": "₩14,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "미스터에그 세트.",
+        "name": "Mr. Egg 招牌蛋吐司套餐",
+        "price": "₩8,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "아메리칸 햄 치즈 세트.",
+        "name": "美式火腿起司套餐",
+        "price": "₩10,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "베이컨 더블 치즈 세트.",
+        "name": "雙倍培根起司套餐",
+        "price": "₩10,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "햄 앤 치즈 프렌치토스트 세트.",
+        "name": "火腿起司法式吐司套餐",
+        "price": "₩10,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "갈릭 베이컨 치즈 세트.",
+        "name": "蒜香培根起司套餐",
+        "price": "₩10,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "비프 데리야끼 샌드위치 세트.",
+        "name": "照燒牛肉三明治套餐",
+        "price": "₩11,100",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "아보홀릭 세트.",
+        "name": "酪梨控套餐",
+        "price": "₩10,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "베이컨 딥치즈 번 세트.",
+        "name": "培根濃起司麵包套餐",
+        "price": "₩10,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "클럽 샌드위치 세트.",
+        "name": "總匯三明治套餐",
+        "price": "₩10,300",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "치킨 클럽 샌드위치 세트.",
+        "name": "雞肉總匯三明治套餐",
+        "price": "₩10,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "길거리 토스트 세트.",
+        "name": "韓式街頭吐司套餐",
+        "price": "₩9,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "구운 햄 치즈 길거리 토스트 세트.",
+        "name": "炙烤火腿起司街頭吐司套餐",
+        "price": "₩10,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "스팸 치즈 길거리 토스트 세트.",
+        "name": "午餐肉起司街頭吐司套餐",
+        "price": "₩10,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "햄치즈 베이글 세트.",
+        "name": "火腿起司貝果套餐",
+        "price": "₩9,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "BLT 베이글 세트.",
+        "name": "BLT 貝果套餐",
+        "price": "₩10,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "에그 베이컨 디럭스 세트.",
+        "name": "雞蛋培根豪華貝果套餐",
+        "price": "₩11,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "에그 햄치즈 디럭스 세트.",
+        "name": "雞蛋火腿起司豪華貝果套餐",
+        "price": "₩11,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "에그 BLT 디럭스 세트.",
+        "name": "雞蛋 BLT 豪華貝果套餐",
+        "price": "₩11,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "굿모닝 브런치 세트.",
+        "name": "Good Morning 早午餐套餐",
+        "price": "₩10,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "아메리칸 브런치 세트.",
+        "name": "American 美式早午餐套餐",
+        "price": "₩11,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜세트",
+        "ko": "아보가든 브런치 세트.",
+        "name": "Avo Garden 酪梨早午餐套餐",
+        "price": "₩13,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "미스터 에그 샌드위치",
+        "name": "Mr. Egg 招牌蛋三明治",
+        "price": "₩4,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "아메리칸 햄 치즈 샌드위치",
+        "name": "美式火腿起司三明治",
+        "price": "₩5,600",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "스팸치즈에그 샌드위치",
+        "name": "午餐肉起司蛋三明治",
+        "price": "₩5,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "베이컨 더블 치즈 샌드위치",
+        "name": "雙倍培根起司三明治",
+        "price": "₩5,600",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "햄 앤 치즈 프렌치토스트",
+        "name": "火腿起司法式吐司",
+        "price": "₩5,600",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "갈릭 베이컨 치즈 샌드위치",
+        "name": "蒜香培根起司三明治",
+        "price": "₩6,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "비프 데리야끼 샌드위치",
+        "name": "照燒牛肉三明治",
+        "price": "₩6,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "아보홀릭 샌드위치",
+        "name": "酪梨控三明治",
+        "price": "₩6,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "베이컨 딥치즈 번",
+        "name": "培根濃起司麵包",
+        "price": "₩6,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "클럽 샌드위치",
+        "name": "總匯三明治",
+        "price": "₩5,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "치킨 클럽 샌드위치",
+        "name": "雞肉總匯三明治",
+        "price": "₩6,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "길거리 토스트",
+        "name": "韓式街頭吐司",
+        "price": "₩5,300",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "구운 햄 치즈 길거리 토스트",
+        "name": "炙烤火腿起司街頭吐司",
+        "price": "₩6,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "三明治｜샌드위치",
+        "ko": "스팸 치즈 길거리 토스트",
+        "name": "午餐肉起司街頭吐司",
+        "price": "₩6,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "貝果三明治｜베이글 샌드위치",
+        "ko": "햄치즈 베이글",
+        "name": "火腿起司貝果",
+        "price": "₩5,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "貝果三明治｜베이글 샌드위치",
+        "ko": "BLT 베이글",
+        "name": "BLT 貝果",
+        "price": "₩6,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "貝果三明治｜베이글 샌드위치",
+        "ko": "에그 베이컨 디럭스",
+        "name": "雞蛋培根豪華貝果",
+        "price": "₩7,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "貝果三明治｜베이글 샌드위치",
+        "ko": "에그 햄치즈 디럭스",
+        "name": "雞蛋火腿起司豪華貝果",
+        "price": "₩7,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "貝果三明治｜베이글 샌드위치",
+        "ko": "에그 BLT 디럭스",
+        "name": "雞蛋 BLT 豪華貝果",
+        "price": "₩7,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "早午餐｜브런치",
+        "ko": "굿모닝 브런치",
+        "name": "Good Morning 早午餐",
+        "price": "₩6,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "早午餐｜브런치",
+        "ko": "아메리칸 브런치",
+        "name": "American 美式早午餐",
+        "price": "₩7,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "早午餐｜브런치",
+        "ko": "아보가든 브런치",
+        "name": "Avo Garden 酪梨早午餐",
+        "price": "₩9,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "配餐｜사이드",
+        "ko": "해쉬 브라운",
+        "name": "薯餅",
+        "price": "₩1,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "配餐｜사이드",
+        "ko": "콘 마요 해쉬 브라운",
+        "name": "玉米美乃滋薯餅",
+        "price": "₩2,600",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "配餐｜사이드",
+        "ko": "베이컨 체다 해쉬 브라운",
+        "name": "培根切達起司薯餅",
+        "price": "₩2,600",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "配餐｜사이드",
+        "ko": "반했드랍 반숙란 (2개입)",
+        "name": "半熟蛋（2 顆）",
+        "price": "₩2,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "配餐｜사이드",
+        "ko": "케찹",
+        "name": "番茄醬",
+        "price": "₩400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "配餐｜사이드",
+        "ko": "딸기잼",
+        "name": "草莓果醬",
+        "price": "₩400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "配餐｜사이드",
+        "ko": "크림치즈",
+        "name": "奶油乳酪",
+        "price": "₩1,100",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "配餐｜사이드",
+        "ko": "오렌지 드레싱",
+        "name": "柳橙沙拉醬",
+        "price": "₩800",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "咖啡｜커피",
+        "ko": "ICE 아메리카노.",
+        "name": "冰美式咖啡",
+        "price": "₩3,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "咖啡｜커피",
+        "ko": "HOT 아메리카노.",
+        "name": "熱美式咖啡",
+        "price": "₩3,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "咖啡｜커피",
+        "ko": "ICE 카페라떼.",
+        "name": "冰拿鐵",
+        "price": "₩3,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "咖啡｜커피",
+        "ko": "HOT 카페라떼.",
+        "name": "熱拿鐵",
+        "price": "₩3,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "咖啡｜커피",
+        "ko": "ICE 바닐라라떼.",
+        "name": "冰香草拿鐵",
+        "price": "₩4,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "咖啡｜커피",
+        "ko": "HOT 바닐라라떼.",
+        "name": "熱香草拿鐵",
+        "price": "₩4,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "케일 사과주스.",
+        "name": "羽衣甘藍蘋果汁",
+        "price": "₩5,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "100% 착즙 수박 주스.",
+        "name": "100% 現榨西瓜汁",
+        "price": "₩4,300",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "100% 착즙 사과 주스.",
+        "name": "100% 現榨蘋果汁",
+        "price": "₩4,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "100% 착즙 오렌지 주스.",
+        "name": "100% 現榨柳橙汁",
+        "price": "₩4,100",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "핑크 딸기라떼",
+        "name": "粉紅草莓拿鐵",
+        "price": "₩3,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "레몬 에이드",
+        "name": "檸檬氣泡飲",
+        "price": "₩3,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "자몽 에이드",
+        "name": "葡萄柚氣泡飲",
+        "price": "₩3,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "ICE 제주말차라떼.",
+        "name": "冰濟州抹茶拿鐵",
+        "price": "₩4,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "HOT 제주말차라떼.",
+        "name": "熱濟州抹茶拿鐵",
+        "price": "₩4,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "ICE 밀크초콜릿.",
+        "name": "冰牛奶巧克力",
+        "price": "₩4,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "HOT 밀크초콜릿.",
+        "name": "熱牛奶巧克力",
+        "price": "₩4,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "ICE 신선한우유.",
+        "name": "冰鮮奶",
+        "price": "₩3,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "HOT 신선한 우유.",
+        "name": "熱鮮奶",
+        "price": "₩3,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "코카콜라 355ml",
+        "name": "可口可樂 355ml",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "코카콜라 제로 355ml",
+        "name": "零卡可口可樂 355ml",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "스프라이트 355ml",
+        "name": "雪碧 355ml",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "환타 포도 350ml",
+        "name": "芬達葡萄口味 350ml",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "씨그램 350ml",
+        "name": "Seagram 氣泡水 350ml",
+        "price": "₩1,900",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "飲品｜음료",
+        "ko": "생수",
+        "name": "瓶裝水",
+        "price": "₩1,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "原收藏參考菜單，價格尚未核實。",
-    "priceDate": "2026/12/05 公開門市資料；價格可能隨菜單調整",
+    "menuGrade": "N",
+    "menuNote": "菜單品項、韓文名稱及價格已由使用者透過 NAVER 地圖核實（2026/12/06）。依 NAVER 原始菜單分類整理；部分新品亦會出現在套餐或三明治分類中。",
+    "priceDate": "2026/12/06 NAVER 地圖｜使用者已核實",
     "products": [],
     "recommendations": [
       {
-        "ko": "미스터에그",
-        "name": "Mr. Egg 招牌蛋吐司",
-        "price": "₩4,400 起（參考，待核實）",
-        "grade": "C",
-        "reason": "原收藏推薦品項，實際供應及價格待確認。"
-      },
-      {
-        "ko": "아메리칸 햄치즈",
-        "name": "美式火腿起司",
-        "price": "₩5,600 起（參考，待核實）",
-        "grade": "C",
-        "reason": "原收藏推薦品項，實際供應及價格待確認。"
-      },
-      {
-        "ko": "베이컨더블",
-        "name": "雙倍培根起司",
-        "price": "₩5,600 起（參考，待核實）",
-        "grade": "C",
-        "reason": "原收藏推薦品項，實際供應及價格待確認。"
+        "ko": "아메리칸 햄 치즈 샌드위치",
+        "name": "美式火腿起司三明治",
+        "price": "₩5,600",
+        "grade": "N",
+        "reason": "NAVER 地圖標示為人氣及代表品項。",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
       }
     ],
     "addressGrade": "C",
-    "notes": [],
+    "notes": [
+      "本次提供的 NAVER 資料未包含完整韓文地址及分店實景照片；沿用原收藏地址與參考照片，未將兩者標示為已核實。"
+    ],
     "sources": [
       {
-        "url": "https://www.daangn.com/kr/local-profile/에그드랍-홍대입구점-qerqcmy6ybm8/",
-        "label": "原收藏菜單來源",
-        "grade": "C",
-        "scope": "尚未重新核實",
-        "reviewedAt": "2026-12-05"
+        "url": "https://pcmap.place.naver.com/restaurant/1775390526/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612060019&locale=ko&svcName=map_pcv5#",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "本次提供的營業時間、完整菜單品項、韓文名稱及價格",
+        "reviewedAt": "2026-12-06"
       }
     ],
-    "pending": [
-      "實際分店照片",
-      "地址",
-      "營業時間、公休日",
-      "商品及價格"
-    ]
+    "pending": []
   },
   "hemeko-hongdae": {
     "reviewedAt": "2026-12-06",
