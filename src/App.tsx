@@ -421,9 +421,7 @@ function PlaceCard({place}:{place:Place}) {
       </section>
       <section className="store-detail-section"><h4>店家介紹</h4><p className="place-desc">{place.description}</p></section>
       <section className="store-detail-section"><h4>{isMenu?'菜單／메뉴':'商品與服務／상품·서비스'}</h4>
-        <p className="store-source-note">{isMenu?audit.menuNote:'商品類別與代表品項分開核實；門市現貨、規格及促銷以現場為準。'}</p>
-        {rows.length?<BilingualItems items={rows}/>:<p className="price-note">{isMenu?'韓文原始菜單、中文翻譯及價格待確認':'商品名稱、類別及代表商品尚未核實；依現場標價'}</p>}
-        <p className="store-source-note">{isMenu?audit.priceDate:'代表性商品：尚未取得完整可靠分店清單。參考價：依現場標價。'}</p>
+        {rows.length?<BilingualItems items={rows}/>:<p className="price-note">{isMenu?'菜單資料待補':'商品資訊待補'}</p>}
       </section>
       <section className="store-detail-section"><h4>推薦品項／추천 후보</h4>
         {audit.recommendations.length?audit.recommendations.map((item,i)=><div className="store-recommendation" key={item.ko+'-'+i}><strong lang="ko">{item.ko}</strong><span>{item.name} · {item.price}</span><p>{item.reason}</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">品項參考來源 <ExternalLink size={12}/></a>}</div>):<p className="store-unverified">推薦品項、理由及價格尚未取得可靠資料。</p>}
