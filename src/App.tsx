@@ -378,42 +378,56 @@ function CardPhoto({place,detail=false}:{place:Place;detail?:boolean}) {
 function missingStoreAudit(place:Place): import('./data/storeAudit').StoreAudit {
   return {reviewedAt:'尚未核實',verifiedAt:null,overallGrade:'C',corrections:{},photo:{show:true,grade:'C',confirmed:false,label:'照片待核實',url:place.storeImage||place.itineraryImage||'',sourceUrl:'',networkStatus:'尚未核實'},schedule:{days:Array(7).fill('尚未核實'),grade:'C',closed:'尚未核實',breakTime:'尚未核實',lastOrder:'尚未核實',reference:place.hours||'',notice:'原收藏資訊僅供參考。'},menu:(place.menu||[]).map(m=>({ko:m.ko||'韓文待核實',name:m.name,price:m.price+'（待核實）',grade:'C'})),menuGrade:'C',menuNote:'原收藏參考菜單',priceDate:place.menuUpdated||'尚未核實',products:[],recommendations:[],addressGrade:'C',notes:[],sources:[],pending:['完整資料查證']};
 }
+function groupedOpeningHours(days:string[]) {
+  const names=['週一','週二','週三','週四','週五','週六','週日'];
+  const groups:{label:string;hours:string}[]=[];
+  let start=0;
+  while(start<7) {
+    const hours=days[start]||'';
+    let end=start;
+    while(end+1<7&&(days[end+1]||'')===hours) end++;
+    const label=start===end?names[start]:`${names[start]}～${names[end]}`;
+    if(hours&&hours!=='尚未核實'&&hours!=='未提供') groups.push({label,hours});
+    start=end+1;
+  }
+  return groups;
+}
+function hasUsefulScheduleValue(value:string) {
+  const v=(value||'').trim();
+  return Boolean(v)&&!['尚未核實','未提供','NAVER 未提供','未提供固定公休日','無','無資料'].includes(v);
+}
 function PlaceCard({place}:{place:Place}) {
   const [copied,setCopied]=useState(false);
   const audit=storeAudit[place.id] ?? missingStoreAudit(place);
   const copy=async()=>{const text=place.address||place.ko;try{await navigator.clipboard.writeText(text);setCopied(true);window.setTimeout(()=>setCopied(false),1600);}catch{window.prompt('複製韓文地址／店名',text);}};
   const rows=audit.menu.length?audit.menu:audit.products;
   const isMenu=place.category==='food'&&place.id!=='mangwon-market';
+  const openingHours=groupedOpeningHours(audit.schedule.days);
+  const hourNotes=[
+    {label:'固定公休',value:audit.schedule.closed},
+    {label:'午休',value:audit.schedule.breakTime},
+    {label:'最後點餐',value:audit.schedule.lastOrder}
+  ].filter(item=>hasUsefulScheduleValue(item.value));
   return <article className="place-card" data-place-id={place.id}>
     <div className={'place-image '+(place.category==='food'?'food-photo':'shop-photo')}><CardPhoto place={place} detail/></div>
     <div className="store-photo-caption">{audit.photo.label}{audit.photo.sourceUrl&&<> · <a href={audit.photo.sourceUrl} target="_blank" rel="noreferrer">照片來源</a></>}</div>
     <div className="place-card-body">
       <div className="place-card-top"><span className="place-area">{place.area}</span>{place.note&&<span className="place-tag">{place.note}</span>}</div>
       <h3>{place.name}</h3><p className="place-ko" lang="ko">{place.ko}</p>
-      <div className="place-address"><span>韓文地址 {audit.userNaverVerified&&audit.addressGrade==='C'?<small>原收藏地址</small>:<DataGrade grade={audit.addressGrade}/>}</span><strong lang="ko">{place.address||'韓文地址尚未核實'}</strong></div>
-      <section className="store-detail-section"><h4>營業時間及公休日 <DataGrade grade={audit.schedule.grade}/></h4>
-        {audit.schedule.grade==='C'&&<p className="store-unverified">以下為未完成核實的參考；「尚未核實」不代表休息或全天營業。</p>}
-        <dl className="store-weekly-hours">{['星期一','星期二','星期三','星期四','星期五','星期六','星期日'].map((day,i)=><div key={day}><dt>{day}</dt><dd>{audit.schedule.days[i]}</dd></div>)}</dl>
-        <dl className="store-hour-notes"><div><dt>固定公休</dt><dd>{audit.schedule.closed}</dd></div><div><dt>午休</dt><dd>{audit.schedule.breakTime}</dd></div><div><dt>最後點餐</dt><dd>{audit.schedule.lastOrder}</dd></div></dl>
-        {!audit.userNaverVerified&&audit.schedule.reference&&<details className="store-legacy"><summary>原收藏營業資訊（保留參考）</summary><p>{audit.schedule.reference}</p></details>}
-        <p className="store-source-note">{audit.schedule.notice}</p>
+      <div className="place-address"><span>韓文地址</span><strong lang="ko">{place.address||'韓文地址尚未核實'}</strong></div>
+      <section className="store-detail-section"><h4>營業時間</h4>
+        {openingHours.length>0&&<dl className="store-opening-groups">{openingHours.map((item,i)=><div key={item.label+'-'+i}><dt>{item.label}</dt><dd>{item.hours}</dd></div>)}</dl>}
+        {hourNotes.length>0&&<dl className="store-hour-notes">{hourNotes.map(item=><div key={item.label}><dt>{item.label}</dt><dd>{item.value}</dd></div>)}</dl>}
       </section>
       <section className="store-detail-section"><h4>店家介紹</h4><p className="place-desc">{place.description}</p></section>
-      <section className="store-detail-section"><h4>{isMenu?'菜單／메뉴':'商品與服務／상품·서비스'} <DataGrade grade={audit.menu.length?audit.menuGrade:'C'}/></h4>
+      <section className="store-detail-section"><h4>{isMenu?'菜單／메뉴':'商品與服務／상품·서비스'}</h4>
         <p className="store-source-note">{isMenu?audit.menuNote:'商品類別與代表品項分開核實；門市現貨、規格及促銷以現場為準。'}</p>
         {rows.length?<BilingualItems items={rows}/>:<p className="price-note">{isMenu?'韓文原始菜單、中文翻譯及價格待確認':'商品名稱、類別及代表商品尚未核實；依現場標價'}</p>}
         <p className="store-source-note">{isMenu?audit.priceDate:'代表性商品：尚未取得完整可靠分店清單。參考價：依現場標價。'}</p>
       </section>
       <section className="store-detail-section"><h4>推薦品項／추천 후보</h4>
-        {audit.recommendations.length?audit.recommendations.map((item,i)=><div className="store-recommendation" key={item.ko+'-'+i}><strong lang="ko">{item.ko}</strong><span>{item.name} · {item.price}</span><DataGrade grade={item.grade}/><p>{item.reason}</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">品項參考來源 <ExternalLink size={12}/></a>}</div>):<p className="store-unverified">推薦品項、理由及價格尚未取得可靠資料。</p>}
+        {audit.recommendations.length?audit.recommendations.map((item,i)=><div className="store-recommendation" key={item.ko+'-'+i}><strong lang="ko">{item.ko}</strong><span>{item.name} · {item.price}</span><p>{item.reason}</p>{item.sourceUrl&&<a href={item.sourceUrl} target="_blank" rel="noreferrer">品項參考來源 <ExternalLink size={12}/></a>}</div>):<p className="store-unverified">推薦品項、理由及價格尚未取得可靠資料。</p>}
         {!audit.userNaverVerified&&place.mustOrder&&<details className="store-legacy"><summary>原收藏推薦（尚待逐項核實）</summary><p lang="ko">{place.mustOrderKo||'韓文推薦原文待確認'}</p><p>{place.mustOrder}</p></details>}
-      </section>
-      <section className="store-detail-section store-sources"><h4>資料來源及查證日期</h4><p className="store-source-note">{audit.userNaverVerified?'本店已提供的營業／菜單資料由使用者於 NAVER 地圖核實；未提供的欄位不代表已核實。':'A：官方資料確認；B：可靠公開資料交叉確認；C：尚未完成可靠核實。來源的等級僅適用於列明的支持範圍。'}</p>
-        <p>最近檢視：<time dateTime={audit.reviewedAt}>{audit.reviewedAt}</time><br/>{audit.userNaverVerified?'NAVER 地圖核實日期：':'部分 A／B 欄位最後查證：'}{audit.verifiedAt||'尚未取得可靠核實'}<br/>整店狀態：<DataGrade grade={audit.overallGrade}/></p>
-        <ul>{audit.sources.map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.label} <ExternalLink size={12}/></a><DataGrade grade={source.grade}/><p>{source.scope}</p><small>檢視日 {source.reviewedAt}</small></li>)}</ul>
-        {!audit.sources.length&&<p className="store-unverified">可靠資料來源待補。</p>}
-        {audit.notes.map(note=><p className="store-unverified" key={note}>{note}</p>)}
-        {audit.pending.length>0&&<details className="store-pending"><summary>尚待查證 {audit.pending.length} 項</summary><ul>{audit.pending.map(field=><li key={field}>{field}</li>)}</ul></details>}
       </section>
       {place.taxRefund&&<details className="place-storage"><summary>退稅資訊（原收藏參考，資格及當期規定待核實）</summary><p>{place.taxRefund}</p><p>韓文詢問：즉시 택스리펀 되나요?（可以現場即時退稅嗎？）</p></details>}
       {place.storage&&<details className="place-storage"><summary>行李寄存舊價格（尚待核實）</summary><p>{place.storage}</p></details>}
@@ -432,7 +446,7 @@ function PlacesPage() {
   const setArea=(v:string)=>{const next=new URLSearchParams(params);next.delete('place');if(v==='全部')next.delete('area');else next.set('area',v);setParams(next);};
   const setCategory=(v:string)=>{const next=new URLSearchParams(params);next.delete('place');if(v==='all')next.delete('category');else next.set('category',v);setParams(next);};
   return <>
-    <PageHeading eyebrow="PLACES & STORES" title="店家" description="依地區整理已收藏的美食、購物與旅遊服務；價格資訊會標示查證狀態。"/>
+    <PageHeading eyebrow="PLACES & STORES" title="店家" description="依地區整理已收藏的美食、購物與旅遊服務。"/>
     <div className="place-tools"><label className="search-box"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="搜尋店名、韓文名稱"/></label><div className="filter-row"><button className={category==='all'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('all')}>全部</button><button className={category==='food'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('food')}><Utensils size={13}/> 美食</button><button className={category==='shopping'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('shopping')}><ShoppingBag size={13}/> 購物</button><button className={category==='service'?'filter-pill active':'filter-pill'} onClick={()=>setCategory('service')}>服務</button></div></div>
     <div className="area-filter">{areaNames.map(a=><button key={a} className={area===a?'area-chip active':'area-chip'} onClick={()=>setArea(a)}>{a}</button>)}</div>
     {placeId&&<button className="filter-pill" onClick={()=>{const next=new URLSearchParams(params);next.delete('place');setParams(next);}}>返回此區全部店家</button>}<div className="places-result-head"><span>{area==='全部'?'全部地區':area}</span><strong>{filtered.length} 間店家</strong></div>
