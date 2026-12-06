@@ -7866,9 +7866,13 @@
     "userNaverVerified": true
   },
   "gongneung": {
-    "reviewedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
     "verifiedAt": null,
-    "corrections": {},
+    "corrections": {
+      "hours": "每日 10:30–22:30",
+      "mustOrder": "雞一隻（2人）、刀削麵、年糕、營養粥",
+      "mustOrderKo": "닭한마리 · 칼국수사리 · 떡사리 · 영양죽"
+    },
     "photo": {
       "show": true,
       "grade": "C",
@@ -7888,67 +7892,195 @@
         "10:30–22:30",
         "10:30–22:30"
       ],
-      "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "每日 10:30–22:30；最後點餐 21:30",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "B",
+      "closed": "未提供公休日資訊",
+      "breakTime": "未提供午休資訊",
+      "lastOrder": "未提供最後點餐時間",
+      "reference": "每日 10:30–22:30（使用者提供 NAVER Place）",
+      "notice": "未提供公休日、午休及最後點餐資訊。"
     },
     "menu": [
       {
-        "ko": "닭한마리",
-        "name": "雞一隻（份量及適合人數待店家確認）",
+        "ko": "닭한마리 (2인 기본)",
+        "name": "雞一隻（基本份量／2人）",
         "price": "₩33,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
-        "originalTextChecked": true
+        "section": "主餐",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
       },
       {
-        "ko": "닭한마리반",
-        "name": "雞一隻半（適合人數待確認）",
+        "ko": "닭한마리반 (3인 기본)",
+        "name": "雞一隻半（基本份量／3人）",
         "price": "₩49,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
-        "originalTextChecked": true
+        "section": "主餐",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
       },
       {
-        "ko": "닭두마리",
-        "name": "雞兩隻（適合人數待確認）",
+        "ko": "닭두마리 (4인 기본)",
+        "name": "雞兩隻（基本份量／4人）",
         "price": "₩66,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
-        "originalTextChecked": true
+        "section": "主餐",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
       },
       {
         "ko": "추가반마리",
         "name": "追加半隻雞",
         "price": "₩17,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
-        "originalTextChecked": true
+        "section": "加點",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "칼국수사리",
+        "name": "刀削麵加料",
+        "price": "₩2,000",
+        "section": "加點",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "떡사리",
+        "name": "年糕加料",
+        "price": "₩2,000",
+        "section": "加點",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "버섯사리",
+        "name": "菇類加料",
+        "price": "₩2,000",
+        "section": "加點",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "파사리",
+        "name": "蔥加料",
+        "price": "₩2,000",
+        "section": "加點",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "감자사리",
+        "name": "馬鈴薯加料",
+        "price": "₩3,000",
+        "section": "加點",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "영양죽",
+        "name": "營養雞湯粥",
+        "price": "₩3,000",
+        "section": "加點",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "소주",
+        "name": "燒酒",
+        "price": "₩5,000",
+        "section": "酒類",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "맥주",
+        "name": "啤酒",
+        "price": "₩5,000",
+        "section": "酒類",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "클라우드",
+        "name": "Kloud 啤酒",
+        "price": "₩6,000",
+        "section": "酒類",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "청하",
+        "name": "清河米酒",
+        "price": "₩6,000",
+        "section": "酒類",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "설중매",
+        "name": "雪中梅梅酒",
+        "price": "₩6,000",
+        "section": "酒類",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "복분자",
+        "name": "覆盆子酒",
+        "price": "₩15,000",
+        "section": "酒類",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "막걸리",
+        "name": "馬格利米酒",
+        "price": "₩4,000",
+        "section": "酒類",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "음료수",
+        "name": "汽水",
+        "price": "₩2,000",
+        "section": "飲料",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
+      },
+      {
+        "ko": "인삼사리",
+        "name": "人蔘加料",
+        "price": "₩5,000",
+        "section": "加點",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06"
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026/10/25 NAVER Place 登錄資料（不等同本次確認售價）",
+    "menuGrade": "B",
+    "menuNote": "依使用者提供之現場菜單照片逐項整理；價格為照片所示，實際以到店菜單為準。",
+    "priceDate": "2026/12/06 使用者提供現場菜單照片",
     "products": [],
     "recommendations": [
       {
-        "ko": "닭한마리",
-        "name": "雞一隻（份量及適合人數待店家確認）",
+        "ko": "닭한마리 (2인 기본)",
+        "name": "雞一隻（2人份）",
         "price": "₩33,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06",
+        "reason": "照片菜單標示的基本份量，兩人同行可優先選擇。"
       },
       {
-        "ko": "닭한마리반",
-        "name": "雞一隻半（適合人數待確認）",
-        "price": "₩49,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/%EB%A7%A4%EC%9E%A5/%EA%B3%B5%EB%A6%89%EB%8B%AD%ED%95%9C%EB%A7%88%EB%A6%AC-%EC%A2%85%EB%A1%9C5%EA%B0%80",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "ko": "칼국수사리",
+        "name": "刀削麵加料",
+        "price": "₩2,000",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06",
+        "reason": "韓式一隻雞常見的湯底收尾搭配；此處依菜單可點選，非店家明示推薦。"
+      },
+      {
+        "ko": "영양죽",
+        "name": "營養雞湯粥",
+        "price": "₩3,000",
+        "grade": "B",
+        "sourceUrl": "user-provided-photo-2026-12-06",
+        "reason": "菜單列出的另一種主食收尾選擇，可依食量在刀削麵與粥之間選擇。"
       }
     ],
     "addressGrade": "C",
@@ -7960,16 +8092,26 @@
         "grade": "C",
         "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
         "reviewedAt": "2026-12-03"
+      },
+      {
+        "url": "https://pcmap.place.naver.com/restaurant/1501478724/home",
+        "label": "NAVER Place 營業時間（使用者提供）",
+        "grade": "B",
+        "scope": "每日 10:30–22:30",
+        "reviewedAt": "2026-12-06"
+      },
+      {
+        "url": "user-provided-photo-2026-12-06",
+        "label": "使用者提供的店內菜單照片",
+        "grade": "B",
+        "scope": "主餐、加點、酒水與價格",
+        "reviewedAt": "2026-12-06"
       }
     ],
     "pending": [
-      "可靠實際分店照片",
-      "營業時間交叉／官方核實",
       "固定公休日",
       "午休時間",
-      "最後點餐",
-      "韓文原始菜單與當期價格核實",
-      "推薦理由"
+      "最後點餐"
     ],
     "overallGrade": "C"
   },
