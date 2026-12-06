@@ -527,6 +527,12 @@ body{font-size:16px}
   margin: auto;
 }
 
+/* Daily itinerary maps retain their intrinsic ratio and do not upscale previews. */
+.itinerary-map{margin:0 0 24px;min-width:0}
+.itinerary-map>a{display:block}
+.itinerary-map img{display:block;max-width:100%;height:auto;object-fit:contain;margin:0 auto}
+.itinerary-map>a:focus-visible{outline:2px solid #777784;outline-offset:4px}
+
 /* Cover only the three original JPEGs in itinerary and store cards. */
 .choice-photo:has(img:is([src*="/images/ace-mart-user.jpg"],[src*="/images/make-better-things-tart.jpg"],[src*="/images/make-better-things-store.jpg"])),
 .place-image:has(img:is([src*="/images/ace-mart-user.jpg"],[src*="/images/make-better-things-tart.jpg"],[src*="/images/make-better-things-store.jpg"])) {
