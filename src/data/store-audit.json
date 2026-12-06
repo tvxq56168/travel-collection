@@ -4664,8 +4664,8 @@
     "userNaverVerified": true
   },
   "yeonnam-jokbal": {
-    "reviewedAt": "2026-12-03",
-    "verifiedAt": null,
+    "reviewedAt": "2026-12-06",
+    "verifiedAt": "2026-12-06",
     "corrections": {},
     "photo": {
       "show": true,
@@ -4678,111 +4678,363 @@
     },
     "schedule": {
       "days": [
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實"
+        "15:30–24:00",
+        "15:30–24:00",
+        "15:30–24:00",
+        "15:30–24:00",
+        "12:00–24:00",
+        "12:00–24:00",
+        "12:00–24:00"
       ],
-      "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "週一至週四 15:30–24:00；週五至週日 12:00–24:00",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "N",
+      "closed": "NAVER 地圖列出星期一至星期日營業，未顯示固定公休日",
+      "breakTime": "NAVER 未提供",
+      "lastOrder": "每日皆列營業，未顯示固定公休",
+      "reference": "星期一至星期四 15:30–24:00；星期五至星期日 12:00–24:00；每日最後點餐 23:00",
+      "notice": "營業時間及最後點餐已由使用者透過 NAVER 地圖核實（2026/12/06）。NAVER 未提供的欄位不代表沒有相關限制；節慶及臨時異動依店家最新公告。"
     },
     "menu": [
       {
+        "section": "套餐｜한상",
         "ko": "족발튀김 한상",
         "name": "炸豬腳套餐",
+        "description": "炸豬腳、9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
         "price": "₩49,000",
-        "grade": "C",
-        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
+        "section": "套餐｜한상",
+        "ko": "통영생굴보쌈",
+        "name": "統營生牡蠣白切豬肉套餐",
+        "description": "白切豬肉、統營生牡蠣與涼拌泡菜，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩54,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "海鮮／配菜｜해산물·사이드",
+        "ko": "통영생굴&겉절이",
+        "name": "統營生牡蠣＆韓式涼拌泡菜",
+        "description": "來自統營的新鮮生牡蠣，搭配爽脆、微辣調味的涼拌泡菜。",
+        "price": "₩15,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "雙拼套餐｜반반 한상",
         "ko": "튀김 반반 A",
         "name": "炸豬腳雙拼 A",
+        "description": "炸豬腳＋傳統豬腳，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
         "price": "₩65,000",
-        "grade": "C",
-        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
+        "section": "雙拼套餐｜반반 한상",
         "ko": "튀김 반반 B",
         "name": "炸豬腳雙拼 B",
+        "description": "炸豬腳＋Supreme 辣味豬腳，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
         "price": "₩65,000",
-        "grade": "C",
-        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
-        "ko": "생굴김치",
-        "name": "生牡蠣泡菜",
-        "price": "₩15,000",
-        "grade": "C",
-        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "section": "雙拼套餐｜반반 한상",
+        "ko": "반반 족발 한상A(족발+불족발)",
+        "name": "雙拼豬腳套餐 A（傳統豬腳＋辣味豬腳）",
+        "description": "傳統豬腳＋Supreme 辣味豬腳，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩58,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
+        "section": "雙拼套餐｜반반 한상",
+        "ko": "반반 족발 한상B(족발+보쌈)",
+        "name": "雙拼豬腳套餐 B（傳統豬腳＋白切豬肉）",
+        "description": "傳統豬腳＋白切豬肉，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩58,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜한상",
+        "ko": "슈프림 불족발 한상",
+        "name": "Supreme 辣味豬腳套餐",
+        "description": "Supreme 辣味豬腳，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩45,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜한상",
+        "ko": "마늘족발한상",
+        "name": "蒜香豬腳套餐",
+        "description": "蒜香豬腳，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩47,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜한상",
+        "ko": "냉채족발한상",
+        "name": "涼拌豬腳套餐",
+        "description": "涼拌豬腳，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩47,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "套餐｜한상",
         "ko": "족발 한상",
         "name": "傳統豬腳套餐",
+        "description": "傳統豬腳，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
         "price": "₩42,000",
-        "grade": "C",
-        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "單點豬腳／白切豬肉｜단품",
+        "ko": "단품 족발",
+        "name": "傳統豬腳（單點）",
+        "description": "傳統豬腳，另附 3 道小菜、2 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩38,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "單點豬腳／白切豬肉｜단품",
+        "ko": "슈프림 불족발 단품",
+        "name": "Supreme 辣味豬腳（單點）",
+        "description": "辣味豬腳，另附 3 道小菜、2 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩41,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "單點豬腳／白切豬肉｜단품",
+        "ko": "마늘족발단품",
+        "name": "蒜香豬腳（單點）",
+        "description": "蒜香豬腳，另附 3 道小菜、2 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩43,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "單點豬腳／白切豬肉｜단품",
+        "ko": "냉채족발단품",
+        "name": "涼拌豬腳（單點）",
+        "description": "涼拌豬腳，另附 3 道小菜、2 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩43,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "單點豬腳／白切豬肉｜단품",
+        "ko": "튀김족발 단품",
+        "name": "炸豬腳（單點）",
+        "description": "炸豬腳，另附 3 道小菜、2 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩45,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "加點｜추가",
+        "ko": "보쌈추가",
+        "name": "追加白切豬肉",
+        "description": "白切豬肉加點。",
+        "price": "₩21,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "加點｜추가",
+        "ko": "슈프림불족발추가",
+        "name": "追加 Supreme 辣味豬腳",
+        "description": "Supreme 辣味豬腳加點。",
+        "price": "₩23,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "海鮮／配菜｜해산물·사이드",
+        "ko": "여수꼬막&감자채전",
+        "name": "麗水血蚶＆馬鈴薯絲煎餅",
+        "description": "微辣調味的新鮮血蚶，搭配外酥內軟的馬鈴薯絲煎餅。",
+        "price": "₩22,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "海鮮／配菜｜해산물·사이드",
+        "ko": "어리굴젓&백김치",
+        "name": "醃漬牡蠣＆白泡菜",
+        "description": "風味濃郁的醃漬牡蠣，搭配清爽白泡菜。",
+        "price": "₩15,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "海鮮／配菜｜해산물·사이드",
+        "ko": "냉채막국수(물/비빔)",
+        "name": "涼拌蕎麥冷麵（湯／拌）",
+        "description": "加入店家特製涼拌醬汁的招牌蕎麥麵，可選湯麵或拌麵。",
+        "price": "₩9,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "海鮮／配菜｜해산물·사이드",
+        "ko": "날치알마요 주먹밥",
+        "name": "飛魚卵美乃滋飯糰",
+        "description": "加入大量飛魚卵的韓式手捏飯糰。",
+        "price": "₩5,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "요구르트소주",
+        "name": "優格風味燒酒",
+        "description": "帶有清爽優格風味、較容易入口的調味燒酒。",
+        "price": "₩9,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "바나나크림 막걸리",
+        "name": "香蕉奶油馬格利米酒",
+        "description": "奶油口感搭配甜香蕉風味，店家形容類似香蕉牛奶。",
+        "price": "₩16,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "꿀 복숭아 막걸리",
+        "name": "蜂蜜水蜜桃馬格利米酒",
+        "description": "帶有蜂蜜香氣的水蜜桃風味馬格利米酒。",
+        "price": "₩16,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "청포도막걸리",
+        "name": "青葡萄馬格利米酒",
+        "description": "清爽青葡萄風味。",
+        "price": "₩16,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "딸기막걸리",
+        "name": "草莓馬格利米酒",
+        "description": "帶有濃郁草莓香氣的甜味馬格利米酒。",
+        "price": "₩16,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "無酒精飲品｜논알콜",
+        "ko": "살얼음식혜(논알콜)",
+        "name": "冰沙式韓國甜米釀（無酒精）",
+        "description": "帶有細碎冰晶的傳統甜米釀飲料。",
+        "price": "₩12,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026/10/24 NAVER Place 登錄資料（不等同本次確認售價）",
+    "menuGrade": "N",
+    "menuNote": "共 28 項，依使用者提供的 NAVER 地圖韓文菜單整理，包含套餐、單點、配菜、酒類與無酒精飲品；食材與內容依原文翻譯。",
+    "priceDate": "2026/12/06 NAVER 地圖｜使用者已核實",
     "products": [],
     "recommendations": [
       {
+        "section": "套餐｜한상",
         "ko": "족발튀김 한상",
         "name": "炸豬腳套餐",
+        "description": "炸豬腳、9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
         "price": "₩49,000",
-        "grade": "C",
-        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true,
+        "reason": "NAVER 菜單標示代表品項；套餐包含炸豬腳及多樣配菜。"
       },
       {
+        "section": "套餐｜한상",
+        "ko": "통영생굴보쌈",
+        "name": "統營生牡蠣白切豬肉套餐",
+        "description": "白切豬肉、統營生牡蠣與涼拌泡菜，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
+        "price": "₩54,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true,
+        "reason": "NAVER 菜單列為新品；包含統營生牡蠣與白切豬肉。"
+      },
+      {
+        "section": "雙拼套餐｜반반 한상",
         "ko": "튀김 반반 A",
         "name": "炸豬腳雙拼 A",
+        "description": "炸豬腳＋傳統豬腳，另附 9 道小菜、5 種醬料、豆芽湯與生菜包菜。",
         "price": "₩65,000",
-        "grade": "C",
-        "sourceUrl": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true,
+        "reason": "炸豬腳搭配傳統豬腳的雙拼選擇。"
       }
     ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
       {
-        "url": "https://xn--299ayyj02d.com/%EB%A7%A4%EC%9E%A5/%EC%97%B0%EB%82%A8%EC%A1%B1%EB%B0%9C1987-%EC%97%B0%EB%82%A8%EC%A0%90",
-        "label": "原收藏所列菜單／分店來源",
-        "grade": "C",
-        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
-        "reviewedAt": "2026-12-03"
+        "url": "https://pcmap.place.naver.com/restaurant/1068624619/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061034&locale=ko&svcName=map_pcv5#",
+        "label": "NAVER 地圖｜使用者提供資料",
+        "grade": "N",
+        "scope": "每日營業時間、最後點餐、28 項菜單名稱、內容及價格",
+        "reviewedAt": "2026-12-06"
       }
     ],
     "pending": [
-      "可靠實際分店照片",
-      "週一至週日營業時間",
-      "營業時間交叉／官方核實",
-      "固定公休日",
-      "午休時間",
-      "最後點餐",
-      "韓文原始菜單與當期價格核實",
-      "推薦理由"
+      "實際分店照片",
+      "韓文地址尚未由本次 NAVER 資料核實"
     ],
-    "overallGrade": "C"
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "peace-yeonnam": {
-    "reviewedAt": "2026-12-03",
-    "verifiedAt": null,
+    "reviewedAt": "2026-12-06",
+    "verifiedAt": "2026-12-06",
     "corrections": {},
     "photo": {
       "show": true,
@@ -4803,97 +5055,301 @@
         "11:30–22:30",
         "11:30–22:30"
       ],
-      "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "15:30–16:30（單一來源參考）",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "每日 11:30–22:30；午休 15:30–16:30",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "N",
+      "closed": "NAVER 地圖列出星期一至星期日營業，未顯示固定公休日",
+      "breakTime": "星期一至星期五 15:30–16:30；星期六、星期日 NAVER 未列午休",
+      "lastOrder": "每日皆列營業，未顯示固定公休",
+      "reference": "每日 11:30–22:30；星期一至星期五午休 15:30–16:30；每日最後點餐 21:30",
+      "notice": "營業時間、午休及最後點餐已由使用者透過 NAVER 地圖核實（2026/12/06）。NAVER 未提供的欄位不代表沒有相關限制；節慶及臨時異動依店家最新公告。"
     },
     "menu": [
       {
+        "section": "鍋物｜전골",
         "ko": "낙곱새 전골(2人)",
-        "name": "章魚牛腸鮮蝦鍋（2 人份）",
+        "name": "章魚牛大腸鮮蝦鍋（2 人份）",
+        "description": "章魚、韓牛大腸與蝦仁火鍋。",
         "price": "₩36,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
+        "section": "鍋物｜전골",
         "ko": "낙차새 전골(2人)",
-        "name": "章魚薄切牛胸肉鮮蝦鍋（2 人份）",
+        "name": "章魚牛五花鮮蝦鍋（2 人份）",
+        "description": "章魚、薄切牛五花與蝦仁火鍋。",
         "price": "₩36,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
+        "section": "鍋物｜전골",
         "ko": "곱도리탕 (2人)",
-        "name": "雞肉牛腸鍋（2 人份）",
+        "name": "韓牛大腸雞腿肉辣燉鍋（2 人份）",
+        "description": "以雞腿肉與韓牛大腸燉煮的韓式香辣鍋。",
         "price": "₩36,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
+        "section": "鍋物｜전골",
         "ko": "낙곱새곱창(2人)",
-        "name": "章魚牛腸鮮蝦綜合鍋（2 人份）",
+        "name": "章魚牛小腸鮮蝦鍋（2 人份）",
+        "description": "章魚、牛小腸與蝦仁火鍋。",
         "price": "₩36,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
+        "section": "鍋物｜전골",
         "ko": "소곱창전골(2人)",
-        "name": "牛腸火鍋（2 人份）",
+        "name": "牛小腸火鍋（2 人份）",
+        "description": "以牛小腸為主的韓式火鍋。",
         "price": "₩36,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "炸物／配菜｜튀김·사이드",
+        "ko": "수제 고추튀김 2p",
+        "name": "手作炸辣椒（2 個）",
+        "description": "店家手工製作的炸辣椒。",
+        "price": "₩7,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "炸物／配菜｜튀김·사이드",
+        "ko": "수제 고추튀김 3p",
+        "name": "手作炸辣椒（3 個）",
+        "description": "店家手工製作的炸辣椒。",
+        "price": "₩10,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "炸物／配菜｜튀김·사이드",
+        "ko": "볶음밥 & 계란후라이 1p",
+        "name": "泡菜海苔炒飯＋煎蛋",
+        "description": "加入泡菜與海苔碎的炒飯，搭配一顆煎蛋。",
+        "price": "₩4,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "加點｜추가",
+        "ko": "계란후라이",
+        "name": "煎蛋",
+        "description": "單點煎蛋。",
+        "price": "₩1,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "加點｜추가",
+        "ko": "우동사리",
+        "name": "烏龍麵加料",
+        "description": "Q 彈有嚼勁的烏龍麵。",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "加點｜추가",
+        "ko": "넓적 당면사리",
+        "name": "寬版冬粉加料",
+        "description": "寬版韓式冬粉。",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "짐빔 하이볼",
+        "name": "Jim Beam 金賓 Highball",
+        "description": "Jim Beam 威士忌調製的 Highball。",
+        "price": "₩8,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "하이볼 샷 추가",
+        "name": "Highball 追加一份酒",
+        "description": "Highball 額外追加一份酒液。",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "막걸리",
+        "name": "馬格利米酒",
+        "description": "韓國傳統米酒。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "테라 BEER",
+        "name": "TERRA 啤酒",
+        "description": "TERRA 啤酒。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "카스 BEER",
+        "name": "CASS 啤酒",
+        "description": "CASS 啤酒。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "진로 SOJU",
+        "name": "JINRO 燒酒",
+        "description": "JINRO 燒酒。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "참이슬 SOJU",
+        "name": "CHAMISUL 燒酒",
+        "description": "CHAMISUL 燒酒。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "처음처럼 SOJU",
+        "name": "CHUM CHURUM 燒酒",
+        "description": "CHUM CHURUM 燒酒。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "酒類｜주류",
+        "ko": "새로 SOJU",
+        "name": "SAERO 燒酒",
+        "description": "SAERO 燒酒。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "無酒精飲品｜음료",
+        "ko": "콜라 COLA",
+        "name": "可樂",
+        "description": "罐裝可樂。",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "無酒精飲品｜음료",
+        "ko": "사이다 CIDER",
+        "name": "汽水",
+        "description": "罐裝汽水。",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "無酒精飲品｜음료",
+        "ko": "제로콜라 ZERO COLA",
+        "name": "零卡可樂",
+        "description": "罐裝零卡可樂。",
+        "price": "₩2,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026/10/13 NAVER Place 登錄資料（不等同本次確認售價）",
+    "menuGrade": "N",
+    "menuNote": "共 23 項不重複品項，依使用者提供的 NAVER 地圖菜單整理；原頁面重複顯示的代表鍋物與炸物僅保留一次，包含鍋物、炸物、加點、酒類與無酒精飲品。",
+    "priceDate": "2026/12/06 NAVER 地圖｜使用者已核實",
     "products": [],
     "recommendations": [
       {
+        "section": "鍋物｜전골",
         "ko": "낙곱새 전골(2人)",
-        "name": "章魚牛腸鮮蝦鍋（2 人份）",
+        "name": "章魚牛大腸鮮蝦鍋（2 人份）",
+        "description": "章魚、韓牛大腸與蝦仁火鍋。",
         "price": "₩36,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true,
+        "reason": "NAVER 菜單標示代表品項；章魚、韓牛大腸與蝦仁鍋。"
       },
       {
+        "section": "鍋物｜전골",
         "ko": "낙차새 전골(2人)",
-        "name": "章魚薄切牛胸肉鮮蝦鍋（2 人份）",
+        "name": "章魚牛五花鮮蝦鍋（2 人份）",
+        "description": "章魚、薄切牛五花與蝦仁火鍋。",
         "price": "₩36,000",
-        "grade": "C",
-        "sourceUrl": "https://eatrank.co.kr/매장/평화연남",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true,
+        "reason": "NAVER 菜單標示代表品項；章魚、牛五花與蝦仁鍋。"
+      },
+      {
+        "section": "炸物／配菜｜튀김·사이드",
+        "ko": "수제 고추튀김 2p",
+        "name": "手作炸辣椒（2 個）",
+        "description": "店家手工製作的炸辣椒。",
+        "price": "₩7,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true,
+        "reason": "NAVER 菜單標示代表配菜；手作炸辣椒。"
       }
     ],
     "addressGrade": "C",
     "notes": [],
     "sources": [
       {
-        "url": "https://eatrank.co.kr/매장/평화연남",
-        "label": "原收藏所列菜單／分店來源",
-        "grade": "C",
-        "scope": "本次檢視；未完成官方及交叉核實，不能當成當日價格",
-        "reviewedAt": "2026-12-03"
+        "url": "https://pcmap.place.naver.com/restaurant/1874989869/home?from=map&fromPanelNum=1&additionalHeight=76&timestamp=202612061036&locale=ko&svcName=map_pcv5#",
+        "label": "NAVER 地圖｜使用者提供資料",
+        "grade": "N",
+        "scope": "每日營業時間、星期一至星期五午休、每日最後點餐、23 項菜單名稱、內容及價格",
+        "reviewedAt": "2026-12-06"
       }
     ],
     "pending": [
-      "可靠實際分店照片",
-      "營業時間交叉／官方核實",
-      "固定公休日",
-      "最後點餐",
-      "韓文原始菜單與當期價格核實",
-      "推薦理由"
+      "實際分店照片",
+      "韓文地址尚未由本次 NAVER 資料核實"
     ],
-    "overallGrade": "C"
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "brothers-yeonnam": {
     "reviewedAt": "2026-12-03",
@@ -6699,8 +7155,8 @@
     "overallGrade": "C"
   },
   "koclo": {
-    "reviewedAt": "2026-12-03",
-    "verifiedAt": "2026-12-03",
+    "reviewedAt": "2026-12-06",
+    "verifiedAt": "2026-12-06",
     "corrections": {
       "ko": "코앤클로 홍대"
     },
@@ -6715,25 +7171,25 @@
     },
     "schedule": {
       "days": [
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實",
-        "尚未核實"
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–23:00",
+        "11:00–24:00",
+        "11:00–24:00",
+        "11:00–23:00"
       ],
-      "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
+      "grade": "N",
+      "closed": "NAVER 地圖列出星期一至星期日營業，未顯示固定公休日",
+      "breakTime": "NAVER 未提供",
       "lastOrder": "不適用（非餐飲店）",
-      "reference": "週日至週四 11:00–23:00；週五、週六 11:00–24:00",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "reference": "星期一至星期四 11:00–23:00；星期五、星期六 11:00–24:00；星期日 11:00–23:00",
+      "notice": "各日營業時間已由使用者透過 NAVER 地圖核實（2026/12/06）。NAVER 未提供的欄位不代表沒有相關限制；節慶及臨時異動依店家最新公告。"
     },
     "menu": [],
     "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：未記錄菜單日期（不等同本次確認售價）",
+    "menuNote": "本次未提供商品明細與價目表，商品款式及售價依現場標價。",
+    "priceDate": "本次未提供菜單資料",
     "products": [
       {
         "ko": "데일리룩 · Y2K 의류",
@@ -6758,29 +7214,18 @@
     "notes": [],
     "sources": [
       {
-        "url": "https://www.koandclo.com/",
-        "label": "品牌官方門市及商品類別",
-        "grade": "A",
-        "scope": "弘大地址、Daily/Y2K 商品；未提供各日營業時間",
-        "reviewedAt": "2026-12-03"
-      },
-      {
-        "url": "https://www.corner.inc/place/pPjDGhNev3EC?listId=1d1de8b6-8466-4bd6-a701-07abf5ee48ac",
-        "label": "公開分店資料",
-        "grade": "C",
-        "scope": "韓文寫法及單日時刻，不足以確認整週",
-        "reviewedAt": "2026-12-03"
+        "url": "https://pcmap.place.naver.com/place/1625451196/home?bk_query=KO%26CLO&entry=bmp&from=map&fromPanelNum=2&timestamp=202612061032&locale=ko&svcName=map_pcv5&searchText=KO%26CLO#",
+        "label": "NAVER 地圖｜使用者提供資料",
+        "grade": "N",
+        "scope": "KO&CLO 弘大店星期一至星期日營業時間",
+        "reviewedAt": "2026-12-06"
       }
     ],
     "pending": [
-      "週一至週日營業時間",
-      "營業時間交叉／官方核實",
-      "固定公休日",
-      "午休時間",
-      "代表商品、門市價格及推薦理由",
-      "推薦理由"
+      "完整商品清單與價格未提供"
     ],
-    "overallGrade": "C"
+    "overallGrade": "N",
+    "userNaverVerified": true
   },
   "chimney": {
     "reviewedAt": "2026-12-06",
