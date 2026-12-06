@@ -5892,28 +5892,32 @@
         "name": "蒜香法棍",
         "reason": "店家招牌，蒜香醬深入麵包；多篇食記列為必點。",
         "grade": "B",
-        "sourceUrl": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/"
+        "sourceUrl": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/",
+        "price": "依現場菜單為準"
       },
       {
         "ko": "카푸치노",
         "name": "卡布奇諾麵包",
         "reason": "店員推薦的招牌品項之一，與蒜香法棍並列人氣前兩名。",
         "grade": "B",
-        "sourceUrl": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/"
+        "sourceUrl": "https://superchart.com/ko/%40spoon-rest-stories/mandong-bakery-yeonnam-garlic-baguette-couple/",
+        "price": "依現場菜單為準"
       },
       {
         "ko": "어니언베이글",
         "name": "洋蔥貝果",
         "reason": "多篇麵包店巡禮文章列為人氣品項。",
         "grade": "B",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=cuKdqeKhJVcb"
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=cuKdqeKhJVcb",
+        "price": "依現場菜單為準"
       },
       {
         "ko": "소금소보로",
         "name": "鹽味酥菠蘿",
         "reason": "鹹甜口味，列入常見推薦麵包。",
         "grade": "B",
-        "sourceUrl": "https://superchart.com/ko/%40menu-board-lunch/mandong-bakery-yeonnam-weekday-reservation/"
+        "sourceUrl": "https://superchart.com/ko/%40menu-board-lunch/mandong-bakery-yeonnam-weekday-reservation/",
+        "price": "依現場菜單為準"
       }
     ],
     "addressGrade": "C",
@@ -6029,42 +6033,48 @@
         "name": "黑芝麻可麗露",
         "reason": "食記特別推薦，外脆內軟、芝麻香氣明顯。",
         "grade": "B",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk",
+        "price": "依現場菜單為準"
       },
       {
         "ko": "카라멜 까눌레",
         "name": "焦糖可麗露",
         "reason": "食記推薦口味，焦糖甜香、外脆內軟。",
         "grade": "B",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk",
+        "price": "依現場菜單為準"
       },
       {
         "ko": "바닐라 까눌레",
         "name": "香草可麗露",
         "reason": "訪客評論特別推薦，外層酥脆、內部濕潤並帶香草奶香。",
         "grade": "B",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk",
+        "price": "依現場菜單為準"
       },
       {
         "ko": "티그레",
         "name": "蒂格雷",
         "reason": "訪客評論提到巧克力苦甜平衡，且是當次最喜歡的品項。",
         "grade": "B",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk",
+        "price": "依現場菜單為準"
       },
       {
         "ko": "아몬드 소금카라멜 휘낭시에",
         "name": "杏仁海鹽焦糖費南雪",
         "reason": "杏仁增添口感，帶鹹甜焦糖與奶油香。",
         "grade": "B",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk",
+        "price": "依現場菜單為準"
       },
       {
         "ko": "고르곤졸라 감자 마들렌",
         "name": "高貢佐拉起司馬鈴薯瑪德蓮",
         "reason": "較特別的鹹甜組合，含馬鈴薯丁與起司風味。",
         "grade": "B",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk"
+        "sourceUrl": "https://www.diningcode.com/profile.php?rid=yXnMKD7NP9Wk",
+        "price": "依現場菜單為準"
       }
     ],
     "addressGrade": "C",
