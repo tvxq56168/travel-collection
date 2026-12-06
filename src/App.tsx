@@ -518,3 +518,5 @@ export default function App() {
     <Route path="/" element={<HomePage/>}/><Route path="/itinerary" element={<ItineraryPage/>}/><Route path="/places" element={<PlacesPage/>}/><Route path="/transport" element={<TransportPage/>}/><Route path="/flights" element={<FlightsPage/>}/><Route path="/packing" element={<PackingPage/>}/><Route path="/photos" element={<PhotosPage/>}/><Route path="/admin" element={<AdminPage/>}/><Route path="*" element={<HomePage/>}/>
   </Routes><SiteFooter/></div></main><MobileNav/></div>;
 }
+
+// Deployment rebuild: recommendation audit schema aligned with AuditItem.
