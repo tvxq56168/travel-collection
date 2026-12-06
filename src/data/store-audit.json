@@ -6783,21 +6783,23 @@
     "overallGrade": "C"
   },
   "chimney": {
-    "reviewedAt": "2026-12-03",
-    "verifiedAt": null,
+    "reviewedAt": "2026-12-06",
+    "verifiedAt": "2026-12-06",
+    "overallGrade": "N",
+    "userNaverVerified": true,
     "corrections": {
       "ko": "침니맨션",
       "address": "서울특별시 마포구 잔다리로6길 14",
-      "description": "弘大煙囪麵包與咖啡店；原有蛋塔描述與本次可讀菜單不符，品項依當日供應。"
+      "description": "弘大煙囪麵包與咖啡店，提供點餐後現烤的招牌煙囪麵包、自製冰淇淋、甜鹹麵包及咖啡；另有冬季限定商品。"
     },
     "photo": {
       "show": true,
       "grade": "C",
       "confirmed": false,
-      "label": "既有收藏照片；實際分店、拍攝日期與來源歸屬尚待核實",
+      "label": "既有收藏照片；本次 NAVER 資料未提供實際分店照片",
       "url": "https://cdn.datepop.co.kr/image/seoul/mapo/15783_spot_thumbnail_1729820780.jpg",
-      "networkStatus": "HTTP 200 圖片回應",
-      "sourceUrl": ""
+      "sourceUrl": "",
+      "networkStatus": "沿用原收藏參考照片，實際分店實景尚未核實"
     },
     "schedule": {
       "days": [
@@ -6809,92 +6811,496 @@
         "10:00–21:00",
         "10:00–21:00"
       ],
-      "grade": "C",
-      "closed": "固定公休日尚未核實",
-      "breakTime": "午休時間尚未核實",
-      "lastOrder": "最後點餐尚未核實",
-      "reference": "週一至週五 11:00–20:00；週六、週日 10:00–21:00",
-      "notice": "臨時休假、節慶及售完提早打烊請於出發前查看店家最新公告。"
+      "grade": "N",
+      "closed": "NAVER 地圖顯示星期一至星期日均營業；未列固定公休日",
+      "breakTime": "未提供",
+      "lastOrder": "未提供",
+      "reference": "星期一至星期五 11:00–20:00；星期六、星期日 10:00–21:00",
+      "notice": "營業時間已由使用者透過 NAVER 地圖核實（2026/12/06）。星期一至星期五 11:00–20:00；星期六、星期日 10:00–21:00。NAVER 資料未提供午休及最後點餐時間；節慶或臨時異動依店家公告。"
     },
     "menu": [
       {
-        "ko": "에그에그(Egg Egg)",
-        "name": "蛋沙拉馬斯卡彭麵包",
-        "price": "₩4,800",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "section": "咖啡｜커피",
+        "ko": "아메리카노",
+        "name": "美式咖啡",
+        "description": "",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
-        "ko": "초콜릿 맨션(C.M)",
-        "name": "巧克力奶油榛果甜點",
-        "price": "₩4,700",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "section": "咖啡｜커피",
+        "ko": "카페라떼",
+        "name": "拿鐵咖啡",
+        "description": "",
+        "price": "₩5,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
-        "ko": "토마토바질필드(T.B)",
-        "name": "番茄羅勒奶油乳酪麵包",
-        "price": "₩4,700",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "section": "咖啡｜커피",
+        "ko": "바닐라 라떼",
+        "name": "香草拿鐵",
+        "description": "",
+        "price": "₩5,800",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       },
       {
+        "section": "咖啡｜커피",
+        "ko": "캐러멀 라떼",
+        "name": "焦糖拿鐵",
+        "description": "",
+        "price": "₩5,800",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "冬季限定｜겨울 시즌 한정",
+        "ko": "슈톨렌",
+        "name": "史多倫（Stollen）",
+        "description": "冬季限定販售。",
+        "price": "₩20,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "冬季限定｜겨울 시즌 한정",
+        "ko": "진저쿠키",
+        "name": "薑餅（Ginger Cookie）",
+        "description": "冬季限定販售。",
+        "price": "₩3,800",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "招牌煙囪麵包｜시그니처 굴뚝빵",
+        "ko": "침니페퍼(Chimney Pepper)",
+        "name": "煙囪胡椒（Chimney Pepper）",
+        "description": "點餐後現烤的 Chimney Mansion 招牌煙囪麵包。",
+        "price": "₩6,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "招牌煙囪麵包｜시그니처 굴뚝빵",
+        "ko": "침니솔트(Chimney Salt)",
+        "name": "煙囪海鹽（Chimney Salt）",
+        "description": "點餐後現烤的 Chimney Mansion 招牌煙囪麵包。",
+        "price": "₩6,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "招牌煙囪麵包｜시그니처 굴뚝빵",
+        "ko": "침니 아이스크림(C.I.C)",
+        "name": "煙囪冰淇淋（C.I.C）",
+        "description": "Chimney Mansion 自製冰淇淋，搭配煙囪麵包。",
+        "price": "₩7,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "베이비 피스타(Baby Pista)",
+        "name": "Baby Pista 開心果口味",
+        "description": "白巧克力、開心果。",
+        "price": "₩4,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
         "ko": "커스터드침니(C.C)",
-        "name": "卡士達煙囪麵包",
+        "name": "卡士達煙囪麵包（C.C）",
+        "description": "肉桂、卡士達、香草籽。",
         "price": "₩4,500",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "세서미침니(Black Sesame)",
+        "name": "黑芝麻煙囪麵包",
+        "description": "肉桂、黑芝麻、香草籽。",
+        "price": "₩4,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "밀크초코침니(Milk Choco)",
+        "name": "牛奶巧克力煙囪麵包",
+        "description": "牛奶巧克力、卡士達、巧克力蛋糕。",
+        "price": "₩4,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "머쉬룸 크림(M.C)",
+        "name": "蘑菇奶油（M.C）",
+        "description": "蘑菇、培根、奶油。",
+        "price": "₩6,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "침니 샌드위치(C.S)",
+        "name": "煙囪三明治（C.S）",
+        "description": "Jambon 火腿、番茄、高達起司、雞蛋。",
+        "price": "₩6,500",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "토마토바질필드(T.B)",
+        "name": "番茄羅勒（T.B）",
+        "description": "日曬番茄、羅勒青醬、奶油乳酪。",
+        "price": "₩4,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "레몬 샤이닝(L.S)",
+        "name": "檸檬閃耀（L.S）",
+        "description": "檸檬卡士達、糖霜、乾燥檸檬。",
+        "price": "₩4,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "초콜릿 맨션(C.M)",
+        "name": "巧克力 Mansion（C.M）",
+        "description": "巧克力奶油、果仁糖甘納許、巧克力酥粒。",
+        "price": "₩4,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "루꼴라&잠봉(A&J)",
+        "name": "芝麻葉＆Jambon 火腿（A&J）",
+        "description": "Jambon 火腿、芝麻葉。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "미트 치즈볼(M.C)",
+        "name": "肉丸起司球（M.C）",
+        "description": "肉丸、肉醬、切達起司。",
+        "price": "₩7,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "럭키 침니맨(L.C.M)",
+        "name": "幸運煙囪人（L.C.M）",
+        "description": "開心果奶油、黑醋栗醬、碎堅果。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "에그에그(Egg Egg)",
+        "name": "Egg Egg 蛋蛋口味",
+        "description": "馬斯卡彭起司、雞蛋、美乃滋。",
+        "price": "₩4,800",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "솔티드 캐러멜(S.C)",
+        "name": "海鹽焦糖（S.C）",
+        "description": "焦糖奶油、焦糖醬、酥粒。",
+        "price": "₩4,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "메론거북이(Turtle Melone)",
+        "name": "哈密瓜烏龜（Turtle Melone）",
+        "description": "哈密瓜餅乾、哈密瓜奶油。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "피넛츠하우스(PeanutsHouse)",
+        "name": "花生小屋（PeanutsHouse）",
+        "description": "烘烤花生、黑巧克力、焦糖醬。",
+        "price": "₩3,800",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "파파마요(Papa Mayo)",
+        "name": "Papa Mayo 明太子美乃滋",
+        "description": "明太子、美乃滋醬、海苔。",
+        "price": "₩4,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "갈릭브레드(Garlic Bread)",
+        "name": "蒜香麵包（Garlic Bread）",
+        "description": "蒜末、奶油、煉乳。",
+        "price": "₩3,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "마롱 스톤(Marron Stone)",
+        "name": "栗子石（Marron Stone）",
+        "description": "馬斯卡彭奶油、栗子醬、糖漬栗子。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "레이디 피치(Lady Peach)",
+        "name": "蜜桃淑女（Lady Peach）",
+        "description": "伯爵茶奶油、牛奶巧克力甘納許、桃子。",
+        "price": "₩4,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "포테이토맨(Potato Man)",
+        "name": "馬鈴薯人（Potato Man）",
+        "description": "馬鈴薯沙拉、培根脆片。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "더티(Dirty)",
+        "name": "Dirty 可可黑巧克力",
+        "description": "可可粉、黑巧克力。",
+        "price": "₩3,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "침침체리(C.C.C)",
+        "name": "櫻桃煙囪（C.C.C）",
+        "description": "香緹鮮奶油、黑巧克力奶油、黑櫻桃。",
+        "price": "₩5,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "나이스투미트유(N.T.M.Y)",
+        "name": "Nice to Meet You（N.T.M.Y）",
+        "description": "肉醬、香腸、墨西哥辣椒、日曬番茄。",
+        "price": "₩5,200",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "화이트 더스트(White Dust)",
+        "name": "白色粉塵（White Dust）",
+        "description": "黑巧克力、椰子絲。",
+        "price": "₩3,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "미스터페퍼로니(Mr.P)",
+        "name": "Mr. Pepperoni 辣香腸口味",
+        "description": "義式辣香腸、切達起司、黑胡椒。",
+        "price": "₩3,800",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "챠콜(Charcoal)",
+        "name": "木炭（Charcoal）",
+        "description": "柳橙奶油乳酪、可可粉。",
+        "price": "₩4,400",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "鹹味煙囪麵包｜식사빵",
+        "ko": "폴드포크",
+        "name": "手撕豬肉（Pulled Pork）",
+        "description": "手撕豬肉、涼拌高麗菜、莎莎醬、蘿蔓生菜。",
+        "price": "₩7,000",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "대디스 럼(Daddy's Rum)",
+        "name": "爸爸的蘭姆酒（Daddy's Rum）",
+        "description": "香緹鮮奶油、無花果、蘭姆酒基底。",
+        "price": "₩4,800",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "맘모스(Mammoth)",
+        "name": "猛獁象（Mammoth）",
+        "description": "鮮奶油、豌豆餡、草莓果醬、栗子碎、花生酥粒。",
+        "price": "₩4,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "애쉬(Ash)",
+        "name": "灰燼（Ash）",
+        "description": "黑芝麻奶油、黑芝麻甘納許、黃豆粉麻糬。",
+        "price": "₩4,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "그랜드 마(Grand Ma)",
+        "name": "奶奶（Grand Ma）",
+        "description": "整顆紅豆、艾草甘納許、奶油。",
+        "price": "₩4,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "베이비 콘(Baby Corn)",
+        "name": "小玉米（Baby Corn）",
+        "description": "玉米奶油、卡士達、玉米。",
+        "price": "₩4,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "section": "甜味煙囪麵包｜달콤한 굴뚝빵",
+        "ko": "레인보우(Rainbow)",
+        "name": "彩虹（Rainbow）",
+        "description": "彩色糖粒。",
+        "price": "₩3,700",
+        "grade": "N",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
         "originalTextChecked": true
       }
     ],
-    "menuGrade": "C",
-    "menuNote": "C 級參考；未完成可靠交叉核實。無法核對的價格顯示「價格待確認」，不把舊數字當當期售價。",
-    "priceDate": "原紀錄標註：2026/12/03 公開菜單資料（不等同本次確認售價）",
+    "menuGrade": "N",
+    "menuNote": "完整 43 項菜單、韓文名稱、中文翻譯、品項內容及價格，已依使用者提供的 NAVER 地圖資料整理核實。冬季限定商品另列分類。",
+    "priceDate": "2026/12/06 NAVER 地圖｜使用者已核實",
     "products": [],
     "recommendations": [
       {
-        "ko": "에그에그(Egg Egg)",
-        "name": "蛋沙拉馬斯卡彭麵包",
-        "price": "₩4,800",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "ko": "침니페퍼(Chimney Pepper)",
+        "name": "煙囪胡椒（Chimney Pepper）",
+        "price": "₩6,000",
+        "grade": "N",
+        "reason": "店家菜單明確描述為點餐後現烤的招牌煙囪麵包。",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
       },
       {
-        "ko": "초콜릿 맨션(C.M)",
-        "name": "巧克力奶油榛果甜點",
-        "price": "₩4,700",
-        "grade": "C",
-        "sourceUrl": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
-        "reason": "以來源菜單可比對的品項作為點餐候選；未取得店家正式推薦理由，尚待核實。"
+        "ko": "침니솔트(Chimney Salt)",
+        "name": "煙囪海鹽（Chimney Salt）",
+        "price": "₩6,000",
+        "grade": "N",
+        "reason": "店家菜單明確描述為點餐後現烤的招牌煙囪麵包。",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
+      },
+      {
+        "ko": "침니 아이스크림(C.I.C)",
+        "name": "煙囪冰淇淋（C.I.C）",
+        "price": "₩7,500",
+        "grade": "N",
+        "reason": "店家菜單描述為自製冰淇淋搭配煙囪麵包。",
+        "sourceUrl": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "originalTextChecked": true
       }
     ],
     "addressGrade": "C",
     "notes": [
-      "舊資料把 에그에그 當成蛋塔；本次來源列馬斯卡彭、蛋、美乃滋，已更正餐點中文。"
+      "冬季限定品項：Stollen（史多倫）與 Ginger Cookie（薑餅）。",
+      "本次 NAVER 資料未提供地址及實際分店照片；地址與照片沿用原收藏資料，仍未核實。"
     ],
     "sources": [
       {
-        "url": "https://www.diningcode.com/profile.php?rid=0ssUZxnfoL6Z",
-        "label": "Diningcode 分店菜單及時刻表",
-        "grade": "C",
-        "scope": "韓文店名、地址、菜單與時間",
-        "reviewedAt": "2026-12-03"
+        "url": "https://pcmap.place.naver.com/restaurant/1624486282/home?fromPanelNum=1&additionalHeight=76&timestamp=202612061029&locale=ko&svcName=map_pcv5#",
+        "label": "NAVER 地圖｜使用者已核實",
+        "grade": "N",
+        "scope": "營業時間、菜單品項、韓文名稱、內容描述、價格及冬季限定標示",
+        "reviewedAt": "2026-12-06"
       }
     ],
     "pending": [
-      "可靠實際分店照片",
-      "營業時間交叉／官方核實",
-      "固定公休日",
-      "午休時間",
-      "最後點餐",
-      "韓文原始菜單與當期價格核實",
-      "推薦理由"
-    ],
-    "overallGrade": "C"
+      "實際分店照片",
+      "韓文地址尚未由本次 NAVER 資料核實"
+    ]
   },
   "lowket": {
     "reviewedAt": "2026-12-03",
