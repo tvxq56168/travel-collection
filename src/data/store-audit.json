@@ -12061,5 +12061,587 @@
       "營業時間、公休日",
       "商品及價格"
     ]
-  }
+  },
+"daepo-jjimdak-sinchon": {
+  "reviewedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07",
+  "overallGrade": "N",
+  "userNaverVerified": true,
+  "corrections": {},
+  "photo": {
+    "show": true,
+    "grade": "C",
+    "confirmed": false,
+    "label": "原收藏參考照片（非本次 NAVER 核實項目）",
+    "url": "https://eatrank.co.kr/img/store/33093065/0.webp",
+    "sourceUrl": "",
+    "networkStatus": "本次未驗證照片"
+  },
+  "schedule": {
+    "days": [
+      "11:00–23:00",
+      "11:00–23:00",
+      "11:00–23:00",
+      "11:00–23:00",
+      "11:00–23:00",
+      "11:00–23:00",
+      "12:00–21:00"
+    ],
+    "grade": "N",
+    "closed": "未提供",
+    "breakTime": "未提供",
+    "lastOrder": "週一至週六 22:00；週日 20:00",
+    "reference": "週一至週六 11:00–23:00；週日 12:00–21:00",
+    "notice": "依使用者提供 NAVER 資料；未列資訊不推測。"
+  },
+  "menu": [
+    {
+      "ko": "대포찜닭 (1인~)",
+      "name": "招牌燉雞（每人起）",
+      "price": "₩14,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/33093065/menu/list",
+      "originalTextChecked": true,
+      "section": "主餐｜찜닭",
+      "description": "無骨燉雞，白飯無限續取。",
+      "representative": "代表品項"
+    },
+    {
+      "ko": "구름토핑 (1인) ~",
+      "name": "雲朵起司（每人起）",
+      "price": "₩2,500",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/33093065/menu/list",
+      "originalTextChecked": true,
+      "section": "加點配料｜토핑",
+      "description": "天然莫札瑞拉起司，蓬鬆豐富的人氣第一配料。"
+    },
+    {
+      "ko": "둥지토핑 (1인~)",
+      "name": "鳥巢配料（每人起）",
+      "price": "₩2,500",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/33093065/menu/list",
+      "originalTextChecked": true,
+      "section": "加點配料｜토핑",
+      "description": "酥炸馬鈴薯與鵪鶉蛋組成鳥巢造型。"
+    },
+    {
+      "ko": "몬스터토핑(반마리~)",
+      "name": "怪獸炸魷魚配料（半隻起）",
+      "price": "₩6,900",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/33093065/menu/list",
+      "originalTextChecked": true,
+      "section": "加點配料｜토핑",
+      "description": "外酥內嫩的整隻炸魷魚，店家招牌配料。"
+    }
+  ],
+  "menuGrade": "N",
+  "menuNote": "依使用者提供 NAVER 菜單整理，重複代表品項只列一次。",
+  "priceDate": "2026/12/07 NAVER 地圖｜使用者已核實",
+  "products": [],
+  "recommendations": [
+    {
+      "ko": "대포찜닭 (1인~)",
+      "name": "招牌燉雞（每人起）",
+      "price": "₩14,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/33093065/menu/list",
+      "originalTextChecked": true,
+      "section": "主餐｜찜닭",
+      "description": "無骨燉雞，白飯無限續取。",
+      "representative": "代表品項",
+      "reason": "NAVER 標示代表品項，無骨雞肉及白飯無限續取。"
+    },
+    {
+      "ko": "구름토핑 (1인) ~",
+      "name": "雲朵起司（每人起）",
+      "price": "₩2,500",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/33093065/menu/list",
+      "originalTextChecked": true,
+      "section": "加點配料｜토핑",
+      "description": "天然莫札瑞拉起司，蓬鬆豐富的人氣第一配料。",
+      "reason": "店家標示人氣第一起司配料。"
+    },
+    {
+      "ko": "몬스터토핑(반마리~)",
+      "name": "怪獸炸魷魚配料（半隻起）",
+      "price": "₩6,900",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/33093065/menu/list",
+      "originalTextChecked": true,
+      "section": "加點配料｜토핑",
+      "description": "外酥內嫩的整隻炸魷魚，店家招牌配料。",
+      "reason": "店家標示招牌炸魷魚配料。"
+    }
+  ],
+  "addressGrade": "C",
+  "notes": [
+    "地址及照片沿用既有收藏，本次未核實。"
+  ],
+  "sources": [
+    {
+      "url": "https://pcmap.place.naver.com/restaurant/33093065/menu/list",
+      "label": "NAVER 地圖｜使用者提供",
+      "grade": "N",
+      "scope": "菜單品項及價格",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "url": "https://pcmap.place.naver.com/restaurant/33093065/home",
+      "label": "NAVER 地圖｜使用者提供",
+      "grade": "N",
+      "scope": "營業時間",
+      "reviewedAt": "2026-12-07"
+    }
+  ],
+  "pending": [
+    "地址及照片核實"
+  ]
+},
+"naega-jjimdak-sinchon": {
+  "reviewedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07",
+  "overallGrade": "N",
+  "userNaverVerified": true,
+  "corrections": {},
+  "photo": {
+    "show": true,
+    "grade": "C",
+    "confirmed": false,
+    "label": "原收藏參考照片（非本次 NAVER 核實項目）",
+    "url": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260509042908_photo1_ece4faf353f5.webp",
+    "sourceUrl": "",
+    "networkStatus": "本次未驗證照片"
+  },
+  "schedule": {
+    "days": [
+      "10:30–22:00",
+      "10:30–22:00",
+      "10:30–22:00",
+      "10:30–22:00",
+      "10:30–22:00",
+      "10:30–22:00",
+      "10:30–22:00"
+    ],
+    "grade": "N",
+    "closed": "未提供",
+    "breakTime": "每日 15:00–16:30",
+    "lastOrder": "未提供",
+    "reference": "每日 10:30–22:00",
+    "notice": "依使用者提供 NAVER 資料；未列資訊不推測。"
+  },
+  "menu": [
+    {
+      "ko": "순살안동찜닭 소",
+      "name": "無骨安東燉雞（小）",
+      "price": "₩20,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "순살안동찜닭 중",
+      "name": "無骨安東燉雞（中）",
+      "price": "₩28,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "순살안동찜닭 대",
+      "name": "無骨安東燉雞（大）",
+      "price": "₩37,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "안동찜닭 소",
+      "name": "安東燉雞（小）",
+      "price": "₩20,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "안동찜닭 중",
+      "name": "安東燉雞（中）",
+      "price": "₩28,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "안동찜닭 대",
+      "name": "安東燉雞（大）",
+      "price": "₩37,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "매콤순살고추장찜닭 소",
+      "name": "無骨辣醬燉雞（小）",
+      "price": "₩20,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "매콤순살고추장찜닭 중",
+      "name": "無骨辣醬燉雞（中）",
+      "price": "₩28,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "매콤순살고추장찜닭 대",
+      "name": "無骨辣醬燉雞（大）",
+      "price": "₩37,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "매콤고추장찜닭 소",
+      "name": "辣醬燉雞（小）",
+      "price": "₩20,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "매콤고추장찜닭 중",
+      "name": "辣醬燉雞（中）",
+      "price": "₩28,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "매콤고추장찜닭 대",
+      "name": "辣醬燉雞（大）",
+      "price": "₩37,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true
+    }
+  ],
+  "menuGrade": "N",
+  "menuNote": "依使用者提供 NAVER 菜單整理，重複代表品項只列一次。",
+  "priceDate": "2026/12/07 NAVER 地圖｜使用者已核實",
+  "products": [],
+  "recommendations": [
+    {
+      "ko": "순살안동찜닭 소",
+      "name": "無骨安東燉雞（小）",
+      "price": "₩20,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true,
+      "reason": "適合喜歡無骨醬油燉雞者；為本次推薦，非 NAVER 人氣排名。"
+    },
+    {
+      "ko": "매콤순살고추장찜닭 소",
+      "name": "無骨辣醬燉雞（小）",
+      "price": "₩20,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "originalTextChecked": true,
+      "reason": "適合喜歡辣醬無骨燉雞者；為本次推薦。"
+    }
+  ],
+  "addressGrade": "C",
+  "notes": [
+    "地址及照片沿用既有收藏，本次未核實。"
+  ],
+  "sources": [
+    {
+      "url": "https://pcmap.place.naver.com/restaurant/36868481/menu/list",
+      "label": "NAVER 地圖｜使用者提供",
+      "grade": "N",
+      "scope": "菜單品項及價格",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "url": "https://pcmap.place.naver.com/restaurant/36868481/home",
+      "label": "NAVER 地圖｜使用者提供",
+      "grade": "N",
+      "scope": "營業時間",
+      "reviewedAt": "2026-12-07"
+    }
+  ],
+  "pending": [
+    "地址及照片核實"
+  ]
+},
+"dongnimmun-seolleongtang-sinchon": {
+  "reviewedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07",
+  "overallGrade": "N",
+  "userNaverVerified": true,
+  "corrections": {},
+  "photo": {
+    "show": true,
+    "grade": "C",
+    "confirmed": false,
+    "label": "原收藏參考照片（非本次 NAVER 核實項目）",
+    "url": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260713064056860_photo_zVUZAYkR72md.webp",
+    "sourceUrl": "",
+    "networkStatus": "本次未驗證照片"
+  },
+  "schedule": {
+    "days": [
+      "11:00–20:00",
+      "11:00–20:00",
+      "11:00–20:00",
+      "11:00–20:00",
+      "11:00–20:00",
+      "11:00–20:00",
+      "11:00–20:00"
+    ],
+    "grade": "N",
+    "closed": "未提供",
+    "breakTime": "未提供",
+    "lastOrder": "每日 19:30",
+    "reference": "每日 11:00–20:00",
+    "notice": "依使用者提供 NAVER 資料；未列資訊不推測。"
+  },
+  "menu": [
+    {
+      "ko": "설렁탕",
+      "name": "雪濃湯",
+      "price": "₩8,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/2023340350/menu/list",
+      "originalTextChecked": true,
+      "representative": "代表品項"
+    },
+    {
+      "ko": "불고기",
+      "name": "韓式烤牛肉",
+      "price": "₩8,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/2023340350/menu/list",
+      "originalTextChecked": true
+    }
+  ],
+  "menuGrade": "N",
+  "menuNote": "依使用者提供 NAVER 菜單整理，重複代表品項只列一次。",
+  "priceDate": "2026/12/07 NAVER 地圖｜使用者已核實",
+  "products": [],
+  "recommendations": [
+    {
+      "ko": "설렁탕",
+      "name": "雪濃湯",
+      "price": "₩8,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/2023340350/menu/list",
+      "originalTextChecked": true,
+      "representative": "代表品項",
+      "reason": "NAVER 標示代表品項。"
+    },
+    {
+      "ko": "불고기",
+      "name": "韓式烤牛肉",
+      "price": "₩8,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/2023340350/menu/list",
+      "originalTextChecked": true,
+      "reason": "可作為不想喝湯時的替代餐點。"
+    }
+  ],
+  "addressGrade": "C",
+  "notes": [
+    "地址及照片沿用既有收藏，本次未核實。"
+  ],
+  "sources": [
+    {
+      "url": "https://pcmap.place.naver.com/restaurant/2023340350/menu/list",
+      "label": "NAVER 地圖｜使用者提供",
+      "grade": "N",
+      "scope": "菜單品項及價格",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "url": "https://pcmap.place.naver.com/restaurant/2023340350/home",
+      "label": "NAVER 地圖｜使用者提供",
+      "grade": "N",
+      "scope": "營業時間",
+      "reviewedAt": "2026-12-07"
+    }
+  ],
+  "pending": [
+    "地址及照片核實"
+  ]
+},
+"yegang-seolleongtang-sinchon": {
+  "reviewedAt": "2026-12-07",
+  "verifiedAt": "2026-12-07",
+  "overallGrade": "N",
+  "userNaverVerified": true,
+  "corrections": {},
+  "photo": {
+    "show": true,
+    "grade": "C",
+    "confirmed": false,
+    "label": "原收藏參考照片（非本次 NAVER 核實項目）",
+    "url": "https://d12zq4w4guyljn.cloudfront.net/300_300_20260828113139_photo1_32853a21a374.webp",
+    "sourceUrl": "",
+    "networkStatus": "本次未驗證照片"
+  },
+  "schedule": {
+    "days": [
+      "尚未核實",
+      "尚未核實",
+      "尚未核實",
+      "尚未核實",
+      "尚未核實",
+      "尚未核實",
+      "尚未核實"
+    ],
+    "grade": "C",
+    "closed": "未提供",
+    "breakTime": "未提供",
+    "lastOrder": "未提供",
+    "reference": "尚未核實",
+    "notice": "本次未提供營業時間，尚待確認。"
+  },
+  "menu": [
+    {
+      "ko": "설농탕 보",
+      "name": "普通雪濃湯",
+      "price": "₩10,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "설렁탕 특",
+      "name": "特級雪濃湯",
+      "price": "₩12,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "도가니탕",
+      "name": "牛膝軟骨湯",
+      "price": "₩16,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "꼬리곰탕",
+      "name": "牛尾湯",
+      "price": "₩20,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "삼계탕",
+      "name": "人蔘雞湯",
+      "price": "₩16,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "냉면",
+      "name": "冷麵",
+      "price": "₩9,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "비빔밥",
+      "name": "拌飯",
+      "price": "₩9,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "모듬수육",
+      "name": "綜合水煮肉",
+      "price": "₩38,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "도가니수육",
+      "name": "水煮牛膝軟骨",
+      "price": "₩38,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    },
+    {
+      "ko": "꼬리수육",
+      "name": "水煮牛尾",
+      "price": "₩58,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true
+    }
+  ],
+  "menuGrade": "N",
+  "menuNote": "依使用者提供 NAVER 菜單整理，重複代表品項只列一次。",
+  "priceDate": "2026/12/07 NAVER 地圖｜使用者已核實",
+  "products": [],
+  "recommendations": [
+    {
+      "ko": "설농탕 보",
+      "name": "普通雪濃湯",
+      "price": "₩10,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true,
+      "reason": "基本雪濃湯選項。"
+    },
+    {
+      "ko": "설렁탕 특",
+      "name": "特級雪濃湯",
+      "price": "₩12,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true,
+      "reason": "想選特級雪濃湯時可考慮。"
+    },
+    {
+      "ko": "꼬리곰탕",
+      "name": "牛尾湯",
+      "price": "₩20,000",
+      "grade": "N",
+      "sourceUrl": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "originalTextChecked": true,
+      "reason": "想吃牛尾湯時可選。"
+    }
+  ],
+  "addressGrade": "C",
+  "notes": [
+    "地址及照片沿用既有收藏，本次未核實。"
+  ],
+  "sources": [
+    {
+      "url": "https://pcmap.place.naver.com/restaurant/1179566774/menu/list",
+      "label": "NAVER 地圖｜使用者提供",
+      "grade": "N",
+      "scope": "菜單品項及價格",
+      "reviewedAt": "2026-12-07"
+    }
+  ],
+  "pending": [
+    "營業時間",
+    "地址及照片核實"
+  ]
+}
 }
